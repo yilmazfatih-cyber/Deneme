@@ -173,6 +173,34 @@
     "tutar": 99049.5,
     "masraf": 49.52
    }
+  },
+  {
+   "id": 10,
+   "verildi": "2026-11-20T17:30:24.732738+03:00",
+   "gun": "2026-11-23",
+   "hisse": "KCHOL",
+   "yon": "SAT",
+   "adet": 481,
+   "limit": null,
+   "tip": "PIYASA",
+   "pencere": "10:00-10:15",
+   "durum": "bekliyor",
+   "neden": "Zarar-kes: 20 Kas kapanışı 186,60 ≤ maliyet×0,93 (190,84); HAFTA.md kuralı, piyasa emri",
+   "dolum": null
+  },
+  {
+   "id": 11,
+   "verildi": "2026-11-20T17:30:26.878677+03:00",
+   "gun": "2026-11-23",
+   "hisse": "AHGAZ",
+   "yon": "SAT",
+   "adet": 1950,
+   "limit": null,
+   "tip": "PIYASA",
+   "pencere": "10:00-10:15",
+   "durum": "bekliyor",
+   "neden": "Zarar-kes: 20 Kas kapanışı 43,80 ≤ maliyet×0,93 (43,80); HAFTA.md kuralı, piyasa emri",
+   "dolum": null
   }
  ],
  "islemler": [
@@ -281,6 +309,22 @@
    "toplam": 996226.63,
    "xu100": 11484.4501953125,
    "eksik": []
+  },
+  {
+   "gun": "2026-11-19",
+   "nakit": 618549.67,
+   "hisse": 372866.8,
+   "toplam": 991416.48,
+   "xu100": 11408.1904296875,
+   "eksik": []
+  },
+  {
+   "gun": "2026-11-20",
+   "nakit": 618549.67,
+   "hisse": 360767.85,
+   "toplam": 979317.53,
+   "xu100": 11121.650390625,
+   "eksik": []
   }
  ],
  "notlar": [
@@ -288,5 +332,5 @@
   "2026-11-09 09:40 sabah: KCHOL ve BIMAS 3Ç bilançoları bugün açıklanıyor; alımlar Salı'ya ertelendi. TUPRS (6 Kas, beklenti üstü) ve AHGAZ (9 aylık açıklandı) alımları duruyor.",
   "2026-11-14 13:55 haftalık değerlendirme (Cuma 20:26 rutini oturum kapalı olduğu için Cumartesi yapıldı): dört tez de geçerli, pozisyonlar Hafta 2'ye taşınıyor; Pazartesi 16 Kas için emir yok. Kaçırılan kural: Çarşamba 11 Kas 16:25'te ikinci dilim koşulu sağlanmıştı (XU100 11.731 > 11.470; 3/4 pozisyon maliyet üstünde), o günün rutini çalışmadığı için alım yazılmadı; geriye dönük emir yazılmaz."
  ],
- "sayac": 9
+ "sayac": 11
 }
