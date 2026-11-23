@@ -1,0 +1,185 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "GRSEL",
+   "sektor": null,
+   "baslangic": "2025-01-06",
+   "bitis": "2025-01-06",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Gür-Sel Turizm 2025 için 14 yeni müşteriyle yıllık yaklaşık 400 milyon TL tutarında sözleşme imzaladı",
+   "anlam": "Paratic ve Midas haberlerine göre şirket 2025 için 14 yeni müşteriyle toplam yıllık yaklaşık 400 milyon TL değerinde sözleşme duyurdu. Duyuru tarihi kaynaklarda net değil; 6 Ocak 2025 tarihli bir yeni iş ilişkisi bildirimiyle ilişkisi doğrulanamadı, tarih kesin değil.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.35,
+   "etiketler": [
+    "sözleşme",
+    "personel_taşımacılığı",
+    "tarih_belirsiz"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/turizm-sirketi-14-yeni-musterileriyle-cirosunu-artiracak/",
+    "https://www.getmidas.com/midasin-kulaklari/gur-sel-turizm-400-milyon-tllik-yeni-sozlesmeler-imzaladi-p-79581"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 400000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 12
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GRSEL",
+   "sektor": null,
+   "baslangic": "2025-05-27",
+   "bitis": "2025-05-27",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Gür-Sel Turizm Flixbus-Kamil Koç personel taşımacılığını devraldı; 13 yeni sözleşmeden yıllık yaklaşık 1,3 milyar TL gelir bekleniyor",
+   "anlam": "KAP bildirimi (27 Mayıs 2025) Rota Borsa, Paratic ve Bulls Yatırım haberlerine göre Bursa, Manisa ve Düzce'deki Flixbus-Kamil Koç personel taşımacılığı devri dahil 13 yeni sözleşmeden yıllık yaklaşık 1,3 milyar TL ciro katkısı bekleniyor; bu son 12 ay gelirinin yaklaşık %15,7'si. Rakam beklentidir, gerçekleşme değil.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.8,
+   "etiketler": [
+    "sözleşme",
+    "Flixbus_KamilKoç",
+    "13_sözleşme",
+    "personel_taşımacılığı"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/gur-sel-turizmden-1-3-milyarlik-stratejik-adim/",
+    "https://bullsyatirim.com/gur-sel-turizmden-1-3-milyar-tllik-sozlesme-hamlesi",
+    "https://rotaborsa.com/?p=323733"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 1300000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 12
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GRSEL",
+   "sektor": null,
+   "baslangic": "2026-01-22",
+   "bitis": "2026-01-22",
+   "kamuya_acilma": null,
+   "tur": "ihale",
+   "baslik": "Gür-Sel Turizm 250 otobüslük, 12 yıl işletmeli Ürdün BRT ihalesinde kısa listeye girdi",
+   "anlam": "YatırımX ve Paratic haberlerine göre Ürdün Yatırım Bakanlığı 22 Ocak 2026'da şirketin teknik ve mali yeterliliği karşıladığını ve kısa listeye alındığını duyurdu. Nihai kazanan henüz doğrulanmadı; kısa liste kazanım anlamına gelmez.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "Ürdün",
+    "BRT",
+    "ihale",
+    "kısa_liste"
+   ],
+   "kaynaklar": [
+    "https://www.yatirimx.com.tr/sirket-haberleri/grselden-urdun-hamlesi-250-araclik-ihalede-kisa-listeye-girmeyi-basardi/16901",
+    "https://paratic.com/gur-sel-turizm-grsel-urdundeki-yeni-ihaleye-katildi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 144
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GRSEL",
+   "sektor": null,
+   "baslangic": "2026-03-10",
+   "bitis": "2026-03-10",
+   "kamuya_acilma": null,
+   "tur": "bilanco",
+   "baslik": "Gür-Sel Turizm 2025'te net kârını %33,8 artırıp yaklaşık 2,89 milyar TL'ye çıkardı",
+   "anlam": "CNBC-e 2025 net kârı 2.889 milyon TL (%33,8 artış), satışları 11.555 milyon TL, FAVÖK'ü 3.746 milyon TL verdi; Ekofin net kârı 3.027 milyon TL gösteriyor (tanım farkı olabilir). Yayın tarihi faaliyet raporunun KAP kaydına (10.03.2026) dayanıyor, finansal tablo tarihi ayrıca doğrulanmadı. Beklenti verisi bulunamadı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.55,
+   "etiketler": [
+    "bilanço",
+    "2025_yıllık",
+    "net_kar_artışı"
+   ],
+   "kaynaklar": [
+    "https://www.cnbce.com/piyasalar/gur-sel-turizm-grsel-4-ceyrek-bilancosunu-acikladi-h26513",
+    "https://www.hisse.net/haber/grsel-2025te-karini-artirdi-2026da-buyume-hizlanacak-68335",
+    "https://www.ekofin.net/sirket/detay/GRSEL/faaliyet-raporlari?period=2025-12"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": 2889000000,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GRSEL",
+   "sektor": null,
+   "baslangic": "2026-05-05",
+   "bitis": "2026-05-21",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Gür-Sel Turizm 2025 kârından brüt 150 milyon TL (hisse başı brüt 1,4705882 TL) temettüyü iki taksitte dağıtıyor",
+   "anlam": "KAP bildirimleri ve Borsagündem/Paratic haberlerine göre teklif 5 Mayıs 2026 genel kurulunda görüşüldü; hisse başı brüt 0,7352941 TL'lik iki taksit (haklar 11 ve 18 Mayıs, ödeme 13 ve 21 Mayıs 2026 civarı). Taksit tarihleri tek haber kaynağından, KAP ile doğrulanmalı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.75,
+   "etiketler": [
+    "temettü",
+    "iki_taksit",
+    "brüt_1.47"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/en/Bildirim/1602349",
+    "https://www.borsagundem.com.tr/gur-sel-turizm-2025-yili-icin-kar-payi-dagitimi-karari-aldi",
+    "https://www.finansopia.com/kap-bildirimleri/gur-sel-turizm-grsel-2026-yili-temettu-kararini-acikladi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 150000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": 1.4705882,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

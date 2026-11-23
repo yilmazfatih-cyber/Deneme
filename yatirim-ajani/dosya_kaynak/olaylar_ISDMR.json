@@ -1,0 +1,214 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "ISDMR",
+   "sektor": null,
+   "baslangic": "2024-10-25",
+   "bitis": "2024-10-25",
+   "kamuya_acilma": null,
+   "tur": "derecelendirme",
+   "baslik": "JCR Eurasia İsdemir'in ulusal notunu AAA (tr) / J1+ (tr), uluslararası uzun vadeli notunu BB, görünümü stabil olarak teyit etti",
+   "anlam": "Arama özetine göre 25 Ekim 2024 tarihli KAP bildirimi ve JCR Eurasia haberi notları (AAA (tr), J1+ (tr), BB, stabil) gösteriyor. Not değişikliği değil teyit; tarih tek özetten alındı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "kredi_notu",
+    "JCR",
+    "AAA_tr"
+   ],
+   "kaynaklar": [
+    "https://celik.org.tr/en/members/news/jcr-eurasia-maintains-erdemir-and-isdemir-s-credit-ratings-at-the-top"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ISDMR",
+   "sektor": null,
+   "baslangic": "2025-05-23",
+   "bitis": "2025-05-23",
+   "kamuya_acilma": null,
+   "tur": "yatirim",
+   "baslik": "İsdemir yeni 1. yüksek fırın (Cemile) yatırımını tamamlayıp devreye aldı; yıllık 2,8 milyon ton sıvı ham demir kapasitesi",
+   "anlam": "Erdemir'in 23 Mayıs 2025 KAP açıklamasına dayanan haberlere göre eski 1. yüksek fırının yerine kurulan fırın devreye alındı. Yatırım maliyeti kaynaklarda bulunamadı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.75,
+   "etiketler": [
+    "yüksek_fırın",
+    "yatırım_tamamlandı",
+    "kapasite"
+   ],
+   "kaynaklar": [
+    "https://www.steelorbis.com/steel-news/latest-news/turkeys-erdemir-and-isdemir-commission-new-investments-for-sustainable-growth-1393178.htm",
+    "https://www.capital.com.tr/haberler/tum-haberler/erdemir-eregliden-kapa-2-yatirim-aciklamasi"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ISDMR",
+   "sektor": null,
+   "baslangic": "2025-07-02",
+   "bitis": "2025-07-02",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "İsdemir 2024 kârından hisse başına net 0,2125 TL nakit temettü ödemeye başladı",
+   "anlam": "Arama özetine göre karar 26 Mart 2025 genel kurulunda onaylandı, ödeme 2 Temmuz 2025'te başladı (Borsagündem, Paratic). Brüt tutar kaynaklarda doğrulanmadı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.6,
+   "etiketler": [
+    "temettü",
+    "net_0.2125"
+   ],
+   "kaynaklar": [
+    "https://www.borsagundem.com.tr/iskenderun-demir-ve-celik-temettu-kararini-duyurdu",
+    "https://paratic.com/isdmr-2025te-temettu-verecek-mi-beklenen-duyuru-geldi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ISDMR",
+   "sektor": null,
+   "baslangic": "2026-02-17",
+   "bitis": "2026-02-17",
+   "kamuya_acilma": null,
+   "tur": "bilanco",
+   "baslik": "İsdemir 2025 net kârı 6,11 milyar TL oldu (2024: 14,25 milyar TL, 8,52 milyar TL deprem tazminatı dahil)",
+   "anlam": "Rota Borsa'ya göre bilanço 17 Şubat 2026'da KAP'ta paylaşıldı; 4Ç25 net kâr 1,48 milyar TL. Düşüş büyük ölçüde 2024'teki tek seferlik sigorta tazminatından kaynaklanıyor; satış 120,96 milyar TL, FAVÖK 12,29 milyar TL (Ekofin). Beklenti verisi bulunamadı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.65,
+   "etiketler": [
+    "bilanço",
+    "2025_yıllık",
+    "deprem_tazminatı"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/?p=413739",
+    "https://www.ekofin.net/sirket/detay/ISDMR/faaliyet-raporlari?period=2025-12"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": 6110000000,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ISDMR",
+   "sektor": null,
+   "baslangic": "2026-03-03",
+   "bitis": "2026-06-04",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "İsdemir 2025 kârından hisse başı brüt 4,50 TL (net 3,825 TL) nakit temettü dağıttı",
+   "anlam": "Yönetim kurulu kararı 3 Mart 2026'da KAP'a bildirildi, 26 Mart 2026 genel kurulu onayladı; 28 Nisan 2026 KAP bildirimine göre ödeme 4 Haziran 2026 (para hesaplara 5 Haziran). Kaynaklar KAP, Borsagündem ve Paratic.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.8,
+   "etiketler": [
+    "temettü",
+    "brüt_4.50",
+    "genel_kurul"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/tr/api/BildirimPdf/1565148",
+    "https://www.borsagundem.com.tr/iskenderun-demir-ve-celik-temettu-kararini-duyurdu",
+    "https://paratic.com/isdemir-isdmr-yatirimcilara-3-8-tl-temettu-verecek/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 4.5,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ISDMR",
+   "sektor": null,
+   "baslangic": "2026-04-28",
+   "bitis": "2026-04-28",
+   "kamuya_acilma": null,
+   "tur": "bilanco",
+   "baslik": "İsdemir 1Ç26 net kârı %46,3 artışla 1,50 milyar TL oldu",
+   "anlam": "Rota Borsa'ya göre 28 Nisan 2026'da KAP'a bildirilen net kâr 1.502.626.000 TL (1Ç25: 1.027.021.000 TL); Ziraat Yatırım hasılatı %17,7 artışla 31,6 milyar TL olarak verdi. Beklenti verisi bulunamadı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.7,
+   "etiketler": [
+    "bilanço",
+    "1Ç26",
+    "net_kar_artışı"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/?p=438390",
+    "https://paratic.com/isdemirde-isdmr-1c26-bilancosuyla-hedef-fiyat-degisti/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": 1502626000,
+    "beklenti": null,
+    "sure_ay": 3
+   }
+  }
+ ]
+}

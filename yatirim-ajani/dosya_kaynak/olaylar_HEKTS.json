@@ -106,6 +106,181 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "HEKTS",
+   "sektor": null,
+   "baslangic": "2026-03-06",
+   "bitis": "2026-03-06",
+   "kamuya_acilma": null,
+   "tur": "bilanco",
+   "baslik": "Hektaş 2025'te yaklaşık 4,05 milyar TL net zarar açıkladı; 4Ç25 zararı 1,46 milyar TL",
+   "anlam": "Rota Borsa'ya göre bilanço 6 Mart 2026'da KAP'ta (yıllık zarar -4.046.103.535 TL; vkyanaliz 4.074 milyon TL gösteriyor). 4Ç25 zararı -1.455,5 milyon TL, Pusula Yatırım beklentisi -1.500 milyon TL (yaklaşık %3 sapma).",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.65,
+   "etiketler": [
+    "bilanço",
+    "net_zarar",
+    "2025_yıllık"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/?p=415248",
+    "https://www.ekofin.net/sirket/detay/HEKTS/faaliyet-raporlari?period=2025-12"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": -4046103535,
+    "beklenti": -1500000000,
+    "sure_ay": 3
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "HEKTS",
+   "sektor": null,
+   "baslangic": "2026-04-02",
+   "bitis": "2026-04-02",
+   "kamuya_acilma": null,
+   "tur": "borclanma",
+   "baslik": "SPK Hektaş'ın 15 milyar TL'ye kadar tahvil ve finansman bonosu ihraç tavanını onayladı",
+   "anlam": "Arama özetine göre onay 2 Nisan 2026'da verildi; Haziran 2026'da 179 gün vadeli 3,8 milyar TL'lik finansman bonosu nitelikli yatırımcıya satıldı. Özetler aggregatör sayfalarından, KAP metni görülmedi.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.5,
+   "etiketler": [
+    "borçlanma",
+    "SPK_onayı",
+    "tahvil_bono"
+   ],
+   "kaynaklar": [
+    "https://www.getmidas.com/canli-borsa/hekts-hisse/haber/",
+    "https://borsacoo.com/firma/HEKTS/bildirimler"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 15000000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "HEKTS",
+   "sektor": null,
+   "baslangic": "2026-05-07",
+   "bitis": "2026-05-21",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Hektaş 2025 için temettü dağıtmayacak; genel kurulda kayıtlı sermaye tavanı 25 milyar TL'ye çıkarıldı",
+   "anlam": "Özetlere göre yasal kayıtlarda dağıtılabilir kâr yok; esas sözleşme değişikliği 7 Mayıs 2026 genel kurulunda onaylanıp 21 Mayıs 2026'da tescil edildi (kayıtlı sermaye tavanı 8,5 → 25 milyar TL, 2030'a kadar). Temettü kararının tam günü doğrulanmadı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.4,
+   "etiketler": [
+    "temettü_yok",
+    "kayıtlı_sermaye",
+    "genel_kurul"
+   ],
+   "kaynaklar": [
+    "https://www.getmidas.com/canli-borsa/hekts-hisse/haber/",
+    "https://borsacoo.com/firma/HEKTS/bildirimler"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 25000000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "HEKTS",
+   "sektor": null,
+   "baslangic": "2026-06-24",
+   "bitis": "2026-06-24",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "HSBC Holdings Hektaş'ta 443,4 milyon pay alarak payını %0,027'den %5,287'ye çıkardı",
+   "anlam": "Arama özetine göre alım 24 Haziran 2026'da yapıldı ve OYAK'ın %7-8,5 civarı pay satışıyla aynı döneme denk geliyor; OYAK'ın payı %55,37'den %46,87'ye geriledi. Aggregatör kaynaklardan, KAP metni görülmedi.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.5,
+   "etiketler": [
+    "HSBC",
+    "pay_edinimi",
+    "OYAK"
+   ],
+   "kaynaklar": [
+    "https://fintables.com/borsa-haber-akisi/69603fc4-f300-41a5-860d-c1da7986f977/oya-toptan-alis-satis-islemi-bildirimi",
+    "https://www.ekonomist.com.tr/kap-haberleri/pay-alim-satim-bildirimi/230984"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "HEKTS",
+   "sektor": null,
+   "baslangic": "2026-08-14",
+   "bitis": "2026-08-14",
+   "kamuya_acilma": null,
+   "tur": "bilanco",
+   "baslik": "Hektaş 1Y26 net zararı yaklaşık 2,11 milyar TL'ye çıktı (1Y25: 1,64 milyar TL); 2Ç26 zararı 1,84 milyar TL",
+   "anlam": "CNBC-e ve YatırımX'e göre KAP bildirimi 14 Ağustos 2026; hasılat %8 geriledi, esas faaliyet zararı 1,61 milyar TL'den 687 milyon TL'ye düştü. Beklenti verisi bulunamadı.",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.7,
+   "etiketler": [
+    "bilanço",
+    "net_zarar",
+    "1Y26"
+   ],
+   "kaynaklar": [
+    "https://www.cnbce.com/borsa/hektas-hekts-2026-ilk-yari-bilancosunu-acikladi-zarar-gecen-yila-gore-artti-h35079",
+    "https://www.yatirimx.com.tr/sirket-haberleri/hektas-2026-ilk-yari-bilanco-sonuclari-net-zarar-21-milyar-tl/23541"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": -2108400000,
+    "beklenti": null,
+    "sure_ay": 6
+   }
   }
  ]
 }

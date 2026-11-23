@@ -1,0 +1,251 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "GWIND",
+   "sektor": null,
+   "baslangic": "2025-07-30",
+   "bitis": "2025-07-30",
+   "kamuya_acilma": null,
+   "tur": "yatirim",
+   "baslik": "Galata Wind Avrupa'da 2025-2027 için 300 MW'lık yurt dışı yatırım hedefini ve Almanya/İtalya projelerini duyurdu",
+   "anlam": "Foreks (30.07.2025 tarihli haber) ve Paratic'e göre şirket 2025-2027'de 300 MW yurt dışı kapasite hedefliyor; Almanya ve İtalya'daki projelerin 2026'da devreye alınması planlanıyor. Tutar kaynak özetlerinde yok; yayın tarihi haberin tarihine dayanıyor.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.5,
+   "etiketler": [
+    "yurt_dışı",
+    "Almanya",
+    "İtalya",
+    "300MW"
+   ],
+   "kaynaklar": [
+    "https://www.foreks.com/haber/detay/6889f586b209972f87e8a361/PICNEWS/tr/galata-wind-almanya-ve-italyadaki-projelerini-2026-da-devreye-almayi-hedefliyor-30-07-25/",
+    "https://paratic.com/galata-windden-avrupada-300-mwlik-yenilenebilir-enerji-hamlesi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GWIND",
+   "sektor": null,
+   "baslangic": "2025-10-06",
+   "bitis": "2025-10-06",
+   "kamuya_acilma": null,
+   "tur": "birlesme_devralma",
+   "baslik": "Galata Wind iştiraki SunSpark üzerinden Almanya'da 20 MW'lık güneş santrali projesi satın aldı",
+   "anlam": "Borsagündem ve Midas haberlerine göre 6 Ekim 2025 tarihli alımla Almanya hedef kapasitesi 123 MW'a (63 MW Agri-PV, 60 MW BESS) çıkıyor. Satın alma bedeli özetlerde görülmedi.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.6,
+   "etiketler": [
+    "Almanya",
+    "GES",
+    "satın_alma",
+    "SunSpark"
+   ],
+   "kaynaklar": [
+    "https://www.borsagundem.com.tr/galata-windin-istiraki-almanyada-20-mwlik-gunes-enerjisi-yatirimi-yapti",
+    "https://www.getmidas.com/midasin-kulaklari/galata-wind-almanyada-ges-satin-aliyor-p-183150"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GWIND",
+   "sektor": null,
+   "baslangic": "2025-11-26",
+   "bitis": "2025-11-28",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Galata Wind hisse başı brüt 0,6407407 TL nakit temettü ödedi",
+   "anlam": "Borsacoo ve Ekonomist haberlerine göre 2024 kârından brüt 0,6407407 TL (net 0,5446295 TL) temettünün hak kullanım tarihi 26 Kasım, ödeme tarihi 28 Kasım 2025. Başka bir haberdeki 0,3166666 TL rakamı dönemi belirsiz olduğu için kullanılmadı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.7,
+   "etiketler": [
+    "temettü",
+    "brüt_0.64"
+   ],
+   "kaynaklar": [
+    "https://borsacoo.com/bildirim/48754",
+    "https://www.ekonomist.com.tr/borsa/galata-wind-enerji-gwind-temettu-tarihini-duyurdu-2025-68031"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.6407407,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GWIND",
+   "sektor": null,
+   "baslangic": "2026-03-09",
+   "bitis": "2026-03-09",
+   "kamuya_acilma": null,
+   "tur": "bilanco",
+   "baslik": "Galata Wind 4Ç25 net kârı yaklaşık 78,5 milyon TL ile beklentinin (184,9 milyon TL) çok altında kaldı; 2025 net kârı 845 milyon TL",
+   "anlam": "Rota Borsa/Matriks anketine göre ortalama beklenti 184,9 milyon TL iken çeyrek net kârı 78.469.534 TL (yaklaşık %58 sapma); 2025 yıllık net kâr 845.427.565 TL (2024: 1.092.178.771 TL). Bilanço açıklama günü kaynaklarda net değil (tarih tahmini).",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.4,
+   "etiketler": [
+    "bilanço",
+    "beklenti_altı",
+    "4Ç25"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/?p=418371",
+    "https://www.capital.com.tr/haberler/tum-haberler/galata-windden-2025-yili-bilanco-degerlendirmesi",
+    "https://marbas.com.tr/assets/GWIND-4C25-BILANCO-DEGERLENDIRMESI.pdf"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": 78469534,
+    "beklenti": 184900000,
+    "sure_ay": 3
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GWIND",
+   "sektor": null,
+   "baslangic": "2026-03-09",
+   "bitis": "2026-04-02",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Galata Wind 2025 kârından hisse başı brüt 0,7407407 TL temettü önerdi; genel kurul 2 Nisan 2026'da onayladı",
+   "anlam": "KAP'a göre teklif 9 Mart 2026'da açıklandı (net 0,6296295 TL), genel kurul 2 Nisan 2026'da yapıldı; ödeme en geç 31 Aralık 2026'da başlayacak, kesin ödeme tarihi kaynaklarda yok.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.75,
+   "etiketler": [
+    "temettü",
+    "brüt_0.74",
+    "genel_kurul"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/en/Bildirim/1569063",
+    "https://www.finansopia.com/kap-bildirimleri/galata-wind-enerji-gwind-2026-yili-temettu-kararini-acikladi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.7407407,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GWIND",
+   "sektor": null,
+   "baslangic": "2026-03-24",
+   "bitis": "2026-03-24",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "Galata Wind 225 milyon TL'ye kadar, azami 7,3 milyon paylık geri alım programı başlattı",
+   "anlam": "Paratic ve CNBC-e'ye göre 24 Mart 2026 KAP bildirimiyle program, 2026 sonuçlarını görüşecek genel kurula kadar sürecek; 31 Mart itibarıyla toplam 820.810 pay (sermayenin ~%0,152'si) alınmıştı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "geri_alım",
+    "225_milyon_TL"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/galata-windden-225-milyon-tllik-pay-geri-alim-programi/",
+    "https://www.cnbce.com/borsa/galata-wind-pay-geri-alim-programi-baslatma-karari-aldi-h27218"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 225000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GWIND",
+   "sektor": null,
+   "baslangic": "2026-04-30",
+   "bitis": "2026-04-30",
+   "kamuya_acilma": null,
+   "tur": "bilanco",
+   "baslik": "Galata Wind 1Ç26 net kârı 164 milyon TL ile beklentiyi (113 milyon TL) yaklaşık %45 aştı",
+   "anlam": "Akbank Yatırım notuna göre 1Ç26 kârı konsensüsün (113 milyon TL) üzerinde; Rota Borsa net dönem kârını 164.148.082 TL (1Ç25: 175.074.325 TL) olarak veriyor ve KAP tarihini 30 Nisan 2026 gösteriyor.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.65,
+   "etiketler": [
+    "bilanço",
+    "beklenti_üstü",
+    "1Ç26"
+   ],
+   "kaynaklar": [
+    "https://yatirim.akbank.com/_layouts/15/AkbankYatirimciPortali/Rapor/Download.aspx?ID=10944",
+    "https://rotaborsa.com/?p=439484"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": 164148082,
+    "beklenti": 113000000,
+    "sure_ay": 3
+   }
+  }
+ ]
+}

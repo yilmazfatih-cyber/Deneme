@@ -105,6 +105,181 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "AKSEN",
+   "sektor": null,
+   "baslangic": "2024-06-06",
+   "bitis": "2024-06-06",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Aksa Enerji hisse başı brüt 1,3046971 TL (toplam 1,6 milyar TL) nakit temettü ödedi",
+   "anlam": "Paratic ve Ekofin verilerine göre ödeme 6 Haziran 2024 (net 1,1742273 TL, dağıtım oranı %20). Hangi yılın kârından olduğu kaynaklarda açık değil.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.6,
+   "etiketler": [
+    "temettü",
+    "brüt_1.30"
+   ],
+   "kaynaklar": [
+    "https://ekofin.net/sirket/detay/AKSEN/temettuler",
+    "https://paratic.com/hedefi-fiyati-55-tl-olan-enerji-devi-temettu-mujdesini-verdi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 1600000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": 1.3046971,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "AKSEN",
+   "sektor": null,
+   "baslangic": "2026-03-06",
+   "bitis": "2026-03-06",
+   "kamuya_acilma": null,
+   "tur": "bilanco",
+   "baslik": "Aksa Enerji 2025 net kârı %39 artışla yaklaşık 3,65 milyar TL oldu; ciro 42 milyar TL",
+   "anlam": "Vakıf Yatırım tablosu 3.652 milyon TL net kâr (%39 artış), QNB Yatırım FAVÖK'ü %28 artışla 12 milyar TL verdi; 4Ç25 net kârı 1.137 milyon TL, Matriks beklentisi 1.087 milyon TL. Yayın günü araştırma raporu zaman damgasından tahmin edildi, kesin değil.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.4,
+   "etiketler": [
+    "bilanço",
+    "2025_yıllık",
+    "net_kar_artışı"
+   ],
+   "kaynaklar": [
+    "https://www.ekonomigazetesi.com/sirket-haberleri/aksa-enerjinin-2025-net-donem-kari-yuzde-39-artti-74331",
+    "https://www.qnbinvest.com.tr/investodak/qnbarastirma/4c25-bilanco-degerlendirmesi-aksa-enerji-aksen"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": 3652000000,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "AKSEN",
+   "sektor": null,
+   "baslangic": "2026-06-09",
+   "bitis": "2026-06-09",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Aksa Enerji 2025 kârından temettü dağıtmayacak; genel kurul 9 Haziran 2026",
+   "anlam": "Arama özetine göre 3,51 milyar TL net dağıtılabilir kâr olağanüstü yedek akçeye ayrılacak; nakit akış tabloları 2025 ve 1Y26'da temettü ödenmediğini gösteriyor.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.6,
+   "etiketler": [
+    "temettü_yok",
+    "genel_kurul",
+    "yedek_akçe"
+   ],
+   "kaynaklar": [
+    "https://www.vkyanaliz.com/rap/AKSEN_2026-06-09_60331.pdf",
+    "https://stockanalysis.com/quote/ist/AKSEN/financials/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "AKSEN",
+   "sektor": null,
+   "baslangic": "2026-07-22",
+   "bitis": "2026-07-22",
+   "kamuya_acilma": null,
+   "tur": "borclanma",
+   "baslik": "Aksa Enerji Senegal'deki 255 MW'lık santral için Helaba ile 57 milyon avroluk kredi sözleşmesi imzaladı",
+   "anlam": "Paradergi (22-23.07.2026) ve Hisse.net haberlerine göre kredi, Senegal'de yapımı süren 255 MW doğal gaz santralinin finansmanında kullanılacak.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "Senegal",
+    "kredi",
+    "Helaba",
+    "57M_EUR"
+   ],
+   "kaynaklar": [
+    "https://paradergi.com.tr/is-dunyasi-kulis/2026/07/23/aksa-enerjinin-senegal-yatirimina-57-milyon-euro-uluslararasi-finansman",
+    "https://www.hisse.net/haber/aksenden-yeni-finansman-hamlesi-57-milyon-euroluk-anlasma-85498"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 57000000,
+    "para_birimi": "EUR",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "AKSEN",
+   "sektor": null,
+   "baslangic": "2026-08-03",
+   "bitis": "2026-08-03",
+   "kamuya_acilma": null,
+   "tur": "yatirim",
+   "baslik": "Aksa Enerji Gana'da Takoradi'de 825 MW'lık doğal gaz kombine çevrim santrali yatırımını duyurdu",
+   "anlam": "Şirket basın bülteni 03.08.2026 tarihli; Kumasi ve Takoradi tamamlandığında Gana kurulu gücü 1.545 MW olacak. Yatırım tutarı kaynak özetinde yok.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.55,
+   "etiketler": [
+    "Gana",
+    "825MW",
+    "yatırım"
+   ],
+   "kaynaklar": [
+    "https://www.aksaenerji.com.tr/en/media-center/press-releases/with-an-825-mw-landmark-investment-aksa-enerji-strengthens-its-position-as-one-of-africa-s-leading-power-producers",
+    "https://www.qnbinvest.com.tr/investodak/qnbarastirma/aksa-enerji-aksen-ganada-825-mwlik-yeni-santral-yatirimiyla-buyumesini-hizlandiriyor"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

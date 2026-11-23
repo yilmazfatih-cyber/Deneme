@@ -1,10 +1,6 @@
 {
  "aciklama": "Gece araştırma kuyruğu: her gece sıradaki hisseler için 2024-01→bugün olay çizelgesi (DOSYA.md bölüm 6). 'derinlestir' = olay sayısı az olanlar.",
  "bekleyen": [
-  "GRSEL",
-  "GWIND",
-  "ISDMR",
-  "ISMEN",
   "KARSN",
   "KORDS",
   "OTKAR",
@@ -17,8 +13,6 @@
   "TTRAK"
  ],
  "derinlestir": [
-  "AKSEN",
-  "HEKTS",
   "DOAS",
   "ANHYT"
  ],
@@ -82,7 +76,11 @@
   "ECZYT",
   "EGEEN",
   "EKGYO",
-  "GLRMK"
+  "GLRMK",
+  "GRSEL",
+  "GWIND",
+  "ISDMR",
+  "ISMEN"
  ],
- "guncelleme": "2026-11-18"
+ "guncelleme": "2026-11-23"
 }
