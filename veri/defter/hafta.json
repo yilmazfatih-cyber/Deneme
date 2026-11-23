@@ -2,27 +2,47 @@
  "baslangic_nakit": 1000000.0,
  "baslangic_gun": "2026-11-09",
  "maliyet_bps": 5.0,
- "nakit": 618549.6745955811,
+ "nakit": 651184.6715066894,
  "pozisyonlar": {
-  "AHGAZ": {
-   "adet": 1950,
-   "maliyet": 47.09999847412109,
-   "giris": "2026-11-09"
-  },
   "TUPRS": {
    "adet": 272,
    "maliyet": 337.0,
    "giris": "2026-11-09"
   },
-  "KCHOL": {
-   "adet": 481,
-   "maliyet": 205.1999969482422,
-   "giris": "2026-11-10"
-  },
   "BIMAS": {
    "adet": 261,
    "maliyet": 379.5,
    "giris": "2026-11-10"
+  },
+  "BAHKM": {
+   "adet": 132,
+   "maliyet": 172.5,
+   "giris": "2026-11-23"
+  },
+  "RYGYO": {
+   "adet": 540,
+   "maliyet": 45.66,
+   "giris": "2026-11-23"
+  },
+  "AKSGY": {
+   "adet": 2890,
+   "maliyet": 8.39,
+   "giris": "2026-11-23"
+  },
+  "KLSYN": {
+   "adet": 1775,
+   "maliyet": 13.61,
+   "giris": "2026-11-23"
+  },
+  "INVES": {
+   "adet": 35,
+   "maliyet": 675.0,
+   "giris": "2026-11-23"
+  },
+  "GMTAS": {
+   "adet": 559,
+   "maliyet": 43.16,
+   "giris": "2026-11-23"
   }
  },
  "emirler": [
@@ -184,9 +204,15 @@
    "limit": null,
    "tip": "PIYASA",
    "pencere": "10:00-10:15",
-   "durum": "bekliyor",
+   "durum": "doldu",
    "neden": "Zarar-kes: 20 Kas kapanışı 186,60 ≤ maliyet×0,93 (190,84); HAFTA.md kuralı, piyasa emri",
-   "dolum": null
+   "dolum": {
+    "fiyat": 188.8055,
+    "zaman": "2026-11-23 10:00:00+03:00",
+    "tutar": 90815.47,
+    "masraf": 45.41
+   },
+   "kar": -7931.14
   },
   {
    "id": 11,
@@ -198,9 +224,15 @@
    "limit": null,
    "tip": "PIYASA",
    "pencere": "10:00-10:15",
-   "durum": "bekliyor",
+   "durum": "doldu",
    "neden": "Zarar-kes: 20 Kas kapanışı 43,80 ≤ maliyet×0,93 (43,80); HAFTA.md kuralı, piyasa emri",
-   "dolum": null
+   "dolum": {
+    "fiyat": 43.8781,
+    "zaman": "2026-11-23 10:00:00+03:00",
+    "tutar": 85562.2,
+    "masraf": 42.78
+   },
+   "kar": -6325.58
   },
   {
    "id": 12,
@@ -212,7 +244,7 @@
    "limit": 13.99,
    "tip": "LIMIT",
    "pencere": "17:00-17:50",
-   "durum": "bekliyor",
+   "durum": "iptal",
    "neden": "Küçük hisse kolu (HAFTA.md 1b): BIST100 dışı, 60g hacim ≥20 mn TL, 52h zirveye yakın beşte bir; pay %2,5; limit 20 Kas kapanış +%1; stop maliyet −%12",
    "dolum": null
   },
@@ -226,9 +258,14 @@
    "limit": 188.4,
    "tip": "LIMIT",
    "pencere": "17:00-17:50",
-   "durum": "bekliyor",
+   "durum": "doldu",
    "neden": "Küçük hisse kolu (HAFTA.md 1b): BIST100 dışı, 60g hacim ≥20 mn TL, 52h zirveye yakın beşte bir; pay %2,5; limit 20 Kas kapanış +%1; stop maliyet −%12",
-   "dolum": null
+   "dolum": {
+    "fiyat": 172.5,
+    "zaman": "2026-11-23 17:30:00+03:00",
+    "tutar": 22770.0,
+    "masraf": 11.38
+   }
   },
   {
    "id": 14,
@@ -240,9 +277,14 @@
    "limit": 46.24,
    "tip": "LIMIT",
    "pencere": "17:00-17:50",
-   "durum": "bekliyor",
+   "durum": "doldu",
    "neden": "Küçük hisse kolu (HAFTA.md 1b): BIST100 dışı, 60g hacim ≥20 mn TL, 52h zirveye yakın beşte bir; pay %2,5; limit 20 Kas kapanış +%1; stop maliyet −%12",
-   "dolum": null
+   "dolum": {
+    "fiyat": 45.66,
+    "zaman": "2026-11-23 17:30:00+03:00",
+    "tutar": 24656.4,
+    "masraf": 12.33
+   }
   },
   {
    "id": 15,
@@ -254,9 +296,14 @@
    "limit": 8.65,
    "tip": "LIMIT",
    "pencere": "17:00-17:50",
-   "durum": "bekliyor",
+   "durum": "doldu",
    "neden": "Küçük hisse kolu (HAFTA.md 1b): BIST100 dışı, 60g hacim ≥20 mn TL, 52h zirveye yakın beşte bir; pay %2,5; limit 20 Kas kapanış +%1; stop maliyet −%12",
-   "dolum": null
+   "dolum": {
+    "fiyat": 8.39,
+    "zaman": "2026-11-23 17:30:00+03:00",
+    "tutar": 24247.1,
+    "masraf": 12.12
+   }
   },
   {
    "id": 16,
@@ -268,9 +315,14 @@
    "limit": 14.08,
    "tip": "LIMIT",
    "pencere": "17:00-17:50",
-   "durum": "bekliyor",
+   "durum": "doldu",
    "neden": "Küçük hisse kolu (HAFTA.md 1b): BIST100 dışı, 60g hacim ≥20 mn TL, 52h zirveye yakın beşte bir; pay %2,5; limit 20 Kas kapanış +%1; stop maliyet −%12",
-   "dolum": null
+   "dolum": {
+    "fiyat": 13.61,
+    "zaman": "2026-11-23 17:30:00+03:00",
+    "tutar": 24157.75,
+    "masraf": 12.08
+   }
   },
   {
    "id": 17,
@@ -282,9 +334,14 @@
    "limit": 701.5,
    "tip": "LIMIT",
    "pencere": "17:00-17:50",
-   "durum": "bekliyor",
+   "durum": "doldu",
    "neden": "Küçük hisse kolu (HAFTA.md 1b): BIST100 dışı, 60g hacim ≥20 mn TL, 52h zirveye yakın beşte bir; pay %2,5; limit 20 Kas kapanış +%1; stop maliyet −%12",
-   "dolum": null
+   "dolum": {
+    "fiyat": 675.0,
+    "zaman": "2026-11-23 17:30:00+03:00",
+    "tutar": 23625.0,
+    "masraf": 11.81
+   }
   },
   {
    "id": 18,
@@ -296,9 +353,14 @@
    "limit": 44.7,
    "tip": "LIMIT",
    "pencere": "17:00-17:50",
-   "durum": "bekliyor",
+   "durum": "doldu",
    "neden": "Küçük hisse kolu (HAFTA.md 1b): BIST100 dışı, 60g hacim ≥20 mn TL, 52h zirveye yakın beşte bir; pay %2,5; limit 20 Kas kapanış +%1; stop maliyet −%12",
-   "dolum": null
+   "dolum": {
+    "fiyat": 43.16,
+    "zaman": "2026-11-23 17:30:00+03:00",
+    "tutar": 24126.44,
+    "masraf": 12.06
+   }
   }
  ],
  "islemler": [
@@ -341,6 +403,86 @@
    "fiyat": 379.5,
    "masraf": 49.52,
    "zaman": "2026-11-10 17:00:00+03:00"
+  },
+  {
+   "emir": 10,
+   "gun": "2026-11-23",
+   "hisse": "KCHOL",
+   "yon": "SAT",
+   "adet": 481,
+   "fiyat": 188.8055,
+   "masraf": 45.41,
+   "zaman": "2026-11-23 10:00:00+03:00"
+  },
+  {
+   "emir": 11,
+   "gun": "2026-11-23",
+   "hisse": "AHGAZ",
+   "yon": "SAT",
+   "adet": 1950,
+   "fiyat": 43.8781,
+   "masraf": 42.78,
+   "zaman": "2026-11-23 10:00:00+03:00"
+  },
+  {
+   "emir": 13,
+   "gun": "2026-11-23",
+   "hisse": "BAHKM",
+   "yon": "AL",
+   "adet": 132,
+   "fiyat": 172.5,
+   "masraf": 11.38,
+   "zaman": "2026-11-23 17:30:00+03:00"
+  },
+  {
+   "emir": 14,
+   "gun": "2026-11-23",
+   "hisse": "RYGYO",
+   "yon": "AL",
+   "adet": 540,
+   "fiyat": 45.66,
+   "masraf": 12.33,
+   "zaman": "2026-11-23 17:30:00+03:00"
+  },
+  {
+   "emir": 15,
+   "gun": "2026-11-23",
+   "hisse": "AKSGY",
+   "yon": "AL",
+   "adet": 2890,
+   "fiyat": 8.39,
+   "masraf": 12.12,
+   "zaman": "2026-11-23 17:30:00+03:00"
+  },
+  {
+   "emir": 16,
+   "gun": "2026-11-23",
+   "hisse": "KLSYN",
+   "yon": "AL",
+   "adet": 1775,
+   "fiyat": 13.61,
+   "masraf": 12.08,
+   "zaman": "2026-11-23 17:30:00+03:00"
+  },
+  {
+   "emir": 17,
+   "gun": "2026-11-23",
+   "hisse": "INVES",
+   "yon": "AL",
+   "adet": 35,
+   "fiyat": 675.0,
+   "masraf": 11.81,
+   "zaman": "2026-11-23 17:30:00+03:00"
+  },
+  {
+   "emir": 18,
+   "gun": "2026-11-23",
+   "hisse": "GMTAS",
+   "yon": "AL",
+   "adet": 559,
+   "fiyat": 43.16,
+   "masraf": 12.06,
+   "zaman": "2026-11-23 17:30:00+03:00"
   }
  ],
  "degerleme": [
@@ -422,6 +564,14 @@
    "hisse": 360767.85,
    "toplam": 979317.53,
    "xu100": 11121.650390625,
+   "eksik": []
+  },
+  {
+   "gun": "2026-11-23",
+   "nakit": 651184.67,
+   "hisse": 329481.77,
+   "toplam": 980666.44,
+   "xu100": 11104.599609375,
    "eksik": []
   }
  ],
