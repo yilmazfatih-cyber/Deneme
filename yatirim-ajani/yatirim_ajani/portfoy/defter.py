@@ -30,6 +30,15 @@ def fiyat_adimi(fiyat: float) -> float:
     return 1.0
 
 
+def _simdi(simdi: datetime | None) -> pd.Timestamp:
+    """Şimdiki an İstanbul saatiyle. Verilmezse sistem saati saat dilimiyle alınır (konteyner UTC olabilir;
+    saf `datetime.now()` İstanbul diye okunursa 3 saat kayar)."""
+    if simdi is None:
+        return pd.Timestamp.now(tz=TZ)
+    t = pd.Timestamp(simdi)
+    return t.tz_localize(TZ) if t.tzinfo is None else t.tz_convert(TZ)
+
+
 def adima_yuvarla(fiyat: float, yon: str = "asagi") -> float:
     adim = fiyat_adimi(fiyat)
     n = fiyat / adim
@@ -81,7 +90,7 @@ class Defter:
         bas_s, bit_s = pencere.split("-")
         bas = pd.Timestamp(f"{gun} {bas_s}", tz=TZ)
         bit = pd.Timestamp(f"{gun} {bit_s}", tz=TZ)
-        simdi_ts = pd.Timestamp(simdi or datetime.now()).tz_localize(TZ) if (simdi or datetime.now()).tzinfo is None else pd.Timestamp(simdi)
+        simdi_ts = _simdi(simdi)
         if bas <= simdi_ts:
             raise ValueError(f"Geriye dönük emir yok: pencere {bas} şu andan ({simdi_ts}) önce")
         if bit <= bas:
@@ -115,8 +124,7 @@ class Defter:
     def isle(self, cubuk_getir, simdi: datetime | None = None) -> list[dict]:
         """Penceresi geçmiş bekleyen emirleri gerçek çubuklarla doldurur. `cubuk_getir(hisse, gun) -> DataFrame`
         (dizin yerel saat, sütunlar acilis/yuksek/dusuk/kapanis; 5 dk tercih, yoksa 1 saat)."""
-        simdi_ts = pd.Timestamp(simdi or datetime.now())
-        simdi_ts = simdi_ts.tz_localize(TZ) if simdi_ts.tzinfo is None else simdi_ts.tz_convert(TZ)
+        simdi_ts = _simdi(simdi)
         sonuc = []
         for e in self.veri["emirler"]:
             if e["durum"] != "bekliyor":

@@ -59,3 +59,13 @@ def test_limit_al_dolar_ve_dolmaz(tmp_path):
     satir = d.degerle("2026-11-10", {"CCC": 52.0}, 11000.0)
     assert satir["hisse"] == pytest.approx(520.0)
     assert "CCC" in d.rapor({"CCC": 52.0})
+
+
+def test_simdi_saat_dilimli():
+    from yatirim_ajani.portfoy.defter import TZ, _simdi
+
+    t = _simdi(None)
+    assert str(t.tz) == str(TZ)
+    import pandas as pd
+
+    assert abs((t - pd.Timestamp.now(tz="UTC")).total_seconds()) < 5
