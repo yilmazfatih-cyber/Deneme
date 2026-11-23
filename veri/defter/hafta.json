@@ -201,6 +201,104 @@
    "durum": "bekliyor",
    "neden": "Zarar-kes: 20 Kas kapanışı 43,80 ≤ maliyet×0,93 (43,80); HAFTA.md kuralı, piyasa emri",
    "dolum": null
+  },
+  {
+   "id": 12,
+   "verildi": "2026-11-23T13:29:51.867170+03:00",
+   "gun": "2026-11-23",
+   "hisse": "OZYSR",
+   "yon": "AL",
+   "adet": 1786,
+   "limit": 13.99,
+   "tip": "LIMIT",
+   "pencere": "17:00-17:50",
+   "durum": "bekliyor",
+   "neden": "Küçük hisse kolu (HAFTA.md 1b): BIST100 dışı, 60g hacim ≥20 mn TL, 52h zirveye yakın beşte bir; pay %2,5; limit 20 Kas kapanış +%1; stop maliyet −%12",
+   "dolum": null
+  },
+  {
+   "id": 13,
+   "verildi": "2026-11-23T13:29:53.927832+03:00",
+   "gun": "2026-11-23",
+   "hisse": "BAHKM",
+   "yon": "AL",
+   "adet": 132,
+   "limit": 188.4,
+   "tip": "LIMIT",
+   "pencere": "17:00-17:50",
+   "durum": "bekliyor",
+   "neden": "Küçük hisse kolu (HAFTA.md 1b): BIST100 dışı, 60g hacim ≥20 mn TL, 52h zirveye yakın beşte bir; pay %2,5; limit 20 Kas kapanış +%1; stop maliyet −%12",
+   "dolum": null
+  },
+  {
+   "id": 14,
+   "verildi": "2026-11-23T13:29:55.522492+03:00",
+   "gun": "2026-11-23",
+   "hisse": "RYGYO",
+   "yon": "AL",
+   "adet": 540,
+   "limit": 46.24,
+   "tip": "LIMIT",
+   "pencere": "17:00-17:50",
+   "durum": "bekliyor",
+   "neden": "Küçük hisse kolu (HAFTA.md 1b): BIST100 dışı, 60g hacim ≥20 mn TL, 52h zirveye yakın beşte bir; pay %2,5; limit 20 Kas kapanış +%1; stop maliyet −%12",
+   "dolum": null
+  },
+  {
+   "id": 15,
+   "verildi": "2026-11-23T13:29:57.235388+03:00",
+   "gun": "2026-11-23",
+   "hisse": "AKSGY",
+   "yon": "AL",
+   "adet": 2890,
+   "limit": 8.65,
+   "tip": "LIMIT",
+   "pencere": "17:00-17:50",
+   "durum": "bekliyor",
+   "neden": "Küçük hisse kolu (HAFTA.md 1b): BIST100 dışı, 60g hacim ≥20 mn TL, 52h zirveye yakın beşte bir; pay %2,5; limit 20 Kas kapanış +%1; stop maliyet −%12",
+   "dolum": null
+  },
+  {
+   "id": 16,
+   "verildi": "2026-11-23T13:29:58.841084+03:00",
+   "gun": "2026-11-23",
+   "hisse": "KLSYN",
+   "yon": "AL",
+   "adet": 1775,
+   "limit": 14.08,
+   "tip": "LIMIT",
+   "pencere": "17:00-17:50",
+   "durum": "bekliyor",
+   "neden": "Küçük hisse kolu (HAFTA.md 1b): BIST100 dışı, 60g hacim ≥20 mn TL, 52h zirveye yakın beşte bir; pay %2,5; limit 20 Kas kapanış +%1; stop maliyet −%12",
+   "dolum": null
+  },
+  {
+   "id": 17,
+   "verildi": "2026-11-23T13:30:00.631338+03:00",
+   "gun": "2026-11-23",
+   "hisse": "INVES",
+   "yon": "AL",
+   "adet": 35,
+   "limit": 701.5,
+   "tip": "LIMIT",
+   "pencere": "17:00-17:50",
+   "durum": "bekliyor",
+   "neden": "Küçük hisse kolu (HAFTA.md 1b): BIST100 dışı, 60g hacim ≥20 mn TL, 52h zirveye yakın beşte bir; pay %2,5; limit 20 Kas kapanış +%1; stop maliyet −%12",
+   "dolum": null
+  },
+  {
+   "id": 18,
+   "verildi": "2026-11-23T13:30:02.155232+03:00",
+   "gun": "2026-11-23",
+   "hisse": "GMTAS",
+   "yon": "AL",
+   "adet": 559,
+   "limit": 44.7,
+   "tip": "LIMIT",
+   "pencere": "17:00-17:50",
+   "durum": "bekliyor",
+   "neden": "Küçük hisse kolu (HAFTA.md 1b): BIST100 dışı, 60g hacim ≥20 mn TL, 52h zirveye yakın beşte bir; pay %2,5; limit 20 Kas kapanış +%1; stop maliyet −%12",
+   "dolum": null
   }
  ],
  "islemler": [
@@ -332,5 +430,5 @@
   "2026-11-09 09:40 sabah: KCHOL ve BIMAS 3Ç bilançoları bugün açıklanıyor; alımlar Salı'ya ertelendi. TUPRS (6 Kas, beklenti üstü) ve AHGAZ (9 aylık açıklandı) alımları duruyor.",
   "2026-11-14 13:55 haftalık değerlendirme (Cuma 20:26 rutini oturum kapalı olduğu için Cumartesi yapıldı): dört tez de geçerli, pozisyonlar Hafta 2'ye taşınıyor; Pazartesi 16 Kas için emir yok. Kaçırılan kural: Çarşamba 11 Kas 16:25'te ikinci dilim koşulu sağlanmıştı (XU100 11.731 > 11.470; 3/4 pozisyon maliyet üstünde), o günün rutini çalışmadığı için alım yazılmadı; geriye dönük emir yazılmaz."
  ],
- "sayac": 11
+ "sayac": 18
 }
