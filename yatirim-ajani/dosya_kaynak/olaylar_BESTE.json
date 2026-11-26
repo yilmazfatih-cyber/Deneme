@@ -1,0 +1,71 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "BESTE",
+   "sektor": null,
+   "baslangic": "2026-02-27",
+   "bitis": "2026-02-27",
+   "kamuya_acilma": "2026-02-27 18:20",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: 2025 Dönemine İlişkin Kar Payı Dağıtılmaması Hususunda Yönetim Kurulu Kararı Hakkında.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1562887"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "BESTE",
+   "sektor": null,
+   "baslangic": "2026-02-09",
+   "bitis": "2026-02-09",
+   "kamuya_acilma": "2026-02-09 14:41",
+   "tur": "haber",
+   "baslik": "Halka arzda yüzde 5 üstü pay alanların listesi",
+   "anlam": "Halka arz ya da pay satışında yüzde 5 ve üzeri pay alan yatırımcılar açıklandı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "halka_arz_5"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1554750"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

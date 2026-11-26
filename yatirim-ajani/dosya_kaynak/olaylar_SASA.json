@@ -245,6 +245,171 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "SASA",
+   "sektor": null,
+   "baslangic": "2024-03-08",
+   "bitis": "2024-03-08",
+   "kamuya_acilma": "2024-03-08 13:29",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1256794"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "SASA",
+   "sektor": null,
+   "baslangic": "2024-08-27",
+   "bitis": "2024-08-27",
+   "kamuya_acilma": "2024-08-27 18:42",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1328304"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "SASA",
+   "sektor": null,
+   "baslangic": "2025-04-15",
+   "bitis": "2025-04-15",
+   "kamuya_acilma": "2025-04-15 18:11",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1426227"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "SASA",
+   "sektor": null,
+   "baslangic": "2026-05-05",
+   "bitis": "2026-05-05",
+   "kamuya_acilma": "2026-05-05 17:08",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1601188"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "SASA",
+   "sektor": null,
+   "baslangic": "2024-06-06",
+   "bitis": "2024-06-06",
+   "kamuya_acilma": "2024-06-06 08:53",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımı kararı",
+   "anlam": "Bedelsiz sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Artırımına İlişkin Yönetim Kurulu Kararı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1295222"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

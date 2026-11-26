@@ -1,0 +1,104 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "MNDTR",
+   "sektor": null,
+   "baslangic": "2024-02-01",
+   "bitis": "2024-02-01",
+   "kamuya_acilma": "2024-02-01 14:42",
+   "tur": "bedelli",
+   "baslik": "Bedelli sermaye artırımı kararı",
+   "anlam": "Bedelli sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelli Sermaye Arttırımına İlişkin Revize Edilen Yönetim Kurulu Kararı",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelli_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1246042"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MNDTR",
+   "sektor": null,
+   "baslangic": "2024-02-09",
+   "bitis": "2024-02-09",
+   "kamuya_acilma": "2024-02-09 15:45",
+   "tur": "bedelli",
+   "baslik": "Bedelli sermaye artırımına SPK onayı",
+   "anlam": "Bedelli sermaye artırımına SPK onayı KAP'ta açıklandı. KAP özeti: Bedelli Sermaye artırımının Sermaye Piyasası Kurulu tarafından onaylanması",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelli_onay"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1248514"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MNDTR",
+   "sektor": null,
+   "baslangic": "2026-10-01",
+   "bitis": "2026-10-01",
+   "kamuya_acilma": "2026-10-01 19:25",
+   "tur": "birlesme_devralma",
+   "baslik": "Birleşme işlemine ilişkin bildirim",
+   "anlam": "Şirket birleşme/bölünme sürecine ilişkin bildirim yaptı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "birlesme"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1670999"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

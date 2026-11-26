@@ -1,0 +1,203 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "PAPIL",
+   "sektor": null,
+   "baslangic": "2024-09-17",
+   "bitis": "2024-09-17",
+   "kamuya_acilma": "2024-09-17 18:49",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1335048"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "PAPIL",
+   "sektor": null,
+   "baslangic": "2025-06-25",
+   "bitis": "2025-06-25",
+   "kamuya_acilma": "2025-06-25 18:07",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1451981"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "PAPIL",
+   "sektor": null,
+   "baslangic": "2024-07-02",
+   "bitis": "2024-07-02",
+   "kamuya_acilma": "2024-07-02 18:31",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımı kararı",
+   "anlam": "Bedelsiz sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Artırımına İlişkin Yönetim Kurulu Kararı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1304710"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "PAPIL",
+   "sektor": null,
+   "baslangic": "2024-09-24",
+   "bitis": "2024-09-24",
+   "kamuya_acilma": "2024-09-24 19:39",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımı kararı",
+   "anlam": "Bedelsiz sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Artırımına İlişkin Yönetim Kurulu Kararı - İç Kaynak Dağılımı Revize",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1337448"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "PAPIL",
+   "sektor": null,
+   "baslangic": "2024-11-22",
+   "bitis": "2024-11-22",
+   "kamuya_acilma": "2024-11-22 09:56",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımına SPK onayı",
+   "anlam": "Bedelsiz sermaye artırımına SPK onayı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Arttırımına İlişkin SPK Onayı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_onay"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1359766"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "PAPIL",
+   "sektor": null,
+   "baslangic": "2025-12-18",
+   "bitis": "2025-12-18",
+   "kamuya_acilma": "2025-12-18 21:21",
+   "tur": "birlesme_devralma",
+   "baslik": "Birleşme işlemine ilişkin bildirim",
+   "anlam": "Şirket birleşme/bölünme sürecine ilişkin bildirim yaptı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "birlesme"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1527881"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

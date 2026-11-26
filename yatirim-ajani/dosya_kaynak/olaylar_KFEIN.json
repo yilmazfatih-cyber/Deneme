@@ -1,0 +1,71 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "KFEIN",
+   "sektor": null,
+   "baslangic": "2025-04-07",
+   "bitis": "2025-04-07",
+   "kamuya_acilma": "2025-04-07 19:04",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımı kararı",
+   "anlam": "Bedelsiz sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Artırımına İlişkin Yönetim Kurulu Kararı ve SPK Başvurusu",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1419049"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KFEIN",
+   "sektor": null,
+   "baslangic": "2025-08-04",
+   "bitis": "2025-08-04",
+   "kamuya_acilma": "2025-08-04 17:26",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımına SPK onayı",
+   "anlam": "Bedelsiz sermaye artırımına SPK onayı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Artırımına İlişkin SPK Onayı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_onay"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1471817"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

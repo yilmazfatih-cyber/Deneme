@@ -1,0 +1,137 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "ATLAS",
+   "sektor": null,
+   "baslangic": "2024-01-17",
+   "bitis": "2024-01-17",
+   "kamuya_acilma": "2024-01-17 18:14",
+   "tur": "bedelli",
+   "baslik": "Bedelli sermaye artırımı kararı",
+   "anlam": "Bedelli sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelli Sermaye Artırımına İlişkin Yönetim Kurulu Kararı",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelli_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1241112"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ATLAS",
+   "sektor": null,
+   "baslangic": "2024-05-13",
+   "bitis": "2024-05-13",
+   "kamuya_acilma": "2024-05-13 18:35",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: Kar Payı Dağıtımına İlişkin Yönetim Kurulu Teklifi",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1285810"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ATLAS",
+   "sektor": null,
+   "baslangic": "2025-04-29",
+   "bitis": "2025-04-29",
+   "kamuya_acilma": "2025-04-29 19:41",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: Kar Payı Dağıtımına İlişkin Yönetim Kurulu Kararı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1431202"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ATLAS",
+   "sektor": null,
+   "baslangic": "2026-04-16",
+   "bitis": "2026-04-16",
+   "kamuya_acilma": "2026-04-16 19:27",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: Kar Payı Dağıtımına İlişkin Yönetim Kurulu Teklifi",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1594440"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

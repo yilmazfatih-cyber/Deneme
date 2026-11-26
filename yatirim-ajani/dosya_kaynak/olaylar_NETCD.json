@@ -1,0 +1,104 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "NETCD",
+   "sektor": null,
+   "baslangic": "2026-10-19",
+   "bitis": "2026-10-19",
+   "kamuya_acilma": "2026-10-19 15:38",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1683695"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "NETCD",
+   "sektor": null,
+   "baslangic": "2026-04-16",
+   "bitis": "2026-04-16",
+   "kamuya_acilma": "2026-04-16 16:52",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: Yönetim Kurulu kar dağıtım teklifinin Genel Kurul tarafından onaylanması.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1594289"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "NETCD",
+   "sektor": null,
+   "baslangic": "2026-01-31",
+   "bitis": "2026-01-31",
+   "kamuya_acilma": "2026-01-31 20:40",
+   "tur": "haber",
+   "baslik": "Halka arzda yüzde 5 üstü pay alanların listesi",
+   "anlam": "Halka arz ya da pay satışında yüzde 5 ve üzeri pay alan yatırımcılar açıklandı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "halka_arz_5"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1550906"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

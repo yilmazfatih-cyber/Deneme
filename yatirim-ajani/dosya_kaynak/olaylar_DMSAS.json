@@ -1,0 +1,71 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "DMSAS",
+   "sektor": null,
+   "baslangic": "2024-02-09",
+   "bitis": "2024-02-09",
+   "kamuya_acilma": "2024-02-09 09:26",
+   "tur": "bedelli",
+   "baslik": "Bedelli sermaye artırımına SPK onayı",
+   "anlam": "Bedelli sermaye artırımına SPK onayı KAP'ta açıklandı. KAP özeti: Bedelli Sermaye Artırımına İlişkin SPK Onayı",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelli_onay"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1248430"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "DMSAS",
+   "sektor": null,
+   "baslangic": "2024-03-19",
+   "bitis": "2024-03-19",
+   "kamuya_acilma": "2024-03-19 14:43",
+   "tur": "haber",
+   "baslik": "Halka arzda yüzde 5 üstü pay alanların listesi",
+   "anlam": "Halka arz ya da pay satışında yüzde 5 ve üzeri pay alan yatırımcılar açıklandı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "halka_arz_5"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1260177"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

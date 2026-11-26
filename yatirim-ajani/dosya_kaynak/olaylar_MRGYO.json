@@ -1,0 +1,203 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "MRGYO",
+   "sektor": null,
+   "baslangic": "2024-06-20",
+   "bitis": "2024-06-20",
+   "kamuya_acilma": "2024-06-20 15:48",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımı kararı",
+   "anlam": "Bedelsiz sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Artırımı Yönetim Kurulu Kararı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1300184"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MRGYO",
+   "sektor": null,
+   "baslangic": "2024-11-29",
+   "bitis": "2024-11-29",
+   "kamuya_acilma": "2024-11-29 19:13",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımına SPK onayı",
+   "anlam": "Bedelsiz sermaye artırımına SPK onayı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Artırımına İlişkin SPK Onayı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_onay"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1361599"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MRGYO",
+   "sektor": null,
+   "baslangic": "2025-01-28",
+   "bitis": "2025-01-28",
+   "kamuya_acilma": "2025-01-28 19:17",
+   "tur": "bedelli",
+   "baslik": "Bedelli sermaye artırımı kararı",
+   "anlam": "Bedelli sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelli Sermaye Artırımı Yönetim Kurulu Kararı",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelli_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1385477"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MRGYO",
+   "sektor": null,
+   "baslangic": "2025-04-03",
+   "bitis": "2025-04-03",
+   "kamuya_acilma": "2025-04-03 21:11",
+   "tur": "bedelli",
+   "baslik": "Bedelli sermaye artırımı kararı",
+   "anlam": "Bedelli sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelli Sermaye artırımı Yönetim Kurulu kararı güncellemesi hakkında",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelli_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1417341"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MRGYO",
+   "sektor": null,
+   "baslangic": "2024-07-02",
+   "bitis": "2024-07-02",
+   "kamuya_acilma": "2024-07-02 22:58",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: Kar Payı Dağıtımına İlişkin Yönetim Kurulu Kararı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1304780"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MRGYO",
+   "sektor": null,
+   "baslangic": "2026-03-11",
+   "bitis": "2026-03-11",
+   "kamuya_acilma": "2026-03-11 14:17",
+   "tur": "haber",
+   "baslik": "Halka arzda yüzde 5 üstü pay alanların listesi",
+   "anlam": "Halka arz ya da pay satışında yüzde 5 ve üzeri pay alan yatırımcılar açıklandı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "halka_arz_5"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1570299"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

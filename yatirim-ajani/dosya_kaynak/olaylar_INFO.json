@@ -1,0 +1,203 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "INFO",
+   "sektor": null,
+   "baslangic": "2026-09-04",
+   "bitis": "2026-09-04",
+   "kamuya_acilma": "2026-09-04 18:26",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1659179"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "INFO",
+   "sektor": null,
+   "baslangic": "2024-05-02",
+   "bitis": "2024-05-02",
+   "kamuya_acilma": "2024-05-02 09:46",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımı kararı",
+   "anlam": "Bedelsiz sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelsiz sermaye artırımına ilişkin yönetim kurulu kararı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1280396"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "INFO",
+   "sektor": null,
+   "baslangic": "2024-09-10",
+   "bitis": "2024-09-10",
+   "kamuya_acilma": "2024-09-10 18:59",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımı kararı",
+   "anlam": "Bedelsiz sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Artırımına İlişkin Yönetim Kurulu Kararının 31.03.2024 Finansal Verileri Doğrultusunda Revize Edilmesi",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1332663"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "INFO",
+   "sektor": null,
+   "baslangic": "2026-06-26",
+   "bitis": "2026-06-26",
+   "kamuya_acilma": "2026-06-26 18:12",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımı kararı",
+   "anlam": "Bedelsiz sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelsiz sermaye artırımına ilişkin yönetim kurulu kararı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1621172"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "INFO",
+   "sektor": null,
+   "baslangic": "2024-11-26",
+   "bitis": "2024-11-26",
+   "kamuya_acilma": "2024-11-26 16:06",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımına SPK onayı",
+   "anlam": "Bedelsiz sermaye artırımına SPK onayı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Artırımına İlişkin SPK Onayı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_onay"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1360497"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "INFO",
+   "sektor": null,
+   "baslangic": "2026-09-11",
+   "bitis": "2026-09-11",
+   "kamuya_acilma": "2026-09-11 01:00",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımına SPK onayı",
+   "anlam": "Bedelsiz sermaye artırımına SPK onayı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Artırımına İlişkin SPK Onayı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_onay"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1661735"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

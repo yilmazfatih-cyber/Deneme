@@ -1,0 +1,71 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "KRDMA",
+   "sektor": null,
+   "baslangic": "2024-08-27",
+   "bitis": "2024-08-27",
+   "kamuya_acilma": "2024-08-27 09:31",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1328031"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KRDMA",
+   "sektor": null,
+   "baslangic": "2026-09-25",
+   "bitis": "2026-09-25",
+   "kamuya_acilma": "2026-09-25 18:49",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1668336"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

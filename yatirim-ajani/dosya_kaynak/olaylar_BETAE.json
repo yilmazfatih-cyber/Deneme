@@ -1,0 +1,138 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "BETAE",
+   "sektor": null,
+   "baslangic": "2026-07-01",
+   "bitis": "2026-07-01",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Beta Enerji Borsa İstanbul Yıldız Pazar'da işlem görmeye başladı",
+   "anlam": "Halka arz fiyatı 40 TL olan BETAE payları 1 Temmuz 2026'da işleme başladı ve ilk gün %10 tavan primle 44 TL'den açıldı. Hakim ortaklar 1 yıl satış yapmama taahhüdü verdi.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "evet",
+   "guven": 0.85,
+   "etiketler": [
+    "halka_arz",
+    "Yildiz_Pazar"
+   ],
+   "kaynaklar": [
+    "https://www.borsaistanbul.com/duyuru/15495/borsa-istanbulda-gong-beta-enerji-icin-caldi",
+    "https://www.hisse.net/haber/amp/halka-arzina-14-kat-talep-gelmisti-betae-borsada-tavanla-basladi-83047"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "BETAE",
+   "sektor": null,
+   "baslangic": "2026-07-30",
+   "bitis": "2026-07-30",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Beta Enerji fiyat istikrarı döneminin sona erdiğini bildirdi",
+   "anlam": "30 Temmuz 2026 tarihli KAP bildirimiyle fiyat istikrarı işlemleri dönemi sona erdi.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "evet",
+   "guven": 0.5,
+   "etiketler": [
+    "fiyat_istikrari"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/tr/api/BildirimPdf/1639800"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "BETAE",
+   "sektor": null,
+   "baslangic": "2026-08-14",
+   "bitis": "2026-08-14",
+   "kamuya_acilma": null,
+   "tur": "yatirim",
+   "baslik": "Beta Enerji'nin yapay zekâ tabanlı transformatör projesi TÜBİTAK desteği aldı",
+   "anlam": "14 Ağustos 2026 KAP bildirimine göre şirketin yapay zekâ tabanlı transformatör projesi Türkiye Yeşil Sanayi Projesi kapsamında TÜBİTAK desteği kazandı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.55,
+   "etiketler": [
+    "TUBITAK",
+    "hibe"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/tr/api/BildirimPdf/1649843",
+    "https://www.borsatek.com/?p=448918"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "BETAE",
+   "sektor": null,
+   "baslangic": "2026-10-20",
+   "bitis": "2026-10-20",
+   "kamuya_acilma": "2026-10-20 19:40",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1684668"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

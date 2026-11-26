@@ -1,0 +1,302 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "MAGEN",
+   "sektor": null,
+   "baslangic": "2024-01-02",
+   "bitis": "2024-01-02",
+   "kamuya_acilma": "2024-01-02 18:11",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1231511"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MAGEN",
+   "sektor": null,
+   "baslangic": "2025-03-21",
+   "bitis": "2025-03-21",
+   "kamuya_acilma": "2025-03-21 19:35",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1409990"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MAGEN",
+   "sektor": null,
+   "baslangic": "2026-02-13",
+   "bitis": "2026-02-13",
+   "kamuya_acilma": "2026-02-13 18:50",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1556664"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MAGEN",
+   "sektor": null,
+   "baslangic": "2026-06-12",
+   "bitis": "2026-06-12",
+   "kamuya_acilma": "2026-06-12 10:53",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1616623"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MAGEN",
+   "sektor": null,
+   "baslangic": "2025-06-27",
+   "bitis": "2025-06-27",
+   "kamuya_acilma": "2025-06-27 11:49",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımı kararı",
+   "anlam": "Bedelsiz sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Artırımına İlişkin Yönetim Kurulu Kararı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1452677"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MAGEN",
+   "sektor": null,
+   "baslangic": "2025-09-26",
+   "bitis": "2025-09-26",
+   "kamuya_acilma": "2025-09-26 17:31",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımına SPK onayı",
+   "anlam": "Bedelsiz sermaye artırımına SPK onayı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Artırımı ve Esas Sözleşme Tadili `ne İlişkin SPK Onayı Hk.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_onay"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1493422"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MAGEN",
+   "sektor": null,
+   "baslangic": "2024-05-09",
+   "bitis": "2024-05-09",
+   "kamuya_acilma": "2024-05-09 18:22",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: 2023 Yılı Kar Payı Dağıtımı Hakkında Yönetim Kurulu Teklifi",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1284277"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MAGEN",
+   "sektor": null,
+   "baslangic": "2025-04-28",
+   "bitis": "2025-04-28",
+   "kamuya_acilma": "2025-04-28 18:56",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: 2024 Yılı Kar Payı Dağıtımı Hakkında Yönetim Kurulu Teklifi",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1430477"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MAGEN",
+   "sektor": null,
+   "baslangic": "2026-07-02",
+   "bitis": "2026-07-02",
+   "kamuya_acilma": "2026-07-02 19:20",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: 2025 Yılı Kar Payı Dağıtımı Hakkında Yönetim Kurulu Teklifi",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1623379"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

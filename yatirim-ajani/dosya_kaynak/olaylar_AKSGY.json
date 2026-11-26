@@ -1,0 +1,237 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "AKSGY",
+   "sektor": null,
+   "baslangic": "2026-07-31",
+   "bitis": "2026-07-31",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "Akiş GYO 240 milyon TL'ye kadar pay geri alım programı başlattı",
+   "anlam": "Yönetim kurulu 31.07.2026'da 2026-2027 yıllarını kapsayan, en fazla 240 milyon TL fon ve 25 milyon TL nominal paya kadar geri alım programı belirledi.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.75,
+   "etiketler": [
+    "geri_alim",
+    "240_milyon"
+   ],
+   "kaynaklar": [
+    "https://www.getmidas.com/midasin-kulaklari/akis-gayrimenkul-240-milyon-tllik-pay-geri-alim-programi-baslatti-p-652475"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 240000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "AKSGY",
+   "sektor": null,
+   "baslangic": "2026-10-12",
+   "bitis": "2026-10-15",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "Akiş GYO Ekim 2026'da geri alım işlemleri yaptı",
+   "anlam": "12-15 Ekim 2026'da yaklaşık 9,32 TL ortalama fiyattan pay geri alındı; bir kaynak 12 Ekim'de 1,33 milyon TL nominal alım bildiriyor, rakamlar kaynaklar arasında farklı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.5,
+   "etiketler": [
+    "geri_alim",
+    "uygulama"
+   ],
+   "kaynaklar": [
+    "https://www.getmidas.com/midasin-kulaklari/akis-gayrimenkul-240-milyon-tllik-pay-geri-alim-programi-baslatti-p-652475",
+    "https://borsacoo.com/firma/AKSGY/bildirimler"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "AKSGY",
+   "sektor": null,
+   "baslangic": "2025-11-04",
+   "bitis": "2025-11-04",
+   "kamuya_acilma": null,
+   "tur": "borclanma",
+   "baslik": "Akiş GYO borçlanma aracı ihracı için SPK'ya başvurdu",
+   "anlam": "04.11.2025 tarihli başvuru sonrası SPK ihraç belgesini onayladı; tutar ve onay tarihi doğrulanamadı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.4,
+   "etiketler": [
+    "borclanma",
+    "spk_basvuru"
+   ],
+   "kaynaklar": [
+    "https://www.borsagundem.com.tr/spk-6-sirketin-borclanma-araci-ihrac-basvurusunu-onayladi-4"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "AKSGY",
+   "sektor": null,
+   "baslangic": "2024-10-14",
+   "bitis": "2024-10-14",
+   "kamuya_acilma": "2024-10-14 17:25",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımına SPK onayı",
+   "anlam": "Bedelsiz sermaye artırımına SPK onayı KAP'ta açıklandı. KAP özeti: Bedelsiz sermaye artışı SPK onayı hk.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_onay"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1348263"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "AKSGY",
+   "sektor": null,
+   "baslangic": "2024-03-29",
+   "bitis": "2024-03-29",
+   "kamuya_acilma": "2024-03-29 18:37",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: 2023 Yılı Kar Dağıtımına İlişkin Yönetim Kurulu Kararı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1264465"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "AKSGY",
+   "sektor": null,
+   "baslangic": "2025-03-10",
+   "bitis": "2025-03-10",
+   "kamuya_acilma": "2025-03-10 19:53",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: 2024 Yılı Kar Dağıtımına İlişkin Yönetim Kurulu Kararı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1403749"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "AKSGY",
+   "sektor": null,
+   "baslangic": "2026-03-03",
+   "bitis": "2026-03-03",
+   "kamuya_acilma": "2026-03-03 22:20",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: 2025 Yılı Kar Dağıtımına İlişkin Yönetim Kurulu Kararı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1565329"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

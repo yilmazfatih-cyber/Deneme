@@ -1,0 +1,71 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "DSTKF",
+   "sektor": null,
+   "baslangic": "2025-01-29",
+   "bitis": "2025-01-29",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Destek Finans Faktoring halka arzı talep toplamaya başladı",
+   "anlam": "Talepler 29-31 Ocak 2025'te 46,98 TL fiyatla toplandı; 83.333.333 TL nominal pay satıldı, halka açıklık %25. Paylar sonrasında DSTKF koduyla işlem görmeye başladı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "evet",
+   "guven": 0.7,
+   "etiketler": [
+    "halka_arz"
+   ],
+   "kaynaklar": [
+    "https://gedik.com/halka-arzlar/destek-finans-halka-arzi",
+    "https://www.ekonomigazetesi.com/sirket-haberleri/borsada-gong-destek-faktoring-icin-caldi-55710"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "DSTKF",
+   "sektor": null,
+   "baslangic": "2026-03-31",
+   "bitis": "2026-03-31",
+   "kamuya_acilma": "2026-03-31 18:28",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımı kararı",
+   "anlam": "Bedelsiz sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Artırımına İlişkin Revize Yönetim Kurulu Kararı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1580914"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

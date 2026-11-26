@@ -1,0 +1,171 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "EUPWR",
+   "sektor": null,
+   "baslangic": "2025-07-22",
+   "bitis": "2025-07-22",
+   "kamuya_acilma": null,
+   "tur": "ihale",
+   "baslik": "Europower bağlı ortaklığı Peak PV Solar 217,6 milyon TL'lik TEİAŞ ihalesini kazandı",
+   "anlam": "22 Temmuz 2025 KAP bildirimine göre bağlı ortaklık TEİAŞ ihalesini kazandı; sözleşme süresi imzadan itibaren 480 gün.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "ihale",
+    "TEIAS"
+   ],
+   "kaynaklar": [
+    "https://borsaatlas.com/2025/07/22/europower-enerji-2176-milyon-tllik-teias-ihalesini-kazandi-eupwr-acilista-yukseldi-hacim-rekoru-kirildi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 217600000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 16
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "EUPWR",
+   "sektor": null,
+   "baslangic": "2026-04-27",
+   "bitis": "2026-04-27",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Europower BEDAŞ trafo ihalesi için sözleşme imzaladı",
+   "anlam": "Arama özetine göre BEDAŞ ile nihai imza 27 Nisan 2026'da atılacaktı; sözleşme baz bedeli 2.255.000 USD.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.5,
+   "etiketler": [
+    "sozlesme",
+    "BEDAS",
+    "trafo"
+   ],
+   "kaynaklar": [
+    "https://www.borsagundem.com.tr/kazandigi-ihale-sonrasi-europowera-sozlesme-daveti-geldi"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 2255000,
+    "para_birimi": "USD",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "EUPWR",
+   "sektor": null,
+   "baslangic": "2024-06-26",
+   "bitis": "2024-06-26",
+   "kamuya_acilma": "2024-06-26 18:14",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: Kar Payı Dağıtımına Yönelik Yönetim Kurulu Teklifi",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1302190"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "EUPWR",
+   "sektor": null,
+   "baslangic": "2025-06-17",
+   "bitis": "2025-06-17",
+   "kamuya_acilma": "2025-06-17 18:26",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: Kar Payı Dağıtımına İlişkin Yönetim Kurulu Teklifi",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1449551"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "EUPWR",
+   "sektor": null,
+   "baslangic": "2026-05-21",
+   "bitis": "2026-05-21",
+   "kamuya_acilma": "2026-05-21 18:12",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: Kar Payı Dağıtımına İlişkin Yönetim Kurulu Teklifi",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1610040"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

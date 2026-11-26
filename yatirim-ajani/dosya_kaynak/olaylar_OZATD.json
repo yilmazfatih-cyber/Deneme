@@ -1,0 +1,170 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "OZATD",
+   "sektor": null,
+   "baslangic": "2025-04-16",
+   "bitis": "2025-04-16",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Özata Denizcilik üç yabancı firmayla 7,5 milyon dolarlık gemi onarım sözleşmesi imzaladı",
+   "anlam": "Şirket 16 Nisan 2025'te yabancı üç firmayla toplam 7,5 milyon ABD doları tutarında gemi bakım-onarım sözleşmesi bildirdi. Şirket 2025 iş hacmine olumlu katkı beklediğini açıkladı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.55,
+   "etiketler": [
+    "gemi_onarim",
+    "sozlesme"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/ozata-denizcilikten-ozatd-75-milyon-dolarlik-sozlesme/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 7500000,
+    "para_birimi": "USD",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "OZATD",
+   "sektor": null,
+   "baslangic": "2025-09-02",
+   "bitis": "2025-09-02",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Özata Denizcilik yabancı firmayla ikili gemi onarım sözleşmesi imzaladı (yaklaşık 113 milyon TL)",
+   "anlam": "Yabancı bir firmayla iki gemi onarım sözleşmesi bildirildi; tutar açıklama sırasında yaklaşık 113 milyon TL (yaklaşık 2,75 milyon ABD doları) olarak aktarıldı. Tutar sonradan revize edilmiş olabilir.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.45,
+   "etiketler": [
+    "gemi_onarim",
+    "sozlesme"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/ozata-denizcilik-ozatd-113-milyon-tllik-sozlesme-imzaladi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 113000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "OZATD",
+   "sektor": null,
+   "baslangic": "2025-12-17",
+   "bitis": "2025-12-17",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Özata Denizcilik dört yabancı firmayla 4,7 milyon dolarlık gemi bakım-onarım sözleşmesi imzaladı",
+   "anlam": "Dört yabancı firmayla toplam 4,7 milyon ABD doları tutarında gemi bakım ve onarım sözleşmeleri 17 Aralık 2025 itibarıyla yürürlüğe girdi.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.5,
+   "etiketler": [
+    "gemi_onarim",
+    "sozlesme"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/ozata-denizcilikten-4-7-milyon-dolarlik-yeni-sozlesme/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 4700000,
+    "para_birimi": "USD",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "OZATD",
+   "sektor": null,
+   "baslangic": "2026-05-20",
+   "bitis": "2026-05-20",
+   "kamuya_acilma": "2026-05-20 19:58",
+   "tur": "birlesme_devralma",
+   "baslik": "Birleşme işlemine ilişkin bildirim",
+   "anlam": "Şirket birleşme/bölünme sürecine ilişkin bildirim yaptı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "birlesme"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1609245"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "OZATD",
+   "sektor": null,
+   "baslangic": "2024-09-02",
+   "bitis": "2024-09-02",
+   "kamuya_acilma": "2024-09-02 10:28",
+   "tur": "haber",
+   "baslik": "Halka arzda yüzde 5 üstü pay alanların listesi",
+   "anlam": "Halka arz ya da pay satışında yüzde 5 ve üzeri pay alan yatırımcılar açıklandı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "halka_arz_5"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1329147"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

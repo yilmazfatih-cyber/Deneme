@@ -1,0 +1,237 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "ODINE",
+   "sektor": null,
+   "baslangic": "2025-06-11",
+   "bitis": "2025-06-11",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Odine Solutions 2024 kârından temettü dağıtmama kararı",
+   "anlam": "11 Haziran 2025 KAP duyurusunda 2024 hesap dönemi için vergi usul kayıtlarında 185,7 milyon TL net dönem kârı görünmesine rağmen kâr payı dağıtılmayacağı bildirildi.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.6,
+   "etiketler": [
+    "temettu",
+    "dagitilmayacak"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/odine-solutions-dagitilabilir-kar-var-temettu-yok/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ODINE",
+   "sektor": null,
+   "baslangic": "2026-01-02",
+   "bitis": "2026-01-02",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Odine Solutions Turkcell grup şirketlerinden sipariş aldı",
+   "anlam": "2 Ocak 2026 tarihli KAP duyurusu Turkcell grup şirketlerinden alınan siparişe ilişkindir; tutar arama özetinde yer almadı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.55,
+   "etiketler": [
+    "siparis",
+    "Turkcell"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/odine-teknoloji-odine-turkcell-grup-sirketlerinden-milyon-dolarlik-siparis-aldi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ODINE",
+   "sektor": null,
+   "baslangic": "2026-08-04",
+   "bitis": "2026-08-04",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Odine Solutions Türksat ile 1,85 milyon dolarlık sözleşme imzaladı",
+   "anlam": "4 Ağustos 2026 KAP duyurusuna göre Türksat'ın internet yönlendirici sistemleri projesi için hizmet ve donanım tedariki sözleşmesi imzalandı; tutar KDV hariç 1,85 milyon ABD doları (yaklaşık 87,5 milyon TL).",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.75,
+   "etiketler": [
+    "Turksat",
+    "sozlesme"
+   ],
+   "kaynaklar": [
+    "https://www.cnbce.com/borsa/1-milyon-850-bin-dolara-imza-atildi-borsadaki-teknoloji-sirketi-turksat-ile-anlasmayu-duyurdu-h34356",
+    "https://www.yatirimx.com.tr/sirket-haberleri/odineden-875-milyon-tllik-turksat-anlasmasi-geldi/22830"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 1850000,
+    "para_birimi": "USD",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ODINE",
+   "sektor": null,
+   "baslangic": "2026-09-18",
+   "bitis": "2026-09-18",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Odine Solutions Orange ile grup sözleşmesi imzaladı",
+   "anlam": "18 Eylül 2026 tarihli KAP duyurusu Orange SA ile imzalanan grup sözleşmesine ilişkindir; tutar arama özetinde yer almadı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.55,
+   "etiketler": [
+    "Orange",
+    "sozlesme"
+   ],
+   "kaynaklar": [
+    "https://www.cnbce.com/borsa/1-milyon-850-bin-dolara-imza-atildi-borsadaki-teknoloji-sirketi-turksat-ile-anlasmayu-duyurdu-h34356"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ODINE",
+   "sektor": null,
+   "baslangic": "2026-04-16",
+   "bitis": "2026-04-16",
+   "kamuya_acilma": "2026-04-16 09:02",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımı kararı",
+   "anlam": "Bedelsiz sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Artırımına İlişkin Yönetim Kurulu Kararı Hakkında",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1593984"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ODINE",
+   "sektor": null,
+   "baslangic": "2026-06-29",
+   "bitis": "2026-06-29",
+   "kamuya_acilma": "2026-06-29 23:34",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımı kararı",
+   "anlam": "Bedelsiz sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Artırımına İlişkin Revize Yönetim Kurulu Kararı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1621703"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ODINE",
+   "sektor": null,
+   "baslangic": "2024-03-18",
+   "bitis": "2024-03-18",
+   "kamuya_acilma": "2024-03-18 16:42",
+   "tur": "haber",
+   "baslik": "Halka arzda yüzde 5 üstü pay alanların listesi",
+   "anlam": "Halka arz ya da pay satışında yüzde 5 ve üzeri pay alan yatırımcılar açıklandı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "halka_arz_5"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1259849"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

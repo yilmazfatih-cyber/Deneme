@@ -1,0 +1,242 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "GESAN",
+   "sektor": null,
+   "baslangic": "2026-02-03",
+   "bitis": "2026-02-03",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Girişim Elektrik reaktif güç kompanzasyon sistemleri sözleşmeleri",
+   "anlam": "3 Şubat 2026'da Başkent ve Toroslar elektrik dağıtım şirketleriyle reaktif güç kompanzasyon sistemleri işi sözleşmeleri duyuruldu. Tutar özetlerde yok; Kasım 2026 ilave siparişleri bu sözleşme değerinin yaklaşık %24'üne denk.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.55,
+   "etiketler": [
+    "sozlesme",
+    "dagitim_sirketi"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/gesan-iki-dagitim-sirketinden-ilave-siparis-aldi/",
+    "https://www.endeks24.com/girisim-elektrik-gesan-ilave-siparis-aldi-iki-sozlesme-yuzde-24-buyudu"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GESAN",
+   "sektor": null,
+   "baslangic": "2026-06-08",
+   "bitis": "2026-06-08",
+   "kamuya_acilma": null,
+   "tur": "ihale",
+   "baslik": "Girişim Elektrik Bosna-Hersek Gračanica GES ihalesinde en avantajlı teklif",
+   "anlam": "8 Haziran 2026 özel durum açıklamasıyla EPBiH'nin Gračanica güneş santrali, trafo merkezi ve iletim hattı ihalesinde en avantajlı teklif sahibi olunduğu duyuruldu; finansman EBRD'den.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.6,
+   "etiketler": [
+    "ihale",
+    "bosna_hersek",
+    "EBRD"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/gesan-bosna-hersekte-dev-gunes-enerjisi-projesine-imza-atti/",
+    "https://www.cnbce.com/borsa/borsa-istanbuldaki-elektrik-sirketi-yurt-disinda-ebrd-destekli-ihaleyi-kazandi-h31223"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 26871200,
+    "para_birimi": "EUR",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GESAN",
+   "sektor": null,
+   "baslangic": "2026-09-11",
+   "bitis": "2026-09-11",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Girişim Elektrik Bosna-Hersek'te 26,9 milyon euroluk GES sözleşmesi imzaladı",
+   "anlam": "11 Eylül 2026'da EPBiH ile Gračanica GES, trafo merkezi ve iletim hattı sözleşmesi imzalandı; bedel KDV ve vergiler hariç 26.871.200 euro (yaklaşık 1,5 milyar TL).",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "sozlesme",
+    "bosna_hersek",
+    "ges"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/gesan-bosna-hersekte-dev-gunes-enerjisi-projesine-imza-atti/",
+    "https://www.uscmarkets.com/haberler/gesan-bosna-hersek-ges-sozlesmesi-26-9-milyon-euro"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 26871200,
+    "para_birimi": "EUR",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GESAN",
+   "sektor": null,
+   "baslangic": "2026-11-12",
+   "bitis": "2026-11-12",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Girişim Elektrik'e iki dağıtım şirketinden ilave sipariş",
+   "anlam": "12 Kasım 2026 KAP bildirimiyle Başkent ve Toroslar elektrik dağıtımdan toplam 26,8 milyon TL işçilik ve 2,9 milyon USD malzeme tutarında ilave sipariş alındı; malzemeyi iştirak Europower Enerji üretecek.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "siparis",
+    "dagitim_sirketi"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/gesan-iki-dagitim-sirketinden-ilave-siparis-aldi/",
+    "https://www.endeks24.com/girisim-elektrik-gesan-ilave-siparis-aldi-iki-sozlesme-yuzde-24-buyudu"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 2900000,
+    "para_birimi": "USD",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GESAN",
+   "sektor": null,
+   "baslangic": "2024-06-26",
+   "bitis": "2024-06-26",
+   "kamuya_acilma": "2024-06-26 18:17",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: Kar Payı Dağıtımına Yönelik Yönetim Kurulu Teklifi",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1302211"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GESAN",
+   "sektor": null,
+   "baslangic": "2025-06-17",
+   "bitis": "2025-06-17",
+   "kamuya_acilma": "2025-06-17 18:23",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: Kar Payı Dağıtımına Yönelik Yönetim Kurulu Teklifi",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1449548"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GESAN",
+   "sektor": null,
+   "baslangic": "2026-05-21",
+   "bitis": "2026-05-21",
+   "kamuya_acilma": "2026-05-21 18:11",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: Kar Payı Dağıtımına Yönelik Yönetim Kurulu Teklifi",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1610033"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

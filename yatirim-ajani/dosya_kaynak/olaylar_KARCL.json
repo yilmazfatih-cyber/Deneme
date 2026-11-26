@@ -1,0 +1,138 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "KARCL",
+   "sektor": null,
+   "baslangic": "2026-07-22",
+   "bitis": "2026-07-24",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Kardemir Çelik halka arz talep toplaması",
+   "anlam": "Kardemir Çelik Sanayi A.Ş. 128 milyon TL nominal paylarını 22-24 Temmuz 2026'da halka arz etti.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "evet",
+   "guven": 0.65,
+   "etiketler": [
+    "halka_arz"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/en/api/BildirimPdf/1637309",
+    "https://www.hisse.net/haber/kardemir-celik-in-borsada-islem-gorecegi-tarih-belli-oldu-86236"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KARCL",
+   "sektor": null,
+   "baslangic": "2026-07-31",
+   "bitis": "2026-07-31",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Kardemir Çelik Borsa İstanbul'da işlem görmeye başladı",
+   "anlam": "Paylar 31 Temmuz 2026'da KARCL.E koduyla Yıldız Pazar'da 35 TL baz fiyatla işlem görmeye başladı; ilk gün tavan 38,50 TL ile açıldı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "evet",
+   "guven": 0.75,
+   "etiketler": [
+    "halka_arz",
+    "borsa_giris"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/tr/api/BildirimPdf/1637309",
+    "https://rotaborsa.com/?p=465705"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KARCL",
+   "sektor": null,
+   "baslangic": "2026-08-11",
+   "bitis": "2026-09-10",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "KARCL için açığa satış ve kredili işlem yasağı tedbiri",
+   "anlam": "Volatiliteye dayalı tedbirle KARCL.E paylarında 11.08.2026 ile 10.09.2026 işlemleri arasında açığa satış ve kredili işlem yapılamadı; tedbir 19.08.2026 tarihli duyuruyla teyit edildi.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.55,
+   "etiketler": [
+    "tedbir",
+    "volatilite"
+   ],
+   "kaynaklar": [
+    "https://www.cnbce.com/borsa/karclde-dikkat-ceken-hareket-sirketten-kritik-aciklama-h37736"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KARCL",
+   "sektor": null,
+   "baslangic": "2026-10-06",
+   "bitis": "2026-10-06",
+   "kamuya_acilma": "2026-10-06 18:10",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1673644"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

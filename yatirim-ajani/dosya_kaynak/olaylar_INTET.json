@@ -1,0 +1,74 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "INTET",
+   "sektor": null,
+   "baslangic": "2026-10-26",
+   "bitis": "2026-10-26",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "İntetra'nın bağlı ortaklığı Tetra HGS 3 yıllık ücret toplama bakım sözleşmesi imzaladı",
+   "anlam": "Tetra HGS yurt içi kurumsal bir firmayla 26 Ekim 2026'da 3 yıllık (19 Ekim 2026 başlangıçlı) bakım sözleşmesi imzaladığını bildirdi; sözleşmenin 2025 konsolide hasılata oranı %11,05. Birim fiyat esaslı olduğundan tutar değişebilir.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.75,
+   "etiketler": [
+    "Tetra_HGS",
+    "bakim",
+    "sozlesme"
+   ],
+   "kaynaklar": [
+    "https://www.hisse.net/haber/intet-yeni-is-anlasmasini-duyurdu-3-yil-surecek-104200",
+    "https://paratic.com/intet-3-yillik-bakim-onarim-sozlesmesi-imzaladi-hisse-yukseldi/",
+    "https://www.uscmarkets.com/haberler/intet-tetra-hgs-ucret-toplama-bakim-sozlesmesi"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 11.05,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 36
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "INTET",
+   "sektor": null,
+   "baslangic": "2026-08-28",
+   "bitis": "2026-08-28",
+   "kamuya_acilma": "2026-08-28 11:47",
+   "tur": "haber",
+   "baslik": "Halka arzda yüzde 5 üstü pay alanların listesi",
+   "anlam": "Halka arz ya da pay satışında yüzde 5 ve üzeri pay alan yatırımcılar açıklandı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "halka_arz_5"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1655575"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

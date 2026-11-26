@@ -1,0 +1,174 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "OZYSR",
+   "sektor": null,
+   "baslangic": "2026-02-23",
+   "bitis": "2026-02-23",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "Özyaşar Tel %310 bedelsiz sermaye artırımı için SPK'ya başvurdu",
+   "anlam": "Şirket sermayesini iç kaynaklardan %310 artırmak için 23.02.2026'da SPK'ya başvurdu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "bedelsiz",
+    "spk_basvuru"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/ozyasar-tel-yuzde-310-bedelsiz-icin-spkya-basvurdu/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 310,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "OZYSR",
+   "sektor": null,
+   "baslangic": "2026-04-16",
+   "bitis": "2026-04-27",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "SPK Özyaşar Tel'in %310 bedelsiz sermaye artırımını onayladı",
+   "anlam": "Sermaye 103,2 milyon TL'den 423,12 milyon TL'ye çıkarıldı (iç kaynak 319,92 milyon TL). Onay 16 Nisan 2026 SPK bülteninde; hak kullanım 24 Nisan, kayıt 27 Nisan 2026. Bazı kaynaklar onayı 20 Nisan veriyor.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.85,
+   "etiketler": [
+    "bedelsiz",
+    "spk_onay",
+    "310"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/ozyasar-tel-ozysr-yuzde-310-bedelsiz-icin-onay-aldi/",
+    "https://www.getmidas.com/midasin-kulaklari/ozyasar-tel-ozysr-310-bedelsiz-sermaye-artirimi-nasil-gerceklesecek-p-404219",
+    "https://www.hisse.net/haber/ozyasar-tel-ozysr-bedelsiz-onayini-aldi-tarih-belli-oldu-75364"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 319920000,
+    "para_birimi": "TRY",
+    "oran": 310,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "OZYSR",
+   "sektor": null,
+   "baslangic": "2026-05-06",
+   "bitis": "2026-05-06",
+   "kamuya_acilma": null,
+   "tur": "yeni_is",
+   "baslik": "Özyaşar Tel'in ABD bağlı ortaklığı faaliyete başladı, ilk satışı yaptı",
+   "anlam": "ABD'deki bağlı ortaklık 6 Mayıs 2026'da faaliyete başladı ve 911.659 USD'lik ilk satışını yaptı; yıl sonu hedefi yaklaşık 9 milyon USD.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.45,
+   "etiketler": [
+    "abd",
+    "bagli_ortaklik",
+    "ihracat"
+   ],
+   "kaynaklar": [
+    "https://www.getmidas.com/canli-borsa/ozysr-hisse/haber/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 911659,
+    "para_birimi": "USD",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "OZYSR",
+   "sektor": null,
+   "baslangic": "2026-10-26",
+   "bitis": "2026-10-26",
+   "kamuya_acilma": "2026-10-26 05:52",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1687052"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "OZYSR",
+   "sektor": null,
+   "baslangic": "2024-05-27",
+   "bitis": "2024-05-27",
+   "kamuya_acilma": "2024-05-27 14:50",
+   "tur": "haber",
+   "baslik": "Halka arzda yüzde 5 üstü pay alanların listesi",
+   "anlam": "Halka arz ya da pay satışında yüzde 5 ve üzeri pay alan yatırımcılar açıklandı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "halka_arz_5"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1291191"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

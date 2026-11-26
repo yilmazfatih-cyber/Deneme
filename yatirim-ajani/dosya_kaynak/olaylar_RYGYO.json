@@ -1,0 +1,240 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "RYGYO",
+   "sektor": null,
+   "baslangic": "2025-11-20",
+   "bitis": "2025-11-20",
+   "kamuya_acilma": null,
+   "tur": "bedelli",
+   "baslik": "Reysaş GYO %50 bedelli ve %100 bedelsiz sermaye artırımı için SPK'ya başvurdu",
+   "anlam": "Yönetim kurulu çıkarılmış sermayenin 2 milyar TL'den bedelli %50 ve bedelsiz %100 artırılmasını kararlaştırdı; izahname onayı için 20.11.2025'te SPK'ya başvuruldu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "sermaye_artirimi",
+    "bedelli",
+    "bedelsiz"
+   ],
+   "kaynaklar": [
+    "https://www.capital.com.tr/piyasalar/borsa/reysas-gyo-3-milyar-tllik-sermaye-artirimi-icin-spkya-basvurdu",
+    "https://www.ekonomist.com.tr/borsa/yuzde-100-bedelsiz-yuzde-50-bedelli-kararini-duyurdu-67837"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 50,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "RYGYO",
+   "sektor": null,
+   "baslangic": "2026-04-20",
+   "bitis": "2026-04-20",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "Reysaş GYO bedelsiz sermaye artırım oranını %250'ye güncelledi",
+   "anlam": "20.04.2026 tarihli KAP bildirimine göre bedelsiz oran güncellemesi yapıldı ve hedef sermaye 8 milyar TL oldu. Bir kaynak SPK onayı için farklı oran (%300) bildiriyor; nihai oran ve onay tarihi doğrulanamadı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "bedelsiz",
+    "oran_guncelleme",
+    "8_milyar"
+   ],
+   "kaynaklar": [
+    "https://bigpara.hurriyet.com.tr/haberler/kap-haberleri/rygyo-reysas-gayrimenkul-yatirim-ortakligi-as-sermaye-artirimi-azaltimi-islemlerine-iliskin-bildirim_ID3483673/",
+    "https://www.hisse.net/haber/gayrimenkul-devinde-dev-bolunme-1000-lotunuz-2000-lot-olacak-42817"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 250,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "RYGYO",
+   "sektor": null,
+   "baslangic": "2026-04-29",
+   "bitis": "2026-04-29",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Reysaş GYO 2025 olağan genel kurulu yapıldı; kâr payı önerilmedi",
+   "anlam": "Şirket 2025 hesap dönemi için temettü önermedi; 29 Nisan 2026 genel kurul tutanağı KAP'a bildirildi.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "genel_kurul",
+    "temettu_yok"
+   ],
+   "kaynaklar": [
+    "https://bigpara.hurriyet.com.tr/haberler/kap-haberleri/rygyo-reysas-gayrimenkul-yatirim-ortakligi-as-genel-kurul-islemlerine-iliskin-bildirim_ID3494900/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "RYGYO",
+   "sektor": null,
+   "baslangic": "2025-02-03",
+   "bitis": "2025-02-03",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Reysaş GYO kayıtlı sermaye tavanı 15 milyar TL'ye yükseltildi",
+   "anlam": "SPK onayıyla kayıtlı sermaye tavanı 15 milyar TL'ye çıkarıldı ve 2029 sonuna kadar geçerli kılındı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.5,
+   "etiketler": [
+    "kayitli_sermaye",
+    "spk"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/reysas-gyo-rygyo-sermaye-tavanini-artiracak/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 15000000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "RYGYO",
+   "sektor": null,
+   "baslangic": "2026-07-31",
+   "bitis": "2026-07-31",
+   "kamuya_acilma": null,
+   "tur": "borclanma",
+   "baslik": "Reysaş GYO 2 milyar TL borçlanma aracı ihraç tavanı onaylandı",
+   "anlam": "31.07.2026 tarihli KAP bildirimine göre 2 milyar TL'lik borçlanma aracı ihracı için tavan onaylandı; tarih ikincil kaynağa dayanıyor.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.4,
+   "etiketler": [
+    "borclanma",
+    "ihrac_tavani"
+   ],
+   "kaynaklar": [
+    "https://borsacoo.com/firma/RYGYO/bildirimler"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 2000000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "RYGYO",
+   "sektor": null,
+   "baslangic": "2025-11-20",
+   "bitis": "2025-11-20",
+   "kamuya_acilma": "2025-11-20 13:45",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımı kararı",
+   "anlam": "Bedelsiz sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelli ve Bedelsiz Sermaye Artırımına İlişkin Yönetim Kurulu Kararı / SPK Başvuru Hk.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1518436"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "RYGYO",
+   "sektor": null,
+   "baslangic": "2024-07-23",
+   "bitis": "2024-07-23",
+   "kamuya_acilma": "2024-07-23 16:11",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımına SPK onayı",
+   "anlam": "Bedelsiz sermaye artırımına SPK onayı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Artırımı ve Esas Sözleşme Tadili SPK Onayı ile Bedelsiz Pay Alma Hak Kullanım Günü Hk",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_onay"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1314680"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

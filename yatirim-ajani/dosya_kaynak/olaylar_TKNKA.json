@@ -1,0 +1,104 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "TKNKA",
+   "sektor": null,
+   "baslangic": "2026-08-12",
+   "bitis": "2026-08-14",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Teknika Plast halka arz talep toplaması",
+   "anlam": "Teknika Plast Teknik Kalıp Plastik A.Ş. 31 milyon payı 85,40 TL fiyatla 12-14 Ağustos 2026'da halka arz etti; 492 bin bireysel yatırımcı katıldı, eşit dağıtım yapıldı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "evet",
+   "guven": 0.7,
+   "etiketler": [
+    "halka_arz"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/teknika-plast-tknka-kac-lot-verdi-halka-arz-sonuclari-aciklandi/",
+    "https://infoyatirim.com/halka-arz-takvimi/teknika-plast-teknik-kalip"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 2647400000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "TKNKA",
+   "sektor": null,
+   "baslangic": "2026-08-20",
+   "bitis": "2026-08-20",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Teknika Plast payları Yıldız Pazar'da işlem görmeye başlıyor",
+   "anlam": "KAP bildirimine göre paylar 20.08.2026'dan itibaren TKNKA.E koduyla Yıldız Pazar'da 85,40 TL baz fiyatla işlem görmeye başlayacak; fiili işlem günü ayrıca doğrulanmadı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "evet",
+   "guven": 0.55,
+   "etiketler": [
+    "halka_arz",
+    "borsa_giris"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/tr/api/BildirimPdf/1645150"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "TKNKA",
+   "sektor": null,
+   "baslangic": "2026-09-28",
+   "bitis": "2026-09-28",
+   "kamuya_acilma": "2026-09-28 18:53",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1669174"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

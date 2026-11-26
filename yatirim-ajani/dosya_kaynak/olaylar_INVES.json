@@ -1,0 +1,303 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "INVES",
+   "sektor": null,
+   "baslangic": "2025-03-27",
+   "bitis": "2025-03-27",
+   "kamuya_acilma": null,
+   "tur": "birlesme_devralma",
+   "baslik": "Investco Holding, bağlı ortaklığı üzerinden Erlab Teknoloji'nin %50 payını aldı",
+   "anlam": "REM GSYO, Erlab Teknoloji A.Ş.'nin %50 payını toplam 85 milyon TL bedelle edindi; bildirim 27.03.2025'te yayımlandı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.6,
+   "etiketler": [
+    "pay_edinimi",
+    "erlab",
+    "gsyo"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/en/api/BildirimPdf/1413483"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 85000000,
+    "para_birimi": "TRY",
+    "oran": 50,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "INVES",
+   "sektor": null,
+   "baslangic": "2026-02-25",
+   "bitis": "2026-02-25",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Investco Holding kayıtlı sermaye tavanını 20 milyar TL'ye yükseltti",
+   "anlam": "Tavan 1 milyar TL'den 20 milyar TL'ye çıkarıldı, geçerlilik 2029'a uzatıldı; SPK onaylı değişiklik 25.02.2026'da tescil edildi.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.65,
+   "etiketler": [
+    "kayitli_sermaye",
+    "spk"
+   ],
+   "kaynaklar": [
+    "https://www.getmidas.com/canli-borsa/inves-hisse/haber/",
+    "https://www.ekofin.net/sirket/detay/INVES/kap-haberleri"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 20000000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "INVES",
+   "sektor": null,
+   "baslangic": "2026-03-18",
+   "bitis": "2026-03-18",
+   "kamuya_acilma": null,
+   "tur": "yonetim",
+   "baslik": "Investco Holding'de bir yönetim kurulu üyesinin görevi sona erdi",
+   "anlam": "18.03.2026 tarihli kararla bir yönetim kurulu üyesinin üyeliği sona erdi.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.55,
+   "etiketler": [
+    "yonetim_kurulu"
+   ],
+   "kaynaklar": [
+    "https://www.getmidas.com/canli-borsa/inves-hisse/haber/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "INVES",
+   "sektor": null,
+   "baslangic": "2026-06-19",
+   "bitis": "2026-07-02",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "INVES'te Haziran-Temmuz 2026'da birden çok devre kesici durması",
+   "anlam": "Pay 19 Haziran, 22 Haziran ve 2 Temmuz 2026'da fiyat oynaklığı nedeniyle devre kesici ile işleme ara verdi.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.5,
+   "etiketler": [
+    "devre_kesici",
+    "volatilite"
+   ],
+   "kaynaklar": [
+    "https://www.getmidas.com/canli-borsa/inves-hisse/haber/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "INVES",
+   "sektor": null,
+   "baslangic": "2026-07-16",
+   "bitis": "2026-07-16",
+   "kamuya_acilma": null,
+   "tur": "yonetim",
+   "baslik": "Investco Holding yeni genel müdür atadı",
+   "anlam": "Fon Kurulu'nun 16.07.2026 tarihli kararıyla genel müdürlüğe yeni atama yapıldı; ilgili işlemler tamamlanınca göreve başlayacak.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "genel_mudur",
+    "atama"
+   ],
+   "kaynaklar": [
+    "https://borsacoo.com/firma/INVES/bildirimler"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "INVES",
+   "sektor": null,
+   "baslangic": "2024-01-04",
+   "bitis": "2024-01-04",
+   "kamuya_acilma": "2024-01-04 18:30",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1232698"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "INVES",
+   "sektor": null,
+   "baslangic": "2024-04-30",
+   "bitis": "2024-04-30",
+   "kamuya_acilma": "2024-04-30 18:30",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1279646"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "INVES",
+   "sektor": null,
+   "baslangic": "2024-09-23",
+   "bitis": "2024-09-23",
+   "kamuya_acilma": "2024-09-23 18:33",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1337049"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "INVES",
+   "sektor": null,
+   "baslangic": "2025-01-30",
+   "bitis": "2025-01-30",
+   "kamuya_acilma": "2025-01-30 18:30",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1386688"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

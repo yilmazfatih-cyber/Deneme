@@ -1,0 +1,335 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "KTLEV",
+   "sektor": null,
+   "baslangic": "2025-04-21",
+   "bitis": "2025-04-21",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Katılımevim 2024 kârından 198 milyon TL nakit temettü ödemesi",
+   "anlam": "Arama özetine göre 2024 kârından brüt 198 milyon TL temettü dağıtımı onaylandı; ödeme tarihi 21 Nisan 2025 olarak verildi.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "temettu"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/en/api/BildirimPdf/1409622",
+    "https://bigpara.hurriyet.com.tr/haberler/kap-haberleri/ktlev-katilimevim-tasarruf-finansman-a-s_ID102227926/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 198000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KTLEV",
+   "sektor": null,
+   "baslangic": "2025-05-30",
+   "bitis": "2025-05-30",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "Katılımevim %1.050 bedelsiz sermaye artırımına SPK onayı",
+   "anlam": "Arama özetine göre sermayenin %1.050 oranında bedelsiz artırımı için SPK onayı 30 Mayıs 2025 tarihli; hak kullanımı 4 Haziran 2025'ten başlayacak.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "bedelsiz",
+    "SPK"
+   ],
+   "kaynaklar": [
+    "https://www.borsagundem.com.tr/katilimevimin-bedelsiz-sermaye-artirimi-tarihi-netlesti"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 1050,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KTLEV",
+   "sektor": null,
+   "baslangic": "2026-03-12",
+   "bitis": "2026-03-12",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Katılımevim genel kurulu 800 milyon TL nakit temettüyü onayladı",
+   "anlam": "Arama özetine göre 12 Mart 2026 genel kurulunda 2025 kârından 800 milyon TL'nin nakit temettü olarak dağıtılmasına karar verildi.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "temettu",
+    "genel_kurul"
+   ],
+   "kaynaklar": [
+    "https://www.borsagundem.com.tr/katilimevim-2025-kar-dagitim-teklifini-genel-kurulda-onayladi"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 800000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KTLEV",
+   "sektor": null,
+   "baslangic": "2026-07-29",
+   "bitis": "2026-07-29",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "Katılımevim yaklaşık %238 bedelsiz artırıma SPK onayı",
+   "anlam": "Arama özetine göre SPK onayı 29 Temmuz 2026 tarihli; oran yaklaşık %238,16, bedelsiz pay alma hakkı 3 Ağustos 2026'da başlıyor.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.45,
+   "etiketler": [
+    "bedelsiz",
+    "SPK"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/en/api/BildirimPdf/1640054"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 238.16,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KTLEV",
+   "sektor": null,
+   "baslangic": "2024-04-30",
+   "bitis": "2024-04-30",
+   "kamuya_acilma": "2024-04-30 18:21",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1279600"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KTLEV",
+   "sektor": null,
+   "baslangic": "2026-06-18",
+   "bitis": "2026-06-18",
+   "kamuya_acilma": "2026-06-18 18:15",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımı kararı",
+   "anlam": "Bedelsiz sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelsiz Sermaye Artırımına İlişkin Alınan Yönetim Kurulu Kararının Revizesi Hakkında",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1618718"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KTLEV",
+   "sektor": null,
+   "baslangic": "2025-08-18",
+   "bitis": "2025-08-18",
+   "kamuya_acilma": "2025-08-18 18:20",
+   "tur": "bedelli",
+   "baslik": "Bedelli sermaye artırımı kararı",
+   "anlam": "Bedelli sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Bedelli Sermaye Artırımına İlişkin Yönetim Kurulu Kararı",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelli_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1479997"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KTLEV",
+   "sektor": null,
+   "baslangic": "2025-06-18",
+   "bitis": "2025-06-18",
+   "kamuya_acilma": "2025-06-18 18:36",
+   "tur": "bedelli",
+   "baslik": "Tahsisli sermaye artırımı kararı",
+   "anlam": "Tahsisli sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Tahsisli Sermaye Artırımına İlişkin Yönetim Kurulu Kararı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:tahsisli_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1450001"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KTLEV",
+   "sektor": null,
+   "baslangic": "2024-03-15",
+   "bitis": "2024-03-15",
+   "kamuya_acilma": "2024-03-15 17:12",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: 2023 Yılı Kar Dağıtımına İlişkin Yönetim Kurulu Önerisinin Kabul Edilmesi",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1259251"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KTLEV",
+   "sektor": null,
+   "baslangic": "2026-02-18",
+   "bitis": "2026-02-18",
+   "kamuya_acilma": "2026-02-18 22:40",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: Kar Payı Dağıtımına İlişkin Yönetim Kurulu Kararı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1558651"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

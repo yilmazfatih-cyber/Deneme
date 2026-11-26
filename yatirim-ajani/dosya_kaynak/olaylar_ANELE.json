@@ -1,0 +1,141 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "ANELE",
+   "sektor": null,
+   "baslangic": "2024-05-01",
+   "bitis": "2024-05-01",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Anel Elektrik İngiltere'de 154 milyon sterlinlik Shotton Mill projesi sözleşmesi imzaladı",
+   "anlam": "Anel Engineering & Contracting ile Shotton Mill Ltd. arasında mekanik ve elektrik işleri için 154 milyon sterlinlik sözleşme imzalandı (imza 1 Mayıs 2024; KAP duyurusu 1-2 Mayıs 2024).",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.55,
+   "etiketler": [
+    "Shotton",
+    "Ingiltere"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/yuzde-300-kazandiran-sirketten-milyon-sterlinlik-is-duyurusu/",
+    "https://www.finansopia.com/kap-bildirimleri/anel-elektrikten-anele-dev-proje/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ANELE",
+   "sektor": null,
+   "baslangic": "2026-07-24",
+   "bitis": "2026-07-24",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Anel Elektrik'in Shotton Mill sözleşmesi işveren talebiyle sonlandırıldı",
+   "anlam": "24 Temmuz 2026 KAP bildirimine göre işveren Shotton Mill Ltd., 154 milyon sterlinlik projenin sonlandırılmasını talep etti; projeyi yürüten bağlı ortaklık tasfiye sürecine girdi. Alacak tahsili ve kesin hesap görüşmeleri sürüyor, mali etki net değil.",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "Shotton",
+    "sonlandirma",
+    "tasfiye"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/tr/api/BildirimPdf/1636659",
+    "https://paratic.com/anel-elektrikten-kritik-proje-guncellemesi-shotton-millde-sonlandirma-talebi/",
+    "https://www.borsatek.com/anele-ingiltere-shotton-mill-projesi-sonlandi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ANELE",
+   "sektor": null,
+   "baslangic": "2025-10-03",
+   "bitis": "2025-10-03",
+   "kamuya_acilma": null,
+   "tur": "borclanma",
+   "baslik": "Anel Elektrik finansal sektör borçlarının yeniden yapılandırılmasını duyurdu",
+   "anlam": "3 Ekim 2025 tarihli KAP açıklaması finansal sektöre olan borçların yeniden yapılandırılmasına ilişkindir; süreç sonraki bildirimlerde devam ediyor olarak belirtildi.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.5,
+   "etiketler": [
+    "yeniden_yapilandirma",
+    "borc"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/tr/api/BildirimPdf/1571116"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ANELE",
+   "sektor": null,
+   "baslangic": "2026-11-16",
+   "bitis": "2026-11-16",
+   "kamuya_acilma": "2026-11-16 19:14",
+   "tur": "birlesme_devralma",
+   "baslik": "Birleşme işlemine ilişkin bildirim",
+   "anlam": "Şirket birleşme/bölünme sürecine ilişkin bildirim yaptı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "birlesme"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1698661"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

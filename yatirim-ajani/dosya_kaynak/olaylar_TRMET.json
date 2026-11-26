@@ -1,0 +1,72 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "TRMET",
+   "sektor": null,
+   "baslangic": "2026-10-01",
+   "bitis": "2026-10-01",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "TR Anadolu Metal Madencilik BIST 30 endeksine girdi",
+   "anlam": "Borsa İstanbul'un 21 Eylül 2026 dönemsel değerlendirmesine göre TRMET, 1 Ekim 2026'dan itibaren BIST 30'a dahil edildi (Destek Finans Faktoring yerine). Değişiklik 01.10-31.12.2026 dönemi için geçerli.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.8,
+   "etiketler": [
+    "endeks_degisikligi",
+    "BIST30"
+   ],
+   "kaynaklar": [
+    "https://www.foreks.com/haber/detay/6ab1fd2f24008d7d43734f40/FRKS/tr/borsa-istanbul-endeks-degisikliklerini-acikladi-bist-30-a-destek-finans-yerine-tr-anadolu-metal-madencilik-giriyor-22-09-26/",
+    "https://borsaistanbul.com/duyuru/15598/bist-pay-endeksleri-donemsel-degisiklikleri"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "TRMET",
+   "sektor": null,
+   "baslangic": "2025-09-25",
+   "bitis": "2025-09-25",
+   "kamuya_acilma": "2025-09-25 18:12",
+   "tur": "temettu",
+   "baslik": "Kâr payı dağıtımına ilişkin yönetim kurulu kararı",
+   "anlam": "Yönetim kurulunun kâr payı önerisi KAP'ta açıklandı. KAP özeti: 2016 - 2024 Yılı Kar Payı Dağıtımı Hakkında Yönetim Kurulu Teklifi",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "kar_payi:yk_karari"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1493074"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

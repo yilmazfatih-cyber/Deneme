@@ -1,0 +1,105 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "KPEKS",
+   "sektor": null,
+   "baslangic": "2026-08-12",
+   "bitis": "2026-08-14",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Kapeks Kimya halka arz talep toplaması",
+   "anlam": "Kapeks Kimya Sanayi A.Ş. payları 94,00 TL fiyatla 12-14 Ağustos 2026'da talep topladı. Halka arz büyüklüğü yaklaşık 2,36 milyar TL, talep yaklaşık üç katı oldu.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "evet",
+   "guven": 0.7,
+   "etiketler": [
+    "halka_arz"
+   ],
+   "kaynaklar": [
+    "https://www.capital.com.tr/piyasalar/borsa/kapeks-kimya-halka-arz-sonuclari-aciklandi-kisi-basi-kac-lot-dustu",
+    "https://www.bloomberght.com/kapeks-kimya-da-halka-arz-buyuklugu-2-36-milyar-tl-3785671"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 2359400000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KPEKS",
+   "sektor": null,
+   "baslangic": "2026-08-21",
+   "bitis": "2026-08-21",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Kapeks Kimya Borsa İstanbul Yıldız Pazar'da işlem görmeye başladı",
+   "anlam": "Paylar 21 Ağustos 2026'dan itibaren KPEKS koduyla Yıldız Pazar'da 94,00 TL baz fiyatla işlem görmeye başladı; gong töreni yapıldı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "evet",
+   "guven": 0.75,
+   "etiketler": [
+    "halka_arz",
+    "borsa_giris"
+   ],
+   "kaynaklar": [
+    "https://borsaistanbul.com/duyuru/15571/borsa-istanbulda-gong-kapeks-kimya-sanayi-icin-caldi",
+    "https://www.ekonomigazetesi.com/sirket-haberleri/kapeks-kimya-borsa-istanbulda-islem-gormeye-basladi-85988"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KPEKS",
+   "sektor": null,
+   "baslangic": "2026-10-02",
+   "bitis": "2026-10-02",
+   "kamuya_acilma": "2026-10-02 17:48",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1671497"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

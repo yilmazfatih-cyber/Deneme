@@ -1,0 +1,71 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "TMPOL",
+   "sektor": null,
+   "baslangic": "2025-09-01",
+   "bitis": "2025-09-01",
+   "kamuya_acilma": "2025-09-01 09:01",
+   "tur": "bedelli",
+   "baslik": "Tahsisli sermaye artırımı kararı",
+   "anlam": "Tahsisli sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Tahsisli Sermaye Artırımına İlişkin Yönetim Kurulu Kararı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:tahsisli_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1484083"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "TMPOL",
+   "sektor": null,
+   "baslangic": "2025-12-10",
+   "bitis": "2025-12-10",
+   "kamuya_acilma": "2025-12-10 18:12",
+   "tur": "bedelli",
+   "baslik": "Tahsisli sermaye artırımı kararı",
+   "anlam": "Tahsisli sermaye artırımı kararı KAP'ta açıklandı. KAP özeti: Tahsisli Sermaye Artırımına İlişkin Revize edilen Yönetim Kurulu Kararı",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:tahsisli_karar"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1525697"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

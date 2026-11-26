@@ -1,0 +1,137 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "PASEU",
+   "sektor": null,
+   "baslangic": "2024-04-09",
+   "bitis": "2024-04-09",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Pasifik Eurasia İstanbul/Halkalı-Avrupa tren seferleri için Slovakya ile sözleşme",
+   "anlam": "9 Nisan 2024 KAP bildirimine göre İstanbul/Halkalı ile Avrupa arasında karşılıklı tren seferleri için taşıma sözleşmesi imzalandı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.5,
+   "etiketler": [
+    "demiryolu",
+    "sozlesme"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/?p=159671"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "PASEU",
+   "sektor": null,
+   "baslangic": "2025-04-10",
+   "bitis": "2025-04-10",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Pasifik Eurasia MOS Lojistik ile konteyner hizmet sözleşmesi imzaladı",
+   "anlam": "10 Nisan 2025 KAP bildirimine göre Manisa OSB Lojistik ile konteyner elleçleme ve ara taşıma sözleşmesi; asgari 30.000 TEU.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.65,
+   "etiketler": [
+    "sozlesme",
+    "lojistik"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/en/api/BildirimPdf/1528507"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "PASEU",
+   "sektor": null,
+   "baslangic": "2026-09-30",
+   "bitis": "2026-09-30",
+   "kamuya_acilma": "2026-09-30 11:57",
+   "tur": "geri_alim",
+   "baslik": "Pay geri alım bildirimi (dönemin ilki)",
+   "anlam": "Şirket pay geri alımına ilişkin bildirim yaptı; son 45 günde başka geri alım bildirimi yoktu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1670018"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "PASEU",
+   "sektor": null,
+   "baslangic": "2024-10-07",
+   "bitis": "2024-10-07",
+   "kamuya_acilma": "2024-10-07 18:14",
+   "tur": "bedelsiz",
+   "baslik": "Bedelsiz sermaye artırımına SPK onayı",
+   "anlam": "Bedelsiz sermaye artırımına SPK onayı KAP'ta açıklandı. KAP özeti: SPK onayı ve Bedelsiz Tarihinin Belirlenmesi Hakkında",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.9,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_onay"
+   ],
+   "kaynaklar": [
+    "https://www.kap.org.tr/tr/Bildirim/1343779"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}
