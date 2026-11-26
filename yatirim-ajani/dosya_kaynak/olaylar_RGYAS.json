@@ -165,6 +165,74 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "RGYAS",
+   "sektor": null,
+   "baslangic": "2025-12-18",
+   "bitis": "2025-12-22",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Rönesans Gayrimenkul hisse başına brüt 1,6394 TL temettü; hak kullanım 18 Aralık 2025",
+   "anlam": "Yönetim kurulu kararı 19 Kasım, genel kurul onayı 15 Aralık 2025; hak kullanım 18 Aralık, ödeme 22 Aralık 2025. Brüt 1,6393861 TL, net 1,3934781 TL (%15 stopaj); geçmiş yıl kârlarından dağıtım.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.75,
+   "etiketler": [
+    "temettü"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/tr/api/BildirimPdf/1527351",
+    "https://www.capital.com.tr/piyasalar/borsa/bugun-temettu-odeyen-1-hissenin-fiyatinda-duzeltme-yapildi-18-aralik",
+    "https://paraajansi.com.tr/temettu/kacirmayin-16393861-nakit-temettu-icin-tarih-belli-oldu-22222015h"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 1.6393861,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "RGYAS",
+   "sektor": null,
+   "baslangic": "2026-07-16",
+   "bitis": "2026-10-09",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Rönesans Gayrimenkul hisse başına brüt 7,82 TL temettü; hak kullanım 7 Ekim 2026",
+   "anlam": "16 Temmuz 2026 tarihli karara göre brüt 7,8201106 TL (net 6,6470940 TL) temettü; hak kullanım 7 Ekim, kayıt 8 Ekim, ödeme 9 Ekim 2026 (Fintables KAP özeti). Bir kaynak 31.12.2026 diyor, genel kurulun verdiği üst sınır olarak değerlendirildi.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.7,
+   "etiketler": [
+    "temettü"
+   ],
+   "kaynaklar": [
+    "https://fintables.com/borsa-haber-akisi/3f1350c9-5a17-4509-8bab-416ac1663add/rgyas-kar-payi-dagitim-islemlerine-iliskin-bildirim",
+    "https://kap.org.tr/en/api/BildirimPdf/1634271",
+    "https://paratic.com/ronesans-gyo-rgyas-6-6-tl-temettu-icin-tarihi-acikladi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 7.8201106,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

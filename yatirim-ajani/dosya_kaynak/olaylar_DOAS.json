@@ -200,6 +200,78 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "DOAS",
+   "sektor": null,
+   "baslangic": "2026-08-19",
+   "bitis": "2026-08-19",
+   "kamuya_acilma": null,
+   "tur": "bilanco",
+   "baslik": "Doğuş Otomotiv 2Ç26 net kâr 1,74 mlr TL, beklenti ~1,33 mlr TL",
+   "anlam": "İkinci çeyrek net kârı 1.742.146.000 TL açıklandı (Matriks anketi ortalaması 1,33 mlr TL). Sapmanın 1,3 mlr TL net parasal pozisyon kazancından kaynaklandığı, operasyonel performansın zayıf kaldığı belirtildi; ilk yarı net kârı yıllık %35 geriledi.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "bilanço",
+    "2Ç26",
+    "net_parasal_pozisyon"
+   ],
+   "kaynaklar": [
+    "https://www.cnbce.com/otomotiv/dogus-otomotiv-bilancosunu-acikladi-karda-dikkat-ceken-gerileme-h35406",
+    "https://www.bloomberght.com/dogus-otomotiv-den-beklenti-uzer-1-7-milyar-tl-net-kr-3785920",
+    "https://rotaborsa.com/dogus-otomotiv-doas-2026-yili-2-ceyrek-bilancosunu-acikladi-iste-detaylar/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": 1742146000,
+    "beklenti": 1330000000,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "DOAS",
+   "sektor": null,
+   "baslangic": "2026-11-09",
+   "bitis": "2026-11-09",
+   "kamuya_acilma": null,
+   "tur": "bilanco",
+   "baslik": "Doğuş Otomotiv 3Ç26 net zarar 434 mn TL, beklenti 851 mn TL kâr",
+   "anlam": "Üçüncü çeyrek 434.107.000 TL net zararla kapandı (Matriks ortalama beklenti 851,5 mn TL net kâr). Çeyrek hasılatı yıllık %34,9 azaldı; dokuz aylık net kâr %69 gerileyerek 2,05 mlr TL oldu.",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.75,
+   "etiketler": [
+    "bilanço",
+    "3Ç26",
+    "zarar"
+   ],
+   "kaynaklar": [
+    "https://www.cnbce.com/sirket-bilancolari/dogus-otomotiv-doas-beklentileri-karsilayamadi-sirket-3-ceyrekte-zarar-etti-h41394",
+    "https://www.borsamatik.com.tr/dogus-otomotiv-doas-2026-ucuncu-ceyrekte-zarar-acikladi-haber-181733",
+    "https://www.foreks.com/haber/detay/6af2d52e9cc90f0fc225f8ae/FRKS/tr/analiz-dogus-otomotiv-3ceyrek-finansal-sonuclari-degerlendirmesi-ata-yatirim-10-11-26/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": -434107000,
+    "beklenti": 851500000,
+    "sure_ay": null
+   }
   }
  ]
 }

@@ -33,6 +33,41 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KORDS",
+   "sektor": null,
+   "baslangic": "2026-03-30",
+   "bitis": "2026-03-30",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Kordsa genel kurulda 2025 için kâr payı dağıtılmamasına karar verdi",
+   "anlam": "30 Mart 2026 genel kurulunda, 2025 hesap döneminde oluşan 1.491.314.822 TL konsolide dönem zararı nedeniyle kâr payı dağıtılmaması ve zararın geçmiş yıl zararlarına eklenmesi kabul edildi. 2025 net zararı yıllık %36 arttı.",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.65,
+   "etiketler": [
+    "temettü",
+    "dağıtım_yok",
+    "zarar"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/?p=428097",
+    "https://cdn.gedik.com/media/media/qkih4vrj/4c25_finansal-degerlendirme_kords_20260227.pdf"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0,
+    "net_kar": -1491314822,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

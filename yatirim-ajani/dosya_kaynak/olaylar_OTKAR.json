@@ -1,0 +1,180 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "OTKAR",
+   "sektor": null,
+   "baslangic": "2024-04-03",
+   "bitis": "2024-04-03",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Otokar 2023 kârından hisse başına brüt 6 TL temettü; hak kullanım 3 Nisan 2024",
+   "anlam": "Borsacoo'ya göre son temettü hisse başına brüt 6,00 TL (net 5,40 TL), hak kullanım tarihi 3 Nisan 2024. Tarih tek kaynaktan; KAP'ta doğrulanmadı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "temettü"
+   ],
+   "kaynaklar": [
+    "https://borsacoo.com/firma/OTKAR/temettuler",
+    "https://www.endeks24.com/temettu-karnesi/otkar"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 6.0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "OTKAR",
+   "sektor": null,
+   "baslangic": "2025-12-01",
+   "bitis": "2025-12-01",
+   "kamuya_acilma": "2025-12-01 18:12",
+   "tur": "is_iliskisi",
+   "baslik": "Otokar 83,6 mn USD'lik 4x4 zırhlı araç ihracat siparişi",
+   "anlam": "1 Aralık 2025 KAP bildirimiyle ihraç kayıtlı 4x4 taktik tekerlekli zırhlı araç satışı için 83,6 milyon USD sipariş duyuruldu; teslimatın 2025 içinde tamamlanması planlandı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.85,
+   "etiketler": [
+    "sipariş",
+    "ihracat",
+    "savunma"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/en/api/BildirimPdf/1521849",
+    "https://paratic.com/otokar-otomotiv-otkar-83-milyon-dolarlik-siparis-aldi/",
+    "https://www.asdnews.com/news/defense/2025/12/01/otokar-receives-836m-usd-order-cobra-ii"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 83600000,
+    "para_birimi": "USD",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "OTKAR",
+   "sektor": null,
+   "baslangic": "2026-01-16",
+   "bitis": "2026-01-16",
+   "kamuya_acilma": null,
+   "tur": "dava_ceza",
+   "baslik": "Otokar'a Romanya ihalesinde tazminat talebi (~1,95 mlr TL)",
+   "anlam": "16 Ocak 2026 KAP bildirimine göre Romanya'daki alıcı kurum, yerli üretim ara hedeflerinin kaçırılması nedeniyle yaklaşık 191,8 mn lei ve ilk 194 aracın geç teslimi için ayrıca yaklaşık 7,3 mn lei tazminat talep etti; toplam basında yaklaşık 1,95-2 mlr TL. Şirket iptal davası açacağını bildirdi.",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "tazminat",
+    "romanya",
+    "savunma"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/tr/api/BildirimPdf/1543886",
+    "https://www.cnbce.com/otomotiv/otokar-romanya-ihalesinde-tazminat-talebiyle-karsi-karsiya-otkar-hisse-h23155",
+    "https://www.diken.com.tr/?p=1679856"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "OTKAR",
+   "sektor": null,
+   "baslangic": "2026-02-11",
+   "bitis": "2026-02-11",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Otokar 2025 için kâr payı dağıtılmamasını önerdi",
+   "anlam": "11 Şubat KAP açıklamasında faaliyetlerin zararla sonuçlanması nedeniyle 2025 yılı için kâr payı dağıtılmaması genel kurula önerildi. Yıl, bildirimin 2025 hesap dönemine ilişkinliğinden çıkarıldı.",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.6,
+   "etiketler": [
+    "temettü",
+    "dağıtım_yok"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/zarar-eden-otokar-otkar-temettu-kararini-acikladi/",
+    "https://www.endeks24.com/temettu-karnesi/otkar"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "OTKAR",
+   "sektor": null,
+   "baslangic": "2026-10-01",
+   "bitis": "2026-10-01",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Otokar 1,47 mlr USD'lik zırhlı araç ihracat sözleşmesi",
+   "anlam": "1 Ekim 2026 KAP bildirimiyle tekerlekli zırhlı araç ve entegre lojistik destek için 1.472.080.360 USD'lik ihracat sözleşmesi duyuruldu. Yürürlük resmi onay, teminat mektubu ve avans şartına bağlı; teslimatlar 2027'de başlayıp 3 yılda tamamlanacak, sözleşme 7 yıl sürecek. 2Ç26 sonu sipariş stoku yaklaşık 669 mn EUR idi.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.85,
+   "etiketler": [
+    "sipariş",
+    "ihracat",
+    "savunma"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/en/api/BildirimPdf/1670620",
+    "https://www.alomaliye.com/2026/10/01/otokardan-1-47-milyar-dolarlik-ihracat/",
+    "https://www.foreks.com/haber/detay/6abe518324008d7d4373a56f/FRKS/tr/analiz-otkar-zirhli-arac-ihracat-sozlesmesi-degerlendirmesi-ata-yatirim-01-10-26/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 1472080360,
+    "para_birimi": "USD",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 84
+   }
+  }
+ ]
+}

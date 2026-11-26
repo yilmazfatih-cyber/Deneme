@@ -101,6 +101,41 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ANHYT",
+   "sektor": null,
+   "baslangic": "2026-07-27",
+   "bitis": "2026-07-27",
+   "kamuya_acilma": null,
+   "tur": "bilanco",
+   "baslik": "Anadolu Hayat Emeklilik 2Ç26 net kâr 2,02 mlr TL, beklenti 1,83 mlr TL",
+   "anlam": "İkinci çeyrek net kârı 2.017.230.298 TL; Matriks anketi ortalamasının (1,831 mlr TL) yaklaşık %10 üzerinde. İlk yarı net kârı 3,63 mlr TL ile yıllık yaklaşık %44 arttı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "bilanço",
+    "2Ç26"
+   ],
+   "kaynaklar": [
+    "https://www.hisse.net/haber/anadolu-hayat-bilancosu-beklentiyi-asti-net-k-r-2-milyar-tl-yi-gecti-86242",
+    "https://paratic.com/anadolu-hayat-emeklilikin-anhyt-net-kari-yuzde-44-yukseldi/",
+    "https://www.borsagundem.com.tr/anadolu-hayat-emeklilikin-net-kari-ilk-yarida-yuzde-44-artti"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": 2017230298,
+    "beklenti": 1831000000,
+    "sure_ay": null
+   }
   }
  ]
 }

@@ -1,10 +1,6 @@
 {
  "aciklama": "Gece araştırma kuyruğu: her gece sıradaki hisseler için 2024-01→bugün olay çizelgesi (DOSYA.md bölüm 6). 'derinlestir' = olay sayısı az olanlar. 2026-11-26: kullanıcı talimatıyla kapsam genişletildi — BIST 100 dışı, 60 günlük ortalama hacmi ≥ 20 mn TL olan tüm hisseler hacim sırasıyla eklendi; 'islemde' = araştırması süren dalga. KAP'tan otomatik olaylar (kaynak_tipi=kap) 523 hisseye eklendi; kuyruktaki ajan araştırması bunların üstüne sözleşme/yatırım/dava gibi KAP türlerinden çıkmayan olayları ekler.",
  "bekleyen": [
-  "KARSN",
-  "KORDS",
-  "OTKAR",
-  "RGYAS",
   "TABGD",
   "TCKRC",
   "TRENJ",
@@ -345,10 +341,7 @@
   "PRKAB",
   "GARFA"
  ],
- "derinlestir": [
-  "DOAS",
-  "ANHYT"
- ],
+ "derinlestir": [],
  "biten": [
   "AEFES",
   "AGHOL",
@@ -445,7 +438,11 @@
   "KUYAS",
   "INTET",
   "BETAE",
-  "ANELE"
+  "ANELE",
+  "KARSN",
+  "KORDS",
+  "OTKAR",
+  "RGYAS"
  ],
  "guncelleme": "2026-11-26"
 }

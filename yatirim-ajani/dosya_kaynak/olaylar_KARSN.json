@@ -99,6 +99,78 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KARSN",
+   "sektor": null,
+   "baslangic": "2026-07-23",
+   "bitis": "2026-07-23",
+   "kamuya_acilma": null,
+   "tur": "ihale",
+   "baslik": "Karsan İETT 150 dizel otobüs ihalesinde ihale süreci sonucu",
+   "anlam": "İETT ihalesinde teklif 21 Temmuz 2026'da verildi; karar 22 Temmuz'da şirkete tebliğ edildi, KAP bildirimi 23 Temmuz'da yapıldı. 150 adet 8-9 metre dizel otobüs ve 2 yıllık bakım-onarım-temizlik için bedel 1.796.250.000 TL + ÖTV + KDV.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.65,
+   "etiketler": [
+    "ihale",
+    "iett",
+    "otobüs"
+   ],
+   "kaynaklar": [
+    "https://fintables.com/borsa-haber-akisi/dcdac525-7995-4ca6-af09-1bb9ab749db4/karsn-ihale-sureci-sonucu",
+    "https://www.hisse.net/haber/karsan-otomotivden-karsn-milyarlik-ihale-hisseler-yukselise-gecti-88573",
+    "https://paratic.com/karsn-iett-ile-150-otobusluk-sozlesme-imzaladi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 1796250000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 24
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KARSN",
+   "sektor": null,
+   "baslangic": "2026-08-13",
+   "bitis": "2026-08-13",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Karsan İETT ile 150 otobüslük sözleşmeyi imzaladı (~1,8 mlr TL)",
+   "anlam": "13 Ağustos 2026 KAP bildirimiyle İETT ile 150 dizel otobüs ve iki yıllık bakım hizmeti için sözleşme imzalandığı duyuruldu; bedel 1.796.250.000 TL + ÖTV + KDV. Teslimatların Ocak 2027 sonunda başlaması planlanıyor.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.85,
+   "etiketler": [
+    "sözleşme",
+    "iett",
+    "otobüs"
+   ],
+   "kaynaklar": [
+    "https://www.cnbce.com/borsa/karsandan-iettye-150-yeni-otobus-2-yillik-bakim-ve-onarim-da-dahil-h34967",
+    "https://www.borsagundem.com.tr/karsan-iett-ile-18-milyar-tllik-ihale-sozlesmesini-imzaladi",
+    "https://www.uscmarkets.com/haberler/karsn-iett-150-dizel-otobus-sozlesmesi-1-8-milyar-tl"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 1796250000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 24
+   }
   }
  ]
 }
