@@ -2,7 +2,7 @@
  "baslangic_nakit": 1000000.0,
  "baslangic_gun": "2026-11-09",
  "maliyet_bps": 5.0,
- "nakit": 651184.6715066894,
+ "nakit": 663843.7411066893,
  "pozisyonlar": {
   "TUPRS": {
    "adet": 272,
@@ -15,7 +15,7 @@
    "giris": "2026-11-10"
   },
   "BAHKM": {
-   "adet": 132,
+   "adet": 66,
    "maliyet": 172.5,
    "giris": "2026-11-23"
   },
@@ -372,9 +372,16 @@
    "limit": 186.3,
    "tip": "LIMIT",
    "pencere": "10:00-17:50",
-   "durum": "bekliyor",
+   "durum": "doldu",
    "neden": "Kâr-al: 26 Kas kapanış 191,30 ≥ maliyet 172,50 × 1,08; yarısı limit 186,30",
-   "dolum": null
+   "dolum": {
+    "fiyat": 191.9,
+    "zaman": "2026-11-27 10:00:00+03:00",
+    "tutar": 12665.4,
+    "masraf": 6.33,
+    "not": "elle düzeltildi: saatlik veride 10:00 açılışı 09:30 etiketli çubukta; açılış 191,90 ≥ limit"
+   },
+   "kar": 1729.24
   }
  ],
  "islemler": [
@@ -497,6 +504,16 @@
    "fiyat": 43.16,
    "masraf": 12.06,
    "zaman": "2026-11-23 17:30:00+03:00"
+  },
+  {
+   "emir": 19,
+   "gun": "2026-11-27",
+   "hisse": "BAHKM",
+   "yon": "SAT",
+   "adet": 66,
+   "fiyat": 191.9,
+   "masraf": 6.33,
+   "zaman": "2026-11-27 10:00:00+03:00"
   }
  ],
  "degerleme": [
@@ -611,12 +628,21 @@
    "toplam": 976436.18,
    "xu100": 10749.2998046875,
    "eksik": []
+  },
+  {
+   "gun": "2026-11-27",
+   "nakit": 663843.74,
+   "hisse": 318781.2,
+   "toplam": 982624.94,
+   "xu100": 10970.8095703125,
+   "eksik": []
   }
  ],
  "notlar": [
   "Hafta 1 (9-13 Kasım 2026): yönetim kuralları yatirim-ajani/HAFTA.md. Sanal hesap; emirler kullanıcıya saat+fiyat+adetle sunulur, dolum gerçek 5dk çubuklarla.",
   "2026-11-09 09:40 sabah: KCHOL ve BIMAS 3Ç bilançoları bugün açıklanıyor; alımlar Salı'ya ertelendi. TUPRS (6 Kas, beklenti üstü) ve AHGAZ (9 aylık açıklandı) alımları duruyor.",
-  "2026-11-14 13:55 haftalık değerlendirme (Cuma 20:26 rutini oturum kapalı olduğu için Cumartesi yapıldı): dört tez de geçerli, pozisyonlar Hafta 2'ye taşınıyor; Pazartesi 16 Kas için emir yok. Kaçırılan kural: Çarşamba 11 Kas 16:25'te ikinci dilim koşulu sağlanmıştı (XU100 11.731 > 11.470; 3/4 pozisyon maliyet üstünde), o günün rutini çalışmadığı için alım yazılmadı; geriye dönük emir yazılmaz."
+  "2026-11-14 13:55 haftalık değerlendirme (Cuma 20:26 rutini oturum kapalı olduğu için Cumartesi yapıldı): dört tez de geçerli, pozisyonlar Hafta 2'ye taşınıyor; Pazartesi 16 Kas için emir yok. Kaçırılan kural: Çarşamba 11 Kas 16:25'te ikinci dilim koşulu sağlanmıştı (XU100 11.731 > 11.470; 3/4 pozisyon maliyet üstünde), o günün rutini çalışmadığı için alım yazılmadı; geriye dönük emir yazılmaz.",
+  "2026-11-27: #19 BAHKM satış dolumu 198,80'den 191,90'a düzeltildi (saatlik çubuk etiketi 09:30 = 10:00 açılışı). Kalan 66 BAHKM için kâr-al ikinci kez uygulanmaz; zirveden −%15 kuralı geçerli."
  ],
  "sayac": 19
 }
