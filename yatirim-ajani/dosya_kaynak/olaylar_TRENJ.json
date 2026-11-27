@@ -33,6 +33,40 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "TRENJ",
+   "sektor": null,
+   "baslangic": "2026-07-30",
+   "bitis": "2026-07-30",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "TR Doğal Enerji genel kurulu 2025 kârından temettü dağıtmama önerisini onayladı",
+   "anlam": "Yönetim kurulu 2 Temmuz 2026'da 705,7 milyon TL'lik 2025 kârının dağıtılmayıp geçmiş yıllar kârına aktarılmasını önerdi; öneri 30 Temmuz 2026 genel kurulunda kabul edildi.",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.65,
+   "etiketler": [
+    "temettu",
+    "dagitim_yok"
+   ],
+   "kaynaklar": [
+    "https://www.borsatek.com/trenj-2025-hesap-donemi-genel-kurul-toplantisi/",
+    "https://paratic.com/trenj-705-milyon-tl-kara-isaret-etti-temettu-verecek-mi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0,
+    "net_kar": 705700000,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

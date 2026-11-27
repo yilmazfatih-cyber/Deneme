@@ -99,6 +99,73 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "TSKB",
+   "sektor": null,
+   "baslangic": "2025-03-24",
+   "bitis": "2025-03-24",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "TSKB 2024 kârından temettü dağıtılmaması önerisi genel kurulda",
+   "anlam": "Yönetim kurulu 24 Mart 2025 genel kurulunda 2024 kârından temettü ödenmemesini önerdi; yaklaşık 0,54 TL beklentisi vardı. Genel kurul sonucu özetlerde ayrıca doğrulanmadı.",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.45,
+   "etiketler": [
+    "temettu",
+    "dagitim_yok"
+   ],
+   "kaynaklar": [
+    "https://piapiri.com/analizler/temettu-takvimi/tskb-temettu-karari-2024-karindan-temettu-dagitilmayacak"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "TSKB",
+   "sektor": null,
+   "baslangic": "2026-03-26",
+   "bitis": "2026-03-26",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "TSKB 2025 kârından brüt 0,5358 TL temettü kararı",
+   "anlam": "KAP'a göre 26 Mart 2026'da hisse başına brüt 0,5357933 TL (net 0,4554243 TL) nakit temettü kararı açıklandı; hak kullanım 27 Mart, hesaplara yatış 31 Mart 2026. Aracı kurum beklentisi yaklaşık 0,684 TL idi.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.65,
+   "etiketler": [
+    "temettu",
+    "brut_0.5358"
+   ],
+   "kaynaklar": [
+    "https://www.finansopia.com/kap-bildirimleri/turkiye-sinai-kalkinma-bankasi-tskb-2026-yili-temettu-kararini-acikladi/",
+    "https://paratic.com/tskb-temettu-odemesine-genel-kuruldan-onay-geldi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.5357933,
+    "net_kar": null,
+    "beklenti": 0.684,
+    "sure_ay": null
+   }
   }
  ]
 }

@@ -198,6 +198,175 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "SKBNK",
+   "sektor": null,
+   "baslangic": "2026-05-07",
+   "bitis": "2026-05-07",
+   "kamuya_acilma": null,
+   "tur": "bedelli",
+   "baslik": "Şekerbank yüzde 40 bedelli sermaye artırımı kararı",
+   "anlam": "Yönetim kurulu 7 Mayıs 2026'da sermayenin 2,5 milyar TL'den 3,5 milyar TL'ye, yüzde 40 oranında, tamamı nakit olarak artırılmasına karar verdi.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.75,
+   "etiketler": [
+    "bedelli",
+    "yuzde_40"
+   ],
+   "kaynaklar": [
+    "https://www.cnbce.com/borsa/sekerbanktan-bedelli-sermaye-artirimi-karari-h29655",
+    "https://paratic.com/sekerbank-yuzde-40-bedelli-icin-spkya-basvuru-yapti/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 1000000000,
+    "para_birimi": "TRY",
+    "oran": 40.0,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "SKBNK",
+   "sektor": null,
+   "baslangic": "2026-06-03",
+   "bitis": "2026-06-03",
+   "kamuya_acilma": null,
+   "tur": "bedelli",
+   "baslik": "Şekerbank bedelli artırım için SPK'ya başvurdu",
+   "anlam": "3 Haziran 2026'da yüzde 40 bedelli sermaye artırımı için SPK'ya başvuru bildirimi KAP'a yapıldı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.7,
+   "etiketler": [
+    "bedelli",
+    "spk_basvuru"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/sekerbank-yuzde-40-bedelli-icin-spkya-basvuru-yapti/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 1000000000,
+    "para_birimi": "TRY",
+    "oran": 40.0,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "SKBNK",
+   "sektor": null,
+   "baslangic": "2026-10-16",
+   "bitis": "2026-10-16",
+   "kamuya_acilma": null,
+   "tur": "bedelli",
+   "baslik": "SPK Şekerbank'ın 1 milyar TL'lik bedelli artırımını onayladı",
+   "anlam": "SPK'nın 16 Ekim 2026 tarihli 2026/70 sayılı bülteninde 1 milyar TL'lik artırım izahnamesi onaylandı; çıkarılmış sermaye 3,5 milyar TL'ye çıkacak.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.75,
+   "etiketler": [
+    "bedelli",
+    "spk_onay"
+   ],
+   "kaynaklar": [
+    "https://www.foreks.com/haber/detay/6ad2870358b1b941c208bf4e/PICNEWS/tr/spk-dan-sekerbank-in-1-milyar-tl-lik-sermaye-artirimina-onay-16-10-26/",
+    "https://www.cnbce.com/borsa/skbnkda-kritik-karar-1-milyar-tllik-bedelli-sermaye-artirimina-onay-h39905"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 1000000000,
+    "para_birimi": "TRY",
+    "oran": 40.0,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "SKBNK",
+   "sektor": null,
+   "baslangic": "2026-10-20",
+   "bitis": "2026-10-20",
+   "kamuya_acilma": null,
+   "tur": "bedelli",
+   "baslik": "Şekerbank bedelli izahnamesi yayımlandı: rüçhan 22 Ekim-5 Kasım, pay başı 1 TL",
+   "anlam": "Onaylı izahname 20 Ekim 2026'da KAP'ta yayımlandı; rüçhan hakkı kullanımı 22 Ekim-5 Kasım 2026, kullanım fiyatı pay başına 1,00 TL, kayıt 23 Ekim, ödeme 26 Ekim.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.7,
+   "etiketler": [
+    "bedelli",
+    "rucan",
+    "izahname"
+   ],
+   "kaynaklar": [
+    "https://www.uscmarkets.com/haberler/skbnk-bedelli-sermaye-artirimi-spk-onayi",
+    "https://www.borsagundem.com.tr/yuzde-40-sermaye-artiriminda-kullanim-tarihleri-aciklandi"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 1000000000,
+    "para_birimi": "TRY",
+    "oran": 40.0,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "SKBNK",
+   "sektor": null,
+   "baslangic": "2026-11-09",
+   "bitis": "2026-11-09",
+   "kamuya_acilma": null,
+   "tur": "bedelli",
+   "baslik": "Şekerbank bedelli artırımda kullanılmayan paylar halka arz edildi",
+   "anlam": "Rüçhan sonrası kalan 5.917.397 TL nominal değerli paylar 9-10 Kasım 2026'da iki iş günü boyunca satışa sunuldu.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.65,
+   "etiketler": [
+    "bedelli",
+    "kalan_paylar"
+   ],
+   "kaynaklar": [
+    "https://www.borsagundem.com.tr/sekerbankin-bedelli-artiriminda-kalan-paylar-satilacak"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 40.0,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

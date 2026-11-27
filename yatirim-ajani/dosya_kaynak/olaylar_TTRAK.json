@@ -1,0 +1,73 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "TTRAK",
+   "sektor": null,
+   "baslangic": "2026-02-10",
+   "bitis": "2026-02-10",
+   "kamuya_acilma": null,
+   "tur": "bilanco",
+   "baslik": "Türk Traktör 2025 net kârı yüzde 94 geriledi, temettü yok",
+   "anlam": "Şirket 2025 net dönem kârını 454,8 milyon TL açıkladı (yaklaşık %94 düşüş); satış gelirleri %39 azalarak 53,8 milyar TL oldu, dördüncü çeyrekte 501,8 milyon TL zarar yazıldı. Bildirim günü kaynaklarda 9 veya 10 Şubat olarak geçiyor.",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.55,
+   "etiketler": [
+    "bilanco",
+    "net_kar_dususu",
+    "temettu_yok"
+   ],
+   "kaynaklar": [
+    "https://www.forbes.com.tr/ekonomi/turk-traktor-2025-bilancosunu-acikladi-net-karda-yuzde-94-luk-sert-dusus-temettu-dagitilmayacak",
+    "https://paratic.com/turk-traktor-ttrak-4c25te-501-milyon-tl-zarar-etti/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": 454800000,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "TTRAK",
+   "sektor": null,
+   "baslangic": "2026-03-09",
+   "bitis": "2026-03-09",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Türk Traktör genel kurulu 2025 kârından temettü dağıtmama kararı aldı",
+   "anlam": "9 Mart 2026 genel kurulunda 2025 kârından temettü dağıtılmamasına, 454,8 milyon TL'nin geçmiş yıllar kârına aktarılmasına karar verildi.",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.6,
+   "etiketler": [
+    "temettu",
+    "dagitim_yok"
+   ],
+   "kaynaklar": [
+    "https://www.finansopia.com/kap-bildirimleri/turk-traktor-ttrak-2026-yili-temettu-kararini-acikladi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0,
+    "net_kar": 454800000,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

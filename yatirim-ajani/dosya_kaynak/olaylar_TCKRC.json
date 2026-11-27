@@ -165,6 +165,106 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "TCKRC",
+   "sektor": null,
+   "baslangic": "2024-08-21",
+   "bitis": "2024-08-21",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Kıraç Galvaniz halka arz sonrası Borsa İstanbul'da işlem görmeye başladı",
+   "anlam": "Halka arz 24 TL sabit fiyatla, 45 milyon lot (yaklaşık 1,08 milyar TL) büyüklüğünde yapıldı; 14-15 Ağustos 2024 talep toplamada toplam talep yaklaşık 4,5 kat oldu, ilk işlem günü 21 Ağustos 2024.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "evet",
+   "guven": 0.7,
+   "etiketler": [
+    "halka_arz",
+    "ilk_islem_gunu"
+   ],
+   "kaynaklar": [
+    "https://halkarz.com/haberler/kirac-galvaniz-tckrc-halka-arz-sonuclari/",
+    "https://gcmyatirim.com.tr/borsa/halka-arz-takvimi/2024-08-09-kirac-galvaniz-telekomunikasyon-metal-makine-insaat-elektrik-sanayi-ve-ticaret-a-s"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 1080000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "TCKRC",
+   "sektor": null,
+   "baslangic": "2026-08-04",
+   "bitis": "2026-08-04",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "Kıraç Galvaniz 250 milyon TL'lik pay geri alım programı başlattı",
+   "anlam": "Bildirimde en çok 250 milyon TL fon ve 5 milyon lot sınırıyla 12 ay süreli geri alım programı yer alıyor; fon sonradan 350 milyon TL'ye çıkarıldı (tarih belirsiz). Program tarihi özetten tam doğrulanamadı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.4,
+   "etiketler": [
+    "geri_alim",
+    "program"
+   ],
+   "kaynaklar": [
+    "https://borsacoo.com/bildirim/106714"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 250000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 12
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "TCKRC",
+   "sektor": null,
+   "baslangic": "2026-11-11",
+   "bitis": "2026-11-11",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "Kıraç Galvaniz 11 Kasım'da 105 bin pay geri aldı, toplam 759.152 pay",
+   "anlam": "11 Kasım 2026'da ortalama 119,5476 TL fiyatla 105.000 adet pay alındı; toplam geri alınan pay 759.152 adete (sermayenin %0,4465'i) ulaştı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.5,
+   "etiketler": [
+    "geri_alim",
+    "islem"
+   ],
+   "kaynaklar": [
+    "https://borsacoo.com/bildirim/106547"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 0.4465,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }
