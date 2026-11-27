@@ -29,7 +29,7 @@ açılış çubuğu pencere dışında kalıyordu, elle 191,90'a düzeltildi.
 | Fark | +1,7 puan | +4,6 puan |
 
 - **İşlemler:** 2 zarar-kes satışı (KCHOL −%8,0, AHGAZ −%6,8), 6 küçük hisse alımı, 1 kâr-al satışı (BAHKM yarısı +%11,2).
-- **Küçük hisse kolu (23 Kas'tan beri, ≈144 bin TL):** kol toplamı yaklaşık +%1,6; BAHKM +%20,6 taşıdı, RYGYO −%7,9 en zayıf. Aynı günlerde XU100 −%1,2.
+- **Küçük hisse kolu (23 Kas'tan beri, ≈144 bin TL):** kol toplamı +%0,8 (≈ +1.200 TL, satılan BAHKM dahil); BAHKM +%20,6 taşıdı, RYGYO −%7,9 en zayıf. Aynı günlerde XU100 −%1,2.
 - **Kural dışı işlem:** 0. **Dolmayan emir:** 1/9 (OZYSR, veri yokluğundan iptal).
 - **Bot kararları:** bu hafta bot hiç çalıştırılmadı (web aramasında portföy hisseleri için bildirim bulunamadı) — isabet ölçülemedi.
 - **Eksikler:** nakit %68 ve faiz almıyor; küçük hisselerde 5 dakikalık veri yok (dolumlar saatlik çubukla, yaklaşık); akşam hisse dosyası güncellenmedi;
