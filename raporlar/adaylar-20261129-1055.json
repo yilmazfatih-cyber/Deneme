@@ -1,0 +1,1136 @@
+{
+ "tarama": {
+  "an": "2026-11-29T10:55:00+03:00",
+  "kategoriler": [
+   "sapka-bere",
+   "cuzdan-kartlik",
+   "canta-suni-deri"
+  ],
+  "not": "Günlük tarama; Alibaba ilanları ve Akakçe doğrudan okundu (Akakçe aralıklı Cloudflare engeli). Yeni: peluş kova şapka 0,62 $ (4 satıcıyla). Kartlık ve PU çantalarda eşik altı (kargo payı yüksek). Takip: kalp küpe ve kolye fiyatları aynı, Türkiye 8 ve 7 satıcıyla yeniden ölçüldü; ilanlarda 316L/nikel ibaresi yok. Çelik yüzük 9 satıcıyla ölçüldü (dün 2). Örgü kemer 5 ilan; erkek kemerler aynı."
+ },
+ "adaylar": [
+  {
+   "urun": "Ince PU kartlik (10,5x8 cm, lazer logoya uygun)",
+   "kategori": "cuzdan-kartlik",
+   "gtip": "4202.32.10",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Slim-Fine-Leather-Card-Holder-PU_1601575106913.html",
+    "baslik": "Slim Fine PU Leather Business Card Holder Small Fashion Men's Wallet Laserable 35mm Thick 10.5x8cm",
+    "tedarikci": "ilan sayfasinda gorunmedi",
+    "fiyat_usd": 0.85,
+    "moq": 50,
+    "kademeler": [
+     {
+      "min_adet": 50,
+      "fiyat_usd": 0.85
+     },
+     {
+      "min_adet": 300,
+      "fiyat_usd": 0.75
+     },
+     {
+      "min_adet": 2000,
+      "fiyat_usd": 0.65
+     },
+     {
+      "min_adet": 5000,
+      "fiyat_usd": 0.55
+     }
+    ],
+    "birim_agirlik_kg": 0.04,
+    "agirlik_kaynagi": "tahmin",
+    "olcu_cm": [
+     10.5,
+     8,
+     0.35
+    ]
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 146.65,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/kartlik/en-ucuz-mkm-man-deri-gorunumlu-ici-seffaf-cuzdan-yan-model-fiyati,1114528941.html",
+      "baslik": "MKM MAN Deri Gorunumlu Ici Seffaf Kartlik & Cuzdan Yan Model (Sener Collection; ayni saticinin dik modeli 150,59 TL, tek sayildi)"
+     },
+     {
+      "fiyat_tl": 169.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/kartlik/en-ucuz-av-a-dos-erkek-vegan-deri-siyah-nakit-para-bolmeli-kizakli-mekanizmali-cuzdan-hediyelik-cuzdan-fiyati,880741194.html",
+      "baslik": "Av A Dos Erkek Vegan Deri Kizakli Mekanizmali Cuzdan Kartlik"
+     },
+     {
+      "fiyat_tl": 189.99,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/erkek-cuzdan/en-ucuz-ozblck-6044-erkek-kartlik-cuzdan-porfoyu-minimal-tasarim-fiyati,1797436180.html",
+      "baslik": "OZBLCK 6044 Erkek Kartlik Cuzdan Porfoyu Minimal Tasarim"
+     },
+     {
+      "fiyat_tl": 299.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/kartlik/en-ucuz-biggdesign-beyaz-kabartmali-pu-deri-kartlik-fiyati,221598472.html",
+      "baslik": "Biggdesign Beyaz Kabartmali PU Deri Kartlik"
+     },
+     {
+      "fiyat_tl": 312.55,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/erkek-cuzdan/en-ucuz-7-renk-patli-para-bolmeli-10-seffaf-kart-bolmeli-minimal-kartlik-cuzdan-deri-erkek-kartlik-cuzdan-fiyati,783453528.html",
+      "baslik": "7 renk, Patli, Para Bolmeli, 10 seffaf kart bolmeli minimal kartlik&cuzdan (Pazarama/ROAN)"
+     }
+    ],
+    "not": "Markasiz/pazar yeri, satici basina tek fiyat, pahali hakiki deri/MagSafe/markali hesaba katilmadi. Ucuzlar dahil; 146-312 TL arasi, medyan 189,99. Alibaba ilani 'Men's wallet' diyor; ince kart kilifi tipi."
+   },
+   "taklit_riski": false,
+   "gerekce": "Gunluk kullanim ve hediye icin ince, hafif kartlik surekli satar; Turkiye'de 150-310 TL.",
+   "riskler": [
+    "Tedarikci, agirlik ve malzeme kalinligi ilan sayfasinda gorunmedi; agirlik tahmin",
+    "Kalitesiz PU renk atma/soyulma riski, numune sart",
+    "Turkiye karsilastirmasi birebir ayni urun degil (seffaf pencereli/slim PU karisik)",
+    "Logo baskisi yapilmayacak, duz alinmali"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Slim-Fine-Leather-Card-Holder-PU_1601575106913.html",
+    "https://www.akakce.com/arama/?q=%C5%9Feffaf+kart%C4%B1k"
+   ]
+  },
+  {
+   "urun": "Celik kalp sallantili halka kupe (PVD altin kaplama)",
+   "kategori": "taki-bijuteri",
+   "gtip": "",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/New-18K-PVD-Gold-Plated-Stainless_1601577237870.html",
+    "baslik": "New 18K PVD Gold Plated Stainless Steel Heart Drop Hoop Earrings for Hypoallergenic Minimalist Women Jewelry",
+    "tedarikci": "ilan sayfasinda gorunmedi",
+    "fiyat_usd": 0.68,
+    "moq": 6,
+    "kademeler": [
+     {
+      "min_adet": 6,
+      "fiyat_usd": 0.68
+     },
+     {
+      "min_adet": 500,
+      "fiyat_usd": 0.6
+     }
+    ],
+    "birim_agirlik_kg": 0.01,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 187.49,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kalp+k%C3%BCpe",
+      "baslik": "Chavin Celik Kalp Dizayn Gri Kadin Kupe (162,57-212,41 TL, satici medyani)"
+     },
+     {
+      "fiyat_tl": 262,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kalp+k%C3%BCpe",
+      "baslik": "Uretti Irem 3914 Kalp Figurlu Celik Kupe (262-364 TL, satici medyani)"
+     },
+     {
+      "fiyat_tl": 500.45,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kalp+k%C3%BCpe",
+      "baslik": "ForWhat Zarif Kulaklar icin Golden Celik Kalp Kupe (464,17-536,73 TL)"
+     },
+     {
+      "fiyat_tl": 505.6,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kalp+k%C3%BCpe",
+      "baslik": "Clariss 316L Celik Gumus Renk Kalp Kupe (452-542 TL, satici medyani)"
+     },
+     {
+      "fiyat_tl": 570.56,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kalp+k%C3%BCpe",
+      "baslik": "Zarif Kadin icin Golden Celik Kalp Kupe (446-627 TL, satici medyani)"
+     },
+     {
+      "fiyat_tl": 592.12,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kalp+k%C3%BCpe",
+      "baslik": "316L Celik Gumus Renk Uzun Italyan Zincir Kalp Kupe TJ-BKP (522-629 TL)"
+     },
+     {
+      "fiyat_tl": 826.28,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kalp+k%C3%BCpe",
+      "baslik": "Gumus Pazarim Uclu Kalp Beyaz Altin Kaplama Celik Kupe"
+     },
+     {
+      "fiyat_tl": 839.16,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kalp+k%C3%BCpe",
+      "baslik": "Mojo Jewellery Celik Kalp Kupe"
+     }
+    ],
+    "not": "Akakce arama sayfasi (urun sayfasi baglantisi Cloudflare nedeniyle alinamadi); satici basina tek fiyat; kalp motifli celik kupeler, tam ayni model degil."
+   },
+   "taklit_riski": false,
+   "gerekce": "Celik kalp kupe hediyelik ve gunluk takidir; kis/yilbasi hediye doneminde talep yuksek.",
+   "riskler": [
+    "Ilanda 316L/nikel icermez ibaresi YOK, yalnizca 'Hypoallergenic' basliginda; celik sinifi dogrulanmadi",
+    "PVD kaplama kararma/soyulma riski, numune sart",
+    "Tedarikci ve agirlik gorunmedi, agirlik tahmin",
+    "Turkiye fiyatlari tam ayni model degil"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/New-18K-PVD-Gold-Plated-Stainless_1601577237870.html",
+    "https://www.akakce.com/arama/?q=%C3%A7elik+kalp+k%C3%BCpe"
+   ]
+  },
+  {
+   "urun": "Minimalist celik geometrik kolye",
+   "kategori": "taki-bijuteri",
+   "gtip": "",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Minimalist-Chain-Pendant-Jewelry-New-Geometric_1601671596701.html",
+    "baslik": "Minimalist Chain Pendant Jewelry New Geometric Round Hoop Cuboid Pendant Necklace for Women Men Stainless Steel Sweater Chains",
+    "tedarikci": "ilan sayfasinda gorunmedi",
+    "fiyat_usd": 1.05,
+    "moq": 10,
+    "kademeler": [
+     {
+      "min_adet": 10,
+      "fiyat_usd": 1.05
+     },
+     {
+      "min_adet": 100,
+      "fiyat_usd": 0.99
+     },
+     {
+      "min_adet": 200,
+      "fiyat_usd": 0.92
+     }
+    ],
+    "birim_agirlik_kg": 0.03,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 197.01,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kolye+minimalist",
+      "baslik": "Gistoria Minimalist Celik Gumus Y Kolye"
+     },
+     {
+      "fiyat_tl": 405.5,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kolye+minimalist",
+      "baslik": "Bella Kadin Minimalist Halkali Sallantili Cift Zincirli Celik Kolye"
+     },
+     {
+      "fiyat_tl": 483.69,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kolye+minimalist",
+      "baslik": "Orvena Organik Damla Kadin Kolye 316L Celik"
+     },
+     {
+      "fiyat_tl": 525,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kolye+minimalist",
+      "baslik": "Veganyou Minimalist Paslanmaz Celik Geometrik Kolye serisi (441-567 TL, satici medyani)"
+     },
+     {
+      "fiyat_tl": 600,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kolye+minimalist",
+      "baslik": "Gold Renk 316L Celik Minimalist Kolye (480-960 TL, ayni tarz saticilar)"
+     },
+     {
+      "fiyat_tl": 637.49,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kolye+minimalist",
+      "baslik": "Marka Kolik Minimalist Celik Kolye (599,99-674,99 TL)"
+     },
+     {
+      "fiyat_tl": 790,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kolye+minimalist",
+      "baslik": "Begondio Minimalist Kalp El Iscili Paslanmaz Celik Kolye"
+     }
+    ],
+    "not": "Akakce arama sayfasi (urun sayfasi baglantisi alinamadi); satici basina tek fiyat; minimalist celik kolyeler, tam ayni model degil."
+   },
+   "taklit_riski": false,
+   "gerekce": "Minimalist celik kolye gunluk ve hediyelik takidir, yilbasi doneminde satar.",
+   "riskler": [
+    "Ilanda celik sinifi (201/304/316L) yazmiyor; yalnizca 'Stainless Steel'",
+    "Turkiye'de Veganyou 201 celik diyor; 316L ile fiyat kiyasi adil olmayabilir",
+    "Tedarikci ve agirlik gorunmedi, agirlik tahmin",
+    "Turkiye fiyatlari tam ayni model degil"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Minimalist-Chain-Pendant-Jewelry-New-Geometric_1601671596701.html",
+    "https://www.akakce.com/arama/?q=%C3%A7elik+kolye+minimalist"
+   ]
+  },
+  {
+   "urun": "Peluş kova şapka (suni kürk, düz renk)",
+   "kategori": "sapka-bere",
+   "gtip": "6505.00",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Casual-Warm-Cap-Faux-Fur-Mink_1601514862637.html",
+    "baslik": "Casual Warm Cap Faux Fur Mink Hat Korean Style Bucket Hat Plush Basin Cap Solid Color Beanie Winter",
+    "tedarikci": "tedarikçi bilgisi sayfada okunamadı",
+    "fiyat_usd": 0.62,
+    "moq": 50,
+    "kademeler": [
+     {
+      "min_adet": 50,
+      "fiyat_usd": 0.62
+     },
+     {
+      "min_adet": 200,
+      "fiyat_usd": 0.6
+     },
+     {
+      "min_adet": 500,
+      "fiyat_usd": 0.58
+     },
+     {
+      "min_adet": 1000,
+      "fiyat_usd": 0.56
+     }
+    ],
+    "birim_agirlik_kg": 0.12,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 254.15,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=pelus+kova+sapka",
+      "baslik": "Kapin Camel Peluş Bucket Kova Şapka"
+     },
+     {
+      "fiyat_tl": 299,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=pelus+kova+sapka",
+      "baslik": "Salarticaret Kadın Peluş Bucket Kova Şapka"
+     },
+     {
+      "fiyat_tl": 382.5,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=pelus+kova+sapka",
+      "baslik": "Ritagarcia Peluş Bucket Kova Şapka"
+     },
+     {
+      "fiyat_tl": 574.5,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=pelus+kova+sapka",
+      "baslik": "Derikem Kışlık Peluş Kova Balıkçı Şapka (4 modelli seri medyanı)"
+     }
+    ],
+    "not": "Akakçe aramasında markasız/küçük satıcı peluş kova şapkalar; aynı satıcının serisi tek sayıldı; Emybox saçaklı model dışarıda bırakıldı."
+   },
+   "taklit_riski": false,
+   "gerekce": "Kışlık peluş kova şapka Türkiye'de kadınlar arasında yaygın ve ucuz Alibaba fiyatına karşı raf fiyatı yüksek.",
+   "riskler": [
+    "Ağırlık ve ölçü ilanda yok (tahmin)",
+    "Tedarikçi bilgisi okunamadı",
+    "Mink/kürk ifadesi: ilanda suni kürk deniyor, malzeme doğrulanmalı",
+    "Çok ucuz fiyat kalite düşüklüğü işareti olabilir, numune şart"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Casual-Warm-Cap-Faux-Fur-Mink_1601514862637.html",
+    "https://www.akakce.com/"
+   ]
+  },
+  {
+   "urun": "Peluş leopar/desenli kova bere şapka",
+   "kategori": "sapka-bere",
+   "gtip": "6505.00",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Hot-Sale-Autumn-Winter-Women-s_1601591478664.html",
+    "baslik": "Hot Sale Autumn Winter Women's Plush Warm Bucket Hat Leopard Mongolian Hats Beanie Hats",
+    "tedarikci": "tedarikçi bilgisi sayfada okunamadı",
+    "fiyat_usd": 0.93,
+    "moq": 100,
+    "kademeler": [
+     {
+      "min_adet": 100,
+      "fiyat_usd": 0.93
+     },
+     {
+      "min_adet": 500,
+      "fiyat_usd": 0.89
+     }
+    ],
+    "birim_agirlik_kg": 0.12,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 254.15,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=pelus+kova+sapka",
+      "baslik": "Kapin Camel Peluş Bucket Kova Şapka"
+     },
+     {
+      "fiyat_tl": 299,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=pelus+kova+sapka",
+      "baslik": "Salarticaret Kadın Peluş Bucket Kova Şapka"
+     },
+     {
+      "fiyat_tl": 382.5,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=pelus+kova+sapka",
+      "baslik": "Ritagarcia Peluş Bucket Kova Şapka"
+     },
+     {
+      "fiyat_tl": 574.5,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=pelus+kova+sapka",
+      "baslik": "Derikem Kışlık Peluş Kova Balıkçı Şapka (4 modelli seri medyanı)"
+     }
+    ],
+    "not": "Akakçe aramasında markasız/küçük satıcı peluş kova şapkalar; aynı satıcının serisi tek sayıldı; Emybox saçaklı model dışarıda bırakıldı. Karşılaştırma düz renk; leopar desen için fiyat benzer varsayıldı."
+   },
+   "taklit_riski": false,
+   "gerekce": "Peluş kışlık şapka sürekli satan bir ürün; desenli model ayırt edici.",
+   "riskler": [
+    "Ağırlık tahmin",
+    "Desen karşılaştırması birebir değil",
+    "Tedarikçi okunamadı"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Hot-Sale-Autumn-Winter-Women-s_1601591478664.html",
+    "https://www.akakce.com/"
+   ]
+  },
+  {
+   "urun": "Peluş bucket şapka kulak korumalı (iri baş)",
+   "kategori": "sapka-bere",
+   "gtip": "6505.00",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Wholesale-Creative-Winter-Solid-Color-Soft_1601688426200.html",
+    "baslik": "Wholesale Creative Winter Solid Color Soft Plush Women's Big Head Faux Fur Warm Ear Protection Bucket Hat for Beach & Travel",
+    "tedarikci": "tedarikçi bilgisi sayfada okunamadı",
+    "fiyat_usd": 1.58,
+    "moq": 1,
+    "kademeler": [
+     {
+      "min_adet": 1,
+      "fiyat_usd": 1.58
+     },
+     {
+      "min_adet": 100,
+      "fiyat_usd": 1.48
+     }
+    ],
+    "birim_agirlik_kg": 0.12,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 254.15,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=pelus+kova+sapka",
+      "baslik": "Kapin Camel Peluş Bucket Kova Şapka"
+     },
+     {
+      "fiyat_tl": 299,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=pelus+kova+sapka",
+      "baslik": "Salarticaret Kadın Peluş Bucket Kova Şapka"
+     },
+     {
+      "fiyat_tl": 382.5,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=pelus+kova+sapka",
+      "baslik": "Ritagarcia Peluş Bucket Kova Şapka"
+     },
+     {
+      "fiyat_tl": 574.5,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=pelus+kova+sapka",
+      "baslik": "Derikem Kışlık Peluş Kova Balıkçı Şapka (4 modelli seri medyanı)"
+     }
+    ],
+    "not": "Akakçe aramasında markasız/küçük satıcı peluş kova şapkalar; aynı satıcının serisi tek sayıldı; Emybox saçaklı model dışarıda bırakıldı."
+   },
+   "taklit_riski": false,
+   "gerekce": "MOQ 1 olduğundan düşük riskle numune alınabilir; peluş şapka kışın satar.",
+   "riskler": [
+    "MOQ 1 fiyatı toptan değil, 100+ için 1,48 $",
+    "Ağırlık tahmin"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Wholesale-Creative-Winter-Solid-Color-Soft_1601688426200.html",
+    "https://www.akakce.com/"
+   ]
+  },
+  {
+   "urun": "Çelik altın kaplama çiçek/yaprak desenli yüzük",
+   "kategori": "taki-bijuteri",
+   "gtip": "7117.19",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Retro-Style-Flowers-Love-Leaves-Design_1601293947481.html",
+    "baslik": "Retro Style Flowers Love Leaves Design Gold Plated Stainless Steel Ring Wholesale",
+    "tedarikci": "tedarikçi bilgisi sayfada okunamadı",
+    "fiyat_usd": 0.31,
+    "moq": 12,
+    "kademeler": [
+     {
+      "min_adet": 12,
+      "fiyat_usd": 0.31
+     },
+     {
+      "min_adet": 120,
+      "fiyat_usd": 0.28
+     },
+     {
+      "min_adet": 12000,
+      "fiyat_usd": 0.23
+     }
+    ],
+    "birim_agirlik_kg": 0.01,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 164.37,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=celik+kadin+yuzuk+cicek",
+      "baslik": "Birmem Gold Renk Çiçek Motifli Taşlı Çelik Kadın Yüzük"
+     },
+     {
+      "fiyat_tl": 187.2,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=celik+kadin+yuzuk+cicek",
+      "baslik": "EKİDORA Kadın Çiçek Model Ayarlanabilir Yüzük Gold (seri medyanı)"
+     },
+     {
+      "fiyat_tl": 200.76,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=celik+kadin+yuzuk",
+      "baslik": "Boncadas Kadın Ayarlanabilir Çelik Yüzük"
+     },
+     {
+      "fiyat_tl": 237.5,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=celik+kadin+yuzuk+cicek",
+      "baslik": "Kırmızı Taşlı Çiçek Model Ayarlanabilir Kadın Yüzük Paslanmaz Çelik"
+     },
+     {
+      "fiyat_tl": 293.96,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/yuzuk/en-ucuz-monalisa-home-celik-17-numara-unisex-alyans-fiyati,1604202008.html",
+      "baslik": "Monalisa Home Çelik Unisex Alyans Yüzük"
+     },
+     {
+      "fiyat_tl": 370.5,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=celik+kadin+yuzuk+cicek",
+      "baslik": "Genel Markalar Çelik Gold Renk Beyaz Çiçek Model Zirkon Kadın Yüzük"
+     },
+     {
+      "fiyat_tl": 391.46,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/yuzuk/en-ucuz-316l-celik-gold-renk-vintage-model-kadin-fiyati,1475411132.html",
+      "baslik": "316L Çelik Gold Renk Vintage Model Kadın Yüzük (7 modelli seri tek sayıldı)"
+     },
+     {
+      "fiyat_tl": 419.92,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=celik+kadin+yuzuk+cicek",
+      "baslik": "Aurrari Kadın 18k Altın Kaplama Taşlı Çiçek Motifli Ayarlanabilir Çelik Yüzük"
+     },
+     {
+      "fiyat_tl": 569.05,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=vintage+celik+yuzuk+altin+renk",
+      "baslik": "Dorvina Vip Çelik Vintage Kadın Yüzük 14K Altın Kaplama (seri medyanı)"
+     }
+    ],
+    "not": "Akakçe aramalarından (çelik kadın yüzük, çiçek, gold renk, vintage) 9 farklı satıcı/seri; seriler satıcı ortancasıyla tek sayıldı; bazıları arama sayfası bağlantısı."
+   },
+   "taklit_riski": false,
+   "gerekce": "Çelik gold renk desenli yüzük Türkiye'de çok satıcılı, sürekli satan hediyelik takı.",
+   "riskler": [
+    "Ağırlık tahmin (ilanda yok)",
+    "Boyut (yüzük numarası) karışıklığı",
+    "Alibaba sayfasında her kademenin yanında ikinci bir (üstü çizili olabilecek) fiyat var: 0,39/0,35/0,29; kampanya olduğu doğrulanmadı",
+    "Altın kaplama kararma/iade riski"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Retro-Style-Flowers-Love-Leaves-Design_1601293947481.html",
+    "https://www.akakce.com/"
+   ]
+  },
+  {
+   "urun": "Örgü elastik kemer (unisex)",
+   "kategori": "kemer",
+   "gtip": "6217.10",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Fairwin-Unisex-Gift-Elastic-Braided-Belt_1600984297184.html",
+    "baslik": "Fairwin Unisex Gift Elastic Braided Belt 1 3/8\" Width Casual Golf Shorts Jeans Belts",
+    "tedarikci": "tedarikçi bilgisi sayfada okunamadı",
+    "fiyat_usd": 1.37,
+    "moq": 12,
+    "kademeler": [
+     {
+      "min_adet": 12,
+      "fiyat_usd": 1.37
+     },
+     {
+      "min_adet": 240,
+      "fiyat_usd": 1.27
+     },
+     {
+      "min_adet": 1000,
+      "fiyat_usd": 1.25
+     },
+     {
+      "min_adet": 3000,
+      "fiyat_usd": 1.18
+     }
+    ],
+    "birim_agirlik_kg": 0.08,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 399.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=orgu+elastik+kemer",
+      "baslik": "DWOY Elastik Örgü Kemer"
+     },
+     {
+      "fiyat_tl": 849.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=orgu+elastik+kemer",
+      "baslik": "Siyah Elastik Esnek Unisex Örgü Kemer"
+     },
+     {
+      "fiyat_tl": 899,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/kemer/en-ucuz-hediye-kutulu-spor-likrali-elastik-orgu-fiyati,1322653147.html",
+      "baslik": "Hediye Kutulu Spor Likralı Elastik Örgü Kemer"
+     },
+     {
+      "fiyat_tl": 999.96,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/kemer/en-ucuz-renk-gecis-detayli-elastik-orgu-fiyati,1432775204.html",
+      "baslik": "Renk Geçiş Detaylı Elastik Örgü Kemer"
+     },
+     {
+      "fiyat_tl": 1599.99,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=orgu+elastik+kemer",
+      "baslik": "Gri Elastik Esnek Unisex Örgü Kemer"
+     }
+    ],
+    "not": "Akakçe 'örgü elastik kemer' aramasından beş fiyat; Yargıcı markalı ürün hariç. Dünkü 799 TL ilanı bu kez arama sonucunda görünmedi."
+   },
+   "taklit_riski": false,
+   "gerekce": "Elastik örgü kemer bedensiz, hafif ve günlük kullanımda yaygın.",
+   "riskler": [
+    "Ağırlık tahmin",
+    "Raf fiyatları çok dağınık (400-1600 TL)"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Fairwin-Unisex-Gift-Elastic-Braided-Belt_1600984297184.html",
+    "https://www.akakce.com/"
+   ]
+  },
+  {
+   "urun": "Retro casual PU omuz/tote çanta",
+   "kategori": "canta-suni-deri",
+   "gtip": "4202.22.10",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-detail/High-Quality-Retro-Casual-Women-s_1600661585845.html",
+    "baslik": "High Quality Retro Casual Women's Totes Shoulder Bag Pu Leather Bags for Ladies",
+    "tedarikci": "bilinmiyor (ilan sayfasında firma bilgisi görünmedi)",
+    "fiyat_usd": 1.1,
+    "moq": 10,
+    "kademeler": [
+     {
+      "min_adet": 10,
+      "fiyat_usd": 1.1
+     },
+     {
+      "min_adet": 100,
+      "fiyat_usd": 1.05
+     },
+     {
+      "min_adet": 500,
+      "fiyat_usd": 1.0
+     },
+     {
+      "min_adet": 1000,
+      "fiyat_usd": 0.95
+     }
+    ],
+    "birim_agirlik_kg": 0.5,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 299.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-liva-2413-suni-deri-kapitoneli-zincir-askili-kadin-liva-2413-acik-vizon-fiyati,337585189.html",
+      "baslik": "LİVA 2413 suni deri kapitoneli zincir askılı kadın omuz çantası"
+     },
+     {
+      "fiyat_tl": 314.97,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-big-days-gece-sikligi-suni-deri-kadin-el-ve-fiyati,1225833874.html",
+      "baslik": "BİG DAYS suni deri kadın el ve omuz çantası"
+     },
+     {
+      "fiyat_tl": 543.12,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-vivaq-kadin-sincap-siyah-4-bolmeli-suni-deri-orta-boy-fermuar-kapama-el-kol-ve-fiyati,1262245261.html",
+      "baslik": "Vivaq kadın siyah 4 bölmeli suni deri orta boy omuz çantası"
+     },
+     {
+      "fiyat_tl": 649.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-sanmorris-kadin-suni-deri-capraz-askili-2-gozlu-basic-koleksiyon-siyah-damla-renk-fiyati,1797350150.html",
+      "baslik": "Sanmorris kadın suni deri çapraz askılı 2 gözlü omuz çantası"
+     },
+     {
+      "fiyat_tl": 720,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-me-vo-kadin-pembe-renkli-suni-deri-el-ve-fiyati,834820270.html",
+      "baslik": "Me-vo kadın suni deri el ve omuz çantası"
+     },
+     {
+      "fiyat_tl": 1000,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-jindar-life-suni-deri-metal-dugmeli-gold-zincir-askili-kadin-fiyati,843221407.html",
+      "baslik": "Jindar Life suni deri metal düğmeli zincir askılı kadın omuz çantası"
+     },
+     {
+      "fiyat_tl": 1225.32,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-yumusak-suni-deri-kucuk-boy-capraz-kadin-siyah-fiyati,1094459246.html",
+      "baslik": "Yumuşak suni deri küçük boy çapraz kadın omuz çantası"
+     },
+     {
+      "fiyat_tl": 1387,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-mega-bag-m-722-kadin-suni-deri-vizon-fiyati,967148938.html",
+      "baslik": "Mega Bag M 722 kadın suni deri omuz çantası"
+     }
+    ],
+    "not": "Akakçe 'kadın omuz çantası suni deri' arama sonucu, 29.11.2026; markasız/pazar yeri satıcıları, marka (Pierre Cardin, Just Polo, DeFacto, Tommy) hariç; aynı satıcı serisi tek sayıldı; seçici olunmadı (ucuz ve pahalı dahil). Boyut ve kalite birebir eşleşmeyebilir. Tote boyutu büyükse Türkiye karşılaştırması iyimser olabilir."
+   },
+   "taklit_riski": false,
+   "gerekce": "Günlük kullanımda kadın omuz çantası Türkiye'de sürekli satar; Alibaba fiyatı raf fiyatının çok altında.",
+   "riskler": [
+    "Ağırlık ve ölçü ilanda yok (tahmin)",
+    "Çok düşük birim fiyat: kalite/dikiş ve boyut örnekle doğrulanmalı",
+    "Tedarikçi bilgisi sayfada görünmedi",
+    "Renk/model çeşitliliği ve beden derdi yok ama MOQ kademesinde fiyat değişebilir",
+    "Logo/özelleştirme MOQ 1000"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-detail/High-Quality-Retro-Casual-Women-s_1600661585845.html",
+    "https://www.akakce.com/arama/?q=kad%C4%B1n+omuz+%C3%A7antas%C4%B1+suni+deri"
+   ]
+  },
+  {
+   "urun": "Örgü desenli PU kapaklı tek askılı omuz çanta",
+   "kategori": "canta-suni-deri",
+   "gtip": "4202.22.10",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-detail/2025-Woman-New-Woven-PU-Leather_1601793199962.html",
+    "baslik": "2025 Woman New Woven PU Leather Bags Single Sling Bag Fashion Leather Flap Women Handbags",
+    "tedarikci": "bilinmiyor (ilan sayfasında firma bilgisi görünmedi)",
+    "fiyat_usd": 2.02,
+    "moq": 2,
+    "kademeler": [
+     {
+      "min_adet": 2,
+      "fiyat_usd": 2.02
+     },
+     {
+      "min_adet": 50,
+      "fiyat_usd": 1.98
+     },
+     {
+      "min_adet": 100,
+      "fiyat_usd": 1.89
+     },
+     {
+      "min_adet": 5000,
+      "fiyat_usd": 1.57
+     }
+    ],
+    "birim_agirlik_kg": 0.35,
+    "agirlik_kaynagi": "tahmin",
+    "indirim": {
+     "liste_fiyat_usd": 2.24,
+     "aciklama": "İlanda indirimli/üstü çizili fiyat görünüyor, bitiş tarihi yok"
+    }
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 299.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-liva-2413-suni-deri-kapitoneli-zincir-askili-kadin-liva-2413-acik-vizon-fiyati,337585189.html",
+      "baslik": "LİVA 2413 suni deri kapitoneli zincir askılı kadın omuz çantası"
+     },
+     {
+      "fiyat_tl": 314.97,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-big-days-gece-sikligi-suni-deri-kadin-el-ve-fiyati,1225833874.html",
+      "baslik": "BİG DAYS suni deri kadın el ve omuz çantası"
+     },
+     {
+      "fiyat_tl": 543.12,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-vivaq-kadin-sincap-siyah-4-bolmeli-suni-deri-orta-boy-fermuar-kapama-el-kol-ve-fiyati,1262245261.html",
+      "baslik": "Vivaq kadın siyah 4 bölmeli suni deri orta boy omuz çantası"
+     },
+     {
+      "fiyat_tl": 649.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-sanmorris-kadin-suni-deri-capraz-askili-2-gozlu-basic-koleksiyon-siyah-damla-renk-fiyati,1797350150.html",
+      "baslik": "Sanmorris kadın suni deri çapraz askılı 2 gözlü omuz çantası"
+     },
+     {
+      "fiyat_tl": 720,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-me-vo-kadin-pembe-renkli-suni-deri-el-ve-fiyati,834820270.html",
+      "baslik": "Me-vo kadın suni deri el ve omuz çantası"
+     },
+     {
+      "fiyat_tl": 1000,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-jindar-life-suni-deri-metal-dugmeli-gold-zincir-askili-kadin-fiyati,843221407.html",
+      "baslik": "Jindar Life suni deri metal düğmeli zincir askılı kadın omuz çantası"
+     },
+     {
+      "fiyat_tl": 1225.32,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-yumusak-suni-deri-kucuk-boy-capraz-kadin-siyah-fiyati,1094459246.html",
+      "baslik": "Yumuşak suni deri küçük boy çapraz kadın omuz çantası"
+     },
+     {
+      "fiyat_tl": 1387,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-mega-bag-m-722-kadin-suni-deri-vizon-fiyati,967148938.html",
+      "baslik": "Mega Bag M 722 kadın suni deri omuz çantası"
+     }
+    ],
+    "not": "Akakçe 'kadın omuz çantası suni deri' arama sonucu, 29.11.2026; markasız/pazar yeri satıcıları, marka (Pierre Cardin, Just Polo, DeFacto, Tommy) hariç; aynı satıcı serisi tek sayıldı; seçici olunmadı (ucuz ve pahalı dahil). Boyut ve kalite birebir eşleşmeyebilir."
+   },
+   "taklit_riski": false,
+   "gerekce": "Kapaklı çapraz/omuz çanta tipi Türkiye'de yaygın ve fiyatı yüksek.",
+   "riskler": [
+    "Ağırlık ve ölçü ilanda yok (tahmin)",
+    "Çok düşük birim fiyat: kalite/dikiş ve boyut örnekle doğrulanmalı",
+    "Tedarikçi bilgisi sayfada görünmedi",
+    "Renk/model çeşitliliği ve beden derdi yok ama MOQ kademesinde fiyat değişebilir"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-detail/2025-Woman-New-Woven-PU-Leather_1601793199962.html",
+    "https://www.akakce.com/arama/?q=kad%C4%B1n+omuz+%C3%A7antas%C4%B1+suni+deri"
+   ]
+  },
+  {
+   "urun": "Püsküllü payetli küçük PU el/omuz çantası",
+   "kategori": "canta-suni-deri",
+   "gtip": "4202.22.10",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-detail/Luxury-Gold-Tassel-Glitter-PU-Leather_1601959867378.html",
+    "baslik": "Luxury Gold Tassel Glitter PU Leather Women's Bag Petite Top Handle Shoulder Bag",
+    "tedarikci": "bilinmiyor (ilan sayfasında firma bilgisi görünmedi)",
+    "fiyat_usd": 2.4,
+    "moq": 2,
+    "kademeler": [
+     {
+      "min_adet": 2,
+      "fiyat_usd": 2.4
+     },
+     {
+      "min_adet": 200,
+      "fiyat_usd": 2.03
+     },
+     {
+      "min_adet": 2000,
+      "fiyat_usd": 1.85
+     }
+    ],
+    "birim_agirlik_kg": 0.35,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 299.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-liva-2413-suni-deri-kapitoneli-zincir-askili-kadin-liva-2413-acik-vizon-fiyati,337585189.html",
+      "baslik": "LİVA 2413 suni deri kapitoneli zincir askılı kadın omuz çantası"
+     },
+     {
+      "fiyat_tl": 314.97,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-big-days-gece-sikligi-suni-deri-kadin-el-ve-fiyati,1225833874.html",
+      "baslik": "BİG DAYS suni deri kadın el ve omuz çantası"
+     },
+     {
+      "fiyat_tl": 543.12,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-vivaq-kadin-sincap-siyah-4-bolmeli-suni-deri-orta-boy-fermuar-kapama-el-kol-ve-fiyati,1262245261.html",
+      "baslik": "Vivaq kadın siyah 4 bölmeli suni deri orta boy omuz çantası"
+     },
+     {
+      "fiyat_tl": 649.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-sanmorris-kadin-suni-deri-capraz-askili-2-gozlu-basic-koleksiyon-siyah-damla-renk-fiyati,1797350150.html",
+      "baslik": "Sanmorris kadın suni deri çapraz askılı 2 gözlü omuz çantası"
+     },
+     {
+      "fiyat_tl": 720,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-me-vo-kadin-pembe-renkli-suni-deri-el-ve-fiyati,834820270.html",
+      "baslik": "Me-vo kadın suni deri el ve omuz çantası"
+     },
+     {
+      "fiyat_tl": 1000,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-jindar-life-suni-deri-metal-dugmeli-gold-zincir-askili-kadin-fiyati,843221407.html",
+      "baslik": "Jindar Life suni deri metal düğmeli zincir askılı kadın omuz çantası"
+     },
+     {
+      "fiyat_tl": 1225.32,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-yumusak-suni-deri-kucuk-boy-capraz-kadin-siyah-fiyati,1094459246.html",
+      "baslik": "Yumuşak suni deri küçük boy çapraz kadın omuz çantası"
+     },
+     {
+      "fiyat_tl": 1387,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-mega-bag-m-722-kadin-suni-deri-vizon-fiyati,967148938.html",
+      "baslik": "Mega Bag M 722 kadın suni deri omuz çantası"
+     }
+    ],
+    "not": "Akakçe 'kadın omuz çantası suni deri' arama sonucu, 29.11.2026; markasız/pazar yeri satıcıları, marka (Pierre Cardin, Just Polo, DeFacto, Tommy) hariç; aynı satıcı serisi tek sayıldı; seçici olunmadı (ucuz ve pahalı dahil). Boyut ve kalite birebir eşleşmeyebilir. Payetli/püsküllü model; karşılaştırma düz suni deri çantalarla yapıldı, birebir değil."
+   },
+   "taklit_riski": false,
+   "gerekce": "Gece/hediyelik küçük çanta; yılbaşı dönemi talebi.",
+   "riskler": [
+    "Ağırlık ve ölçü ilanda yok (tahmin)",
+    "Çok düşük birim fiyat: kalite/dikiş ve boyut örnekle doğrulanmalı",
+    "Tedarikçi bilgisi sayfada görünmedi",
+    "Renk/model çeşitliliği ve beden derdi yok ama MOQ kademesinde fiyat değişebilir",
+    "Payet/püskül dökülmesi, tarz mevsimlik"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-detail/Luxury-Gold-Tassel-Glitter-PU-Leather_1601959867378.html",
+    "https://www.akakce.com/arama/?q=kad%C4%B1n+omuz+%C3%A7antas%C4%B1+suni+deri"
+   ]
+  },
+  {
+   "urun": "Telefon boy PU askılı mini çanta",
+   "kategori": "canta-suni-deri",
+   "gtip": "4202.22.10",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-detail/Custom-Pu-Leather-Sling-Bag-Mobile_1601439527773.html",
+    "baslik": "Custom Pu Leather Sling Bag Mobile Phone Size Sling Bags for Mobile Phone Bag Women",
+    "tedarikci": "bilinmiyor (ilan sayfasında firma bilgisi görünmedi)",
+    "fiyat_usd": 2.42,
+    "moq": 9,
+    "kademeler": [
+     {
+      "min_adet": 9,
+      "fiyat_usd": 2.42
+     },
+     {
+      "min_adet": 100,
+      "fiyat_usd": 2.33
+     },
+     {
+      "min_adet": 1000,
+      "fiyat_usd": 2.24
+     }
+    ],
+    "birim_agirlik_kg": 0.2,
+    "agirlik_kaynagi": "tahmin",
+    "indirim": {
+     "liste_fiyat_usd": 2.69,
+     "aciklama": "İlanda indirimli/üstü çizili fiyat görünüyor, bitiş tarihi yok"
+    }
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 503.16,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-mini-bayan-postaci-canta-capraz-askili-kadin-telefon-cantasi-571-collection-14x20-cm-fiyati,815002685.html",
+      "baslik": "Mini bayan postacı çanta çapraz askılı telefon çantası 571 Collection 14x20 cm"
+     },
+     {
+      "fiyat_tl": 539.91,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/kadin-cuzdan/en-ucuz-yare-atelier-askili-telefon-tasima-cantasi-kart-bolmelikli-telefon-tasima-omuz-cantasi-fiyati,1029170143.html",
+      "baslik": "Yare Atelier askılı telefon taşıma çantası, kart bölmeli"
+     },
+     {
+      "fiyat_tl": 549.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-garbalia-baku-ayarlanabilir-omuz-askili-miknatis-kapamali-telefonluk-kadin-tek-ebat-yesil-fiyati,975725190.html",
+      "baslik": "Garbalia Bakü ayarlanabilir omuz askılı telefonluk kadın omuz çantası"
+     },
+     {
+      "fiyat_tl": 599.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/omuz-cantasi/en-ucuz-bizoon-np285-kadin-desenli-telefon-bolmeli-capraz-askili-vizon-fiyati,1126608041.html",
+      "baslik": "Bizoon NP285 kadın telefon bölmeli çapraz askılı omuz çantası"
+     }
+    ],
+    "not": "Akakçe 'kadın telefon çantası askılı pu' arama sonucu, 29.11.2026; markasız satıcılar, markalı (Just Polo vb.), hakiki deri ve kumaş (Klinkır, Paraşüt) hariç; satıcı serileri tek sayıldı. Malzeme ilanlarda her zaman PU diye belirtilmemiş olabilir. Yakın aday."
+   },
+   "taklit_riski": false,
+   "gerekce": "Telefon çantası küçük, hafif, beden derdi yok; Türkiye'de sürekli satar.",
+   "riskler": [
+    "Ağırlık ve ölçü ilanda yok (tahmin)",
+    "Çok düşük birim fiyat: kalite/dikiş ve boyut örnekle doğrulanmalı",
+    "Tedarikçi bilgisi sayfada görünmedi",
+    "Renk/model çeşitliliği ve beden derdi yok ama MOQ kademesinde fiyat değişebilir",
+    "Kadın telefon çantası Türkiye fiyatı düşük, oran sınırda"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-detail/Custom-Pu-Leather-Sling-Bag-Mobile_1601439527773.html",
+    "https://www.akakce.com/arama/?q=kad%C4%B1n+omuz+%C3%A7antas%C4%B1+suni+deri"
+   ]
+  },
+  {
+   "urun": "Erkek PU kemer",
+   "kategori": "kemer",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Belt-Male-Factory-Custom-Selling-Men_1600459863541.html",
+    "baslik": "Belt Male Factory Custom Selling Men (otomatik tokalı PU kemer)",
+    "tedarikci": "bilinmiyor",
+    "fiyat_usd": 0.6,
+    "moq": 100,
+    "kademeler": [
+     {
+      "min_adet": 100,
+      "fiyat_usd": 0.6
+     },
+     {
+      "min_adet": 300,
+      "fiyat_usd": 0.57
+     },
+     {
+      "min_adet": 3000,
+      "fiyat_usd": 0.54
+     }
+    ],
+    "birim_agirlik_kg": 0.12,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 367.18,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/kemer/en-ucuz-deepsea-erkek-lacivert-duz-sade-suni-deri-gunluk-spor-2602658-fiyati,1426970844.html",
+      "baslik": "DeepSEA erkek suni deri klasik kemer (seri en ucuz 367,18; bir lacivert varyant 249,98 görüldü, seri tek sayıldı)"
+     },
+     {
+      "fiyat_tl": 449.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/kemer/en-ucuz-deribond-siyah-erkek-130-cm-fiyati,1738812000.html",
+      "baslik": "Deribond siyah erkek kemer 130 cm"
+     },
+     {
+      "fiyat_tl": 599.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=erkek+kemer+suni+deri+klasik",
+      "baslik": "Süzer Deri 3,5 cm klasik suni deri düz erkek battal kemer siyah (arama sonucu; ürün sayfası bağlantısı çıkmadı)"
+     }
+    ],
+    "not": "Akakçe erkek suni deri kemer arama sonucu, 29.11.2026; markasız satıcılar; Dagoster bugün Cloudflare nedeniyle yeniden ölçülemedi (27.11'de 449,88), listeye alınmadı; DeFacto (marka) ve palaska tarzı paketler hariç; DeepSEA ve Süzer serileri tek sayıldı."
+   },
+   "taklit_riski": false,
+   "gerekce": "Erkek suni deri kemer Türkiye'de sürekli satılan hafif, beden derdi az bir ürün.",
+   "riskler": [
+    "Ağırlık tahmin",
+    "Kemer boyu/beden seçeneği gerekir",
+    "Tedarikçi bilgisi sayfada görünmedi"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Belt-Male-Factory-Custom-Selling-Men_1600459863541.html"
+   ]
+  },
+  {
+   "urun": "Erkek PU kemer",
+   "kategori": "kemer",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/2024-Pu-Leather-Belts-Men-Professional_1600321987837.html",
+    "baslik": "2024 Pu Leather Belts Men Professional (pimli tokalı)",
+    "tedarikci": "bilinmiyor",
+    "fiyat_usd": 0.67,
+    "moq": 50,
+    "kademeler": [
+     {
+      "min_adet": 50,
+      "fiyat_usd": 0.67
+     },
+     {
+      "min_adet": 600,
+      "fiyat_usd": 0.64
+     },
+     {
+      "min_adet": 3000,
+      "fiyat_usd": 0.61
+     }
+    ],
+    "birim_agirlik_kg": 0.12,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 367.18,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/kemer/en-ucuz-deepsea-erkek-lacivert-duz-sade-suni-deri-gunluk-spor-2602658-fiyati,1426970844.html",
+      "baslik": "DeepSEA erkek suni deri klasik kemer (seri en ucuz 367,18; bir lacivert varyant 249,98 görüldü, seri tek sayıldı)"
+     },
+     {
+      "fiyat_tl": 449.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/kemer/en-ucuz-deribond-siyah-erkek-130-cm-fiyati,1738812000.html",
+      "baslik": "Deribond siyah erkek kemer 130 cm"
+     },
+     {
+      "fiyat_tl": 599.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=erkek+kemer+suni+deri+klasik",
+      "baslik": "Süzer Deri 3,5 cm klasik suni deri düz erkek battal kemer siyah (arama sonucu; ürün sayfası bağlantısı çıkmadı)"
+     }
+    ],
+    "not": "Akakçe erkek suni deri kemer arama sonucu, 29.11.2026; markasız satıcılar; Dagoster bugün Cloudflare nedeniyle yeniden ölçülemedi (27.11'de 449,88), listeye alınmadı; DeFacto (marka) ve palaska tarzı paketler hariç; DeepSEA ve Süzer serileri tek sayıldı."
+   },
+   "taklit_riski": false,
+   "gerekce": "Erkek suni deri kemer Türkiye'de sürekli satılan hafif, beden derdi az bir ürün.",
+   "riskler": [
+    "Ağırlık tahmin",
+    "Kemer boyu/beden seçeneği gerekir",
+    "Tedarikçi bilgisi sayfada görünmedi"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/2024-Pu-Leather-Belts-Men-Professional_1600321987837.html"
+   ]
+  }
+ ]
+}
