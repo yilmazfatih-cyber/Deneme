@@ -152,7 +152,10 @@ kurulumdan sonra platform internetsiz çalışır.
 | `AIP_ERP_ALLOWED_TABLES` | [] | Text2SQL tablo beyaz listesi (JSON liste) |
 | `AIP_ERP_API_BASE_URL`, `AIP_ERP_API_TOKEN` | — | ERP REST |
 | `AIP_ERP_WEBHOOK_SECRET` | — | HMAC sırrı |
-| `AIP_AUDIT_RETENTION_DAYS` | 30 | günlük ve eşleme saklama |
+| `AIP_AUDIT_RETENTION_DAYS` | 30 | denetim günlüğü saklama; süresiz eski eşlemeler için de üst sınır |
+| `AIP_MASK_DEFAULT_TTL_SECONDS` | — | `ttl_seconds` verilmezse eşleme ömrü (boşsa saklama günü kadar) |
+| `AIP_MASK_MAX_TTL_SECONDS` | 2592000 | izin verilen en uzun eşleme ömrü (30 gün) |
+| `AIP_MASK_SWEEP_SECONDS` | 30 | süresi dolan eşlemeleri imha eden süpürücünün aralığı |
 | `AIP_AUTH_MODE` | auto | auto: 127.0.0.1'de kapalı, ağa açıkken açık; on / off: zorla |
 | `AIP_SESSION_HOURS` | 12 | tarayıcı oturumu süresi |
 | `AIP_SERVER_TOKEN` | — | client rolünde sunucuya giderken istemci düğümü anahtarı |

@@ -48,6 +48,13 @@ class AuditLog(Base):
 
 
 class MaskMapping(Base):
+    """Maskeleme eşlemesi (yer tutucu → özgün değer).
+
+    key_scheme="per_mapping": içerik eşlemeye özel bir anahtarla şifrelidir; anahtar ayrı anahtar deposunda
+    (kvkk/keystore.py) durur. İmhada anahtar güvenli silinir, içerik boşaltılır, satır kişisel veri içermeyen
+    imha kaydı olarak kalır (destroyed_at dolu). key_scheme="master": eski kayıtlar, genel anahtarla şifreli.
+    """
+
     __tablename__ = "mask_mappings"
 
     mapping_id: Mapped[str] = mapped_column(String(64), primary_key=True)
@@ -55,6 +62,33 @@ class MaskMapping(Base):
     # Sütun adı MIMARI.md ile aynı; içerik `encrypted` True ise Fernet belirteci, değilse düz JSON
     mapping_json: Mapped[str] = mapped_column("mapping_json_encrypted", Text)
     encrypted: Mapped[bool] = mapped_column(Boolean, default=False)
+    expires_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True, index=True)
+    key_scheme: Mapped[str] = mapped_column(String(16), default="master")
+    created_by: Mapped[str | None] = mapped_column(String(128), nullable=True)
+    destroyed_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True, index=True)
+    destroy_reason: Mapped[str | None] = mapped_column(String(32), nullable=True)  # expired | manual | purge
+    entity_counts: Mapped[str | None] = mapped_column(Text, nullable=True)  # {"KISI": 2, ...} — değer yok
+
+
+# Eski veritabanlarına eklenen sütunlar (SQLite: ADD COLUMN; create_all var olan tabloyu değiştirmez)
+_MASK_MAPPING_MIGRATIONS = {
+    "expires_at": "DATETIME",
+    "key_scheme": "VARCHAR(16) DEFAULT 'master'",
+    "created_by": "VARCHAR(128)",
+    "destroyed_at": "DATETIME",
+    "destroy_reason": "VARCHAR(32)",
+    "entity_counts": "TEXT",
+}
+
+
+def _migrate_mask_mappings(engine) -> None:
+    from sqlalchemy import inspect, text
+
+    cols = {c["name"] for c in inspect(engine).get_columns("mask_mappings")}
+    with engine.begin() as conn:
+        for name, ddl in _MASK_MAPPING_MIGRATIONS.items():
+            if name not in cols:
+                conn.execute(text(f"ALTER TABLE mask_mappings ADD COLUMN {name} {ddl}"))
 
 
 _ready_lock = threading.Lock()
@@ -71,4 +105,5 @@ def ensure_tables() -> None:
     with _ready_lock:
         if not getattr(engine, "_aip_kvkk_tables", False):
             Base.metadata.create_all(engine, tables=[AuditLog.__table__, MaskMapping.__table__])
+            _migrate_mask_mappings(engine)
             engine._aip_kvkk_tables = True

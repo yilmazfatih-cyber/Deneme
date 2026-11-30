@@ -4,8 +4,12 @@
     unmask(llm_cevabi, r.mapping_id)            → yer tutucular özgün değerlerle değişir
 
 Aynı değer aynı yer tutucuyu alır (`<KISI_1>` metin boyunca aynı kişi). Eşleme `mask_mappings` tablosunda
-saklanır: `cryptography` kuruluysa `data_dir/kvkk.key` anahtarıyla Fernet şifreli, değilse düz JSON
-(`encrypted=False`). Eşlemeler `settings.audit_retention_days` gün sonra `purge_expired()` ile silinir.
+eşlemeye özel bir anahtarla şifreli saklanır; anahtar ayrı anahtar deposundadır (keystore.py).
+
+Süreli anonimleştirme: her eşlemenin bir son kullanma anı vardır (`ttl_seconds`, varsayılan
+`AIP_MASK_DEFAULT_TTL_SECONDS`). Süre dolunca geri açma reddedilir (MappingExpired) ve eşleme imha edilir:
+anahtar güvenli silinir, şifreli içerik boşaltılır, geriye kişisel veri içermeyen imha kaydı kalır. Böylece
+maskeli metin süre boyunca takma adlı (geri açılabilir), süre sonunda platform içinde geri döndürülemez olur.
 """
 
 from __future__ import annotations
@@ -18,7 +22,7 @@ import secrets
 import threading
 import uuid
 from dataclasses import dataclass, field
-from datetime import timedelta
+from datetime import datetime, timedelta
 from typing import Any
 
 from ..config import get_settings
@@ -121,50 +125,225 @@ def _decode(stored: str, encrypted: bool) -> dict:
 
 # ----------------------------------------------------------------------------- eşleme deposu
 
+MIN_TTL_SECONDS = 60
 
-def _save_mapping(mapping_id: str, mapping: dict) -> None:
+
+class MappingExpired(KeyError):
+    """Eşleme vardı ama süresi doldu veya imha edildi; geri açılamaz."""
+
+    def __init__(self, mapping_id: str, expires_at: datetime | None, destroyed_at: datetime | None):
+        super().__init__(mapping_id)
+        self.mapping_id, self.expires_at, self.destroyed_at = mapping_id, expires_at, destroyed_at
+
+    def __str__(self) -> str:
+        when = self.destroyed_at or self.expires_at
+        return f"Eşlemenin süresi doldu ve imha edildi ({when.isoformat(timespec='seconds') if when else '?'} UTC)"
+
+
+def default_ttl_seconds() -> int:
+    s = get_settings()
+    return int(s.mask_default_ttl_seconds or s.audit_retention_days * 86400)
+
+
+def clamp_ttl(ttl_seconds: float | None) -> int:
+    """Süreyi [60 sn, AIP_MASK_MAX_TTL_SECONDS] aralığına çeker; None → varsayılan."""
+    if ttl_seconds is None:
+        return default_ttl_seconds()
+    try:
+        ttl = int(ttl_seconds)
+    except (TypeError, ValueError) as e:
+        raise ValueError("ttl_seconds tam sayı olmalı") from e
+    if ttl < MIN_TTL_SECONDS:
+        raise ValueError(f"ttl_seconds en az {MIN_TTL_SECONDS} olmalı")
+    return min(ttl, int(get_settings().mask_max_ttl_seconds))
+
+
+def _effective_expiry(row: MaskMapping) -> datetime:
+    if row.expires_at is not None:
+        return row.expires_at
+    # süre alanı olmayan eski kayıtlar: genel saklama süresi
+    return row.created_at + timedelta(days=get_settings().audit_retention_days)
+
+
+def _fernet_from(key: bytes):
+    from cryptography.fernet import Fernet
+
+    return Fernet(key)
+
+
+def _counts(placeholders: dict[str, str]) -> str:
+    out: dict[str, int] = {}
+    for ph in placeholders:
+        label = ph.strip("<>").rsplit("_", 1)[0]
+        out[label] = out.get(label, 0) + 1
+    return json.dumps(out, ensure_ascii=False)
+
+
+def _save_mapping(
+    mapping_id: str, mapping: dict, *, expires_at: datetime | None = None, created_by: str | None = None
+) -> None:
+    from . import keystore
+
     ensure_tables()
-    stored, encrypted = _encode(mapping)
+    raw = json.dumps(mapping, ensure_ascii=False)
     with session_scope() as s:
         row = s.get(MaskMapping, mapping_id)
+        if row is not None and row.destroyed_at is not None:
+            raise MappingExpired(mapping_id, row.expires_at, row.destroyed_at)
+        scheme = row.key_scheme if row is not None else "per_mapping"
+        if scheme == "per_mapping" and _fernet() is not None:
+            key = keystore.get(mapping_id)
+            if key is None:
+                from cryptography.fernet import Fernet
+
+                key = Fernet.generate_key()
+                keystore.put(mapping_id, key)
+            stored, encrypted = _fernet_from(key).encrypt(raw.encode("utf-8")).decode("ascii"), True
+        else:
+            scheme = "master" if row is not None else "plain"
+            stored, encrypted = _encode(mapping)
+        counts = _counts(mapping.get("placeholders", {}))
         if row is None:
             s.add(
                 MaskMapping(
-                    mapping_id=mapping_id, mapping_json=stored, encrypted=encrypted, created_at=utcnow()
+                    mapping_id=mapping_id,
+                    mapping_json=stored,
+                    encrypted=encrypted,
+                    created_at=utcnow(),
+                    expires_at=expires_at,
+                    key_scheme=scheme,
+                    created_by=created_by,
+                    entity_counts=counts,
                 )
             )
         else:
-            row.mapping_json = stored
-            row.encrypted = encrypted
+            row.mapping_json, row.encrypted, row.entity_counts = stored, encrypted, counts
+
+
+def _decode_row(row: MaskMapping) -> dict:
+    if row.key_scheme == "per_mapping":
+        from . import keystore
+
+        key = keystore.get(row.mapping_id)
+        if key is None:  # anahtar silinmiş: içerik kalıcı olarak okunamaz
+            raise MappingExpired(row.mapping_id, row.expires_at, row.destroyed_at or utcnow())
+        return json.loads(_fernet_from(key).decrypt(row.mapping_json.encode("ascii")).decode("utf-8"))
+    return _decode(row.mapping_json, row.encrypted)
 
 
 def load_mapping(mapping_id: str) -> dict | None:
+    """Eşlemeyi çözer. Yoksa None; süresi dolmuşsa imha eder ve MappingExpired fırlatır."""
     ensure_tables()
     with session_scope() as s:
         row = s.get(MaskMapping, mapping_id)
         if row is None:
             return None
-        return _decode(row.mapping_json, row.encrypted)
+        if row.destroyed_at is not None:
+            raise MappingExpired(mapping_id, row.expires_at, row.destroyed_at)
+        if _effective_expiry(row) <= utcnow():
+            expires = row.expires_at
+        else:
+            return _decode_row(row)
+    destroy([mapping_id], reason="expired")
+    raise MappingExpired(mapping_id, expires, utcnow())
 
 
-def delete_mapping(mapping_id: str) -> bool:
+def mapping_info(mapping_id: str) -> dict | None:
+    """Kişisel veri içermeyen durum: süre, kalan saniye, varlık sayıları. Süresi dolmuşsa önce imha eder."""
     ensure_tables()
     with session_scope() as s:
         row = s.get(MaskMapping, mapping_id)
         if row is None:
-            return False
-        s.delete(row)
-        return True
+            return None
+        expired_now = row.destroyed_at is None and _effective_expiry(row) <= utcnow()
+    if expired_now:
+        destroy([mapping_id], reason="expired")
+    with session_scope() as s:
+        row = s.get(MaskMapping, mapping_id)
+        exp = _effective_expiry(row)
+        remaining = max(0, int((exp - utcnow()).total_seconds())) if row.destroyed_at is None else 0
+        return {
+            "mapping_id": row.mapping_id,
+            "state": "destroyed" if row.destroyed_at else "active",
+            "created_at": row.created_at.isoformat(timespec="seconds") + "Z",
+            "expires_at": exp.isoformat(timespec="seconds") + "Z",
+            "remaining_seconds": remaining,
+            "destroyed_at": row.destroyed_at.isoformat(timespec="seconds") + "Z"
+            if row.destroyed_at
+            else None,
+            "destroy_reason": row.destroy_reason,
+            "entity_counts": json.loads(row.entity_counts) if row.entity_counts else {},
+            "created_by": row.created_by,
+            "crypto_shredding": row.key_scheme == "per_mapping",
+        }
+
+
+def destroy(mapping_ids: list[str], reason: str = "manual") -> int:
+    """Eşlemeleri imha eder: anahtar güvenli silinir, içerik boşaltılır, imha kaydı kalır."""
+    from . import keystore
+
+    ensure_tables()
+    now = utcnow()
+    done: list[str] = []
+    with session_scope() as s:
+        for mid in mapping_ids:
+            row = s.get(MaskMapping, mid)
+            if row is None or row.destroyed_at is not None:
+                continue
+            row.mapping_json = ""
+            row.encrypted = False
+            row.destroyed_at = now
+            row.destroy_reason = reason
+            done.append(mid)
+    keystore.shred(done)
+    if done:
+        log.info("KVKK: %d eşleme imha edildi (%s)", len(done), reason)
+    return len(done)
+
+
+def delete_mapping(mapping_id: str) -> bool:
+    """Geriye dönük ad: eşlemeyi hemen imha eder."""
+    return destroy([mapping_id], reason="manual") == 1
+
+
+def destroy_expired() -> int:
+    """Süresi dolan bütün eşlemeleri imha eder (arka plan süpürücüsü çağırır)."""
+    ensure_tables()
+    now = utcnow()
+    legacy_cutoff = now - timedelta(days=get_settings().audit_retention_days)
+    with session_scope() as s:
+        ids = [
+            r.mapping_id
+            for r in s.query(MaskMapping.mapping_id, MaskMapping.expires_at, MaskMapping.created_at).filter(
+                MaskMapping.destroyed_at.is_(None)
+            )
+            if (r.expires_at is not None and r.expires_at <= now)
+            or (r.expires_at is None and r.created_at < legacy_cutoff)
+        ]
+    return destroy(ids, reason="expired")
 
 
 def purge_expired(days: int | None = None) -> int:
-    """Saklama süresi dolan eşlemeleri siler; silinen kayıt sayısını döner."""
-    ensure_tables()
+    """Süresi dolanları imha eder; ayrıca saklama süresini aşan imha kayıtlarını tamamen siler."""
+    n = destroy_expired()
     keep = get_settings().audit_retention_days if days is None else days
     cutoff = utcnow() - timedelta(days=keep)
     with session_scope() as s:
-        n = s.query(MaskMapping).filter(MaskMapping.created_at < cutoff).delete()
-    return int(n or 0)
+        s.query(MaskMapping).filter(
+            MaskMapping.destroyed_at.is_not(None), MaskMapping.destroyed_at < cutoff
+        ).delete()
+    return n
+
+
+def list_mappings(include_destroyed: bool = False, limit: int = 200) -> list[dict]:
+    ensure_tables()
+    destroy_expired()
+    with session_scope() as s:
+        q = s.query(MaskMapping.mapping_id)
+        if not include_destroyed:
+            q = q.filter(MaskMapping.destroyed_at.is_(None))
+        ids = [r.mapping_id for r in q.order_by(MaskMapping.created_at.desc()).limit(limit)]
+    return [i for i in (mapping_info(mid) for mid in ids) if i]
 
 
 # ----------------------------------------------------------------------------- maskeleyici
@@ -176,19 +355,33 @@ class Masker:
     `persist=False` iken eşleme yalnız bellekte tutulur (ör. akış yanıtı aynı süreçte geri açılacaksa).
     """
 
-    def __init__(self, mapping_id: str | None = None, *, entities=None, threshold: float = DEFAULT_THRESHOLD):
+    def __init__(
+        self,
+        mapping_id: str | None = None,
+        *,
+        entities=None,
+        threshold: float = DEFAULT_THRESHOLD,
+        ttl_seconds: int | None = None,
+        created_by: str | None = None,
+    ):
         self.mapping_id = mapping_id or f"m_{uuid.uuid4().hex}"
         self.entities = list(entities) if entities else None
         self.threshold = threshold
+        self.ttl_seconds = clamp_ttl(ttl_seconds)
+        self.expires_at = utcnow() + timedelta(seconds=self.ttl_seconds)
+        self.created_by = created_by
         self.placeholders: dict[str, str] = {}  # yer tutucu → özgün değer
         self._by_value: dict[str, str] = {}  # (etiket|normalize değer) → yer tutucu
         self._counters: dict[str, int] = {}
         self.findings: list[dict] = []
         self.meta: dict = {}
         if mapping_id:
-            existing = load_mapping(mapping_id)
+            existing = load_mapping(mapping_id)  # süresi dolmuşsa MappingExpired
             if existing:
                 self._restore(existing)
+                info = mapping_info(mapping_id) or {}
+                if info.get("expires_at"):  # var olan eşleme genişletilir ama süresi uzamaz
+                    self.expires_at = datetime.fromisoformat(info["expires_at"].rstrip("Z"))
 
     def _restore(self, data: dict) -> None:
         self.placeholders = dict(data.get("placeholders", {}))
@@ -236,8 +429,14 @@ class Masker:
         return len(self.findings)
 
     def save(self) -> str:
-        _save_mapping(self.mapping_id, self.to_mapping())
+        _save_mapping(
+            self.mapping_id, self.to_mapping(), expires_at=self.expires_at, created_by=self.created_by
+        )
         return self.mapping_id
+
+    def expiry_meta(self) -> dict:
+        remaining = max(0, int((self.expires_at - utcnow()).total_seconds()))
+        return {"expires_at": self.expires_at.isoformat(timespec="seconds") + "Z", "ttl_seconds": remaining}
 
 
 def unmask_with(text: str, placeholders: dict[str, str]) -> str:
@@ -255,19 +454,56 @@ def mask(
     *,
     mapping_id: str | None = None,
     threshold: float = DEFAULT_THRESHOLD,
+    ttl_seconds: int | None = None,
+    created_by: str | None = None,
 ) -> MaskResult:
-    """Metni maskeler, eşlemeyi kaydeder. `mapping_id` verilirse var olan eşleme genişletilir."""
-    m = Masker(mapping_id, entities=entities, threshold=threshold)
+    """Metni maskeler, eşlemeyi kaydeder. `mapping_id` verilirse var olan (süresi dolmamış) eşleme genişletilir;
+    `ttl_seconds` yeni eşlemenin ömrüdür (var olan eşlemenin süresi uzamaz)."""
+    m = Masker(
+        mapping_id, entities=entities, threshold=threshold, ttl_seconds=ttl_seconds, created_by=created_by
+    )
     masked = m.mask_text(text)
     m.save()
-    return MaskResult(masked_text=masked, mapping_id=m.mapping_id, findings=m.findings, meta=m.meta)
+    return MaskResult(
+        masked_text=masked, mapping_id=m.mapping_id, findings=m.findings, meta={**m.meta, **m.expiry_meta()}
+    )
+
+
+def mask_data(
+    data: Any,
+    entities: list[str] | None = None,
+    *,
+    mapping_id: str | None = None,
+    threshold: float = DEFAULT_THRESHOLD,
+    ttl_seconds: int | None = None,
+    created_by: str | None = None,
+) -> dict:
+    """Kayıt listesi / JSON içindeki bütün metinleri TEK eşlemeyle maskeler: aynı kişi her kayıtta aynı takma adı alır."""
+    m = Masker(
+        mapping_id, entities=entities, threshold=threshold, ttl_seconds=ttl_seconds, created_by=created_by
+    )
+    masked = mask_structure(data, m)
+    m.save()
+    return {
+        "data": masked,
+        "mapping_id": m.mapping_id,
+        "findings": m.findings,
+        "meta": {**m.meta, **m.expiry_meta()},
+    }
 
 
 def unmask(text: str, mapping_id: str) -> str:
     mapping = load_mapping(mapping_id)
     if mapping is None:
-        raise KeyError(f"Eşleme bulunamadı veya süresi doldu: {mapping_id}")
+        raise KeyError(f"Eşleme bulunamadı: {mapping_id}")
     return unmask_with(text, mapping.get("placeholders", {}))
+
+
+def unmask_data(data: Any, mapping_id: str) -> Any:
+    mapping = load_mapping(mapping_id)
+    if mapping is None:
+        raise KeyError(f"Eşleme bulunamadı: {mapping_id}")
+    return unmask_structure(data, mapping.get("placeholders", {}))
 
 
 def scan(
@@ -343,16 +579,23 @@ def new_secret_token() -> str:  # yardımcı: tahmin edilemez kimlikler
 
 __all__ = [
     "PLACEHOLDER_LABELS",
+    "MappingExpired",
     "MaskResult",
     "Masker",
     "StreamUnmasker",
     "delete_mapping",
+    "destroy",
+    "destroy_expired",
+    "list_mappings",
     "load_mapping",
+    "mapping_info",
     "mask",
+    "mask_data",
     "mask_structure",
     "purge_expired",
     "scan",
     "unmask",
+    "unmask_data",
     "unmask_structure",
     "unmask_with",
 ]

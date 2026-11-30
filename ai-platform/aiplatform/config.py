@@ -12,7 +12,9 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 class Settings(BaseSettings):
     model_config = SettingsConfigDict(env_prefix="AIP_", env_file=".env", extra="ignore")
 
-    role: Literal["server", "client"] = Field(default="server", description="Bu süreç GPU sunucu mu, çalışan bilgisayarı mı")
+    role: Literal["server", "client"] = Field(
+        default="server", description="Bu süreç GPU sunucu mu, çalışan bilgisayarı mı"
+    )
     data_dir: Path = Field(default=Path.home() / ".aiplatform", description="Modeller, veritabanı, günlükler")
     host: str = "127.0.0.1"
     port: int = 8080
@@ -22,9 +24,20 @@ class Settings(BaseSettings):
 
     # LLM çalışma zamanı: OpenAI uyumlu /v1 tabanı. Kurulum motoru llama-server / vLLM başlattığında burayı doldurur.
     llm_base_url: str = Field(default="http://127.0.0.1:8001/v1")
-    llm_api_key: str = Field(default="yerel", description="Yerel sunucular için anahtar gerekmez; yine de başlık gönderilir")
+    llm_api_key: str = Field(
+        default="yerel", description="Yerel sunucular için anahtar gerekmez; yine de başlık gönderilir"
+    )
     llm_model_priority: list[str] = Field(
-        default=["qwen3.5-35b-a3b", "gemma-4-26b-a4b", "qwen3.5-9b", "gpt-oss-20b", "gemma-4-e4b", "qwen3.5-4b", "qwen3.5-2b", "qwen3.5-0.8b"],
+        default=[
+            "qwen3.5-35b-a3b",
+            "gemma-4-26b-a4b",
+            "qwen3.5-9b",
+            "gpt-oss-20b",
+            "gemma-4-e4b",
+            "qwen3.5-4b",
+            "qwen3.5-2b",
+            "qwen3.5-0.8b",
+        ],
         description="Kurulu LLM'ler arasından seçim sırası (katalog model id'leri)",
     )
 
@@ -35,11 +48,19 @@ class Settings(BaseSettings):
     llm_gpu_layers: int = Field(default=-1, description="llama.cpp: -1 = hepsi GPU'da, 0 = CPU")
 
     # ERP entegrasyonu
-    erp_db_url: str | None = Field(default=None, description="Salt-okunur kullanıcıyla SQLAlchemy URL'si (Text2SQL için)")
-    erp_allowed_tables: list[str] = Field(default_factory=list, description="Text2SQL'in görebileceği tablolar; boşsa hiçbiri")
-    erp_api_base_url: str | None = Field(default=None, description="ERP REST API tabanı (iş akışı ajanı araçları)")
+    erp_db_url: str | None = Field(
+        default=None, description="Salt-okunur kullanıcıyla SQLAlchemy URL'si (Text2SQL için)"
+    )
+    erp_allowed_tables: list[str] = Field(
+        default_factory=list, description="Text2SQL'in görebileceği tablolar; boşsa hiçbiri"
+    )
+    erp_api_base_url: str | None = Field(
+        default=None, description="ERP REST API tabanı (iş akışı ajanı araçları)"
+    )
     erp_api_token: str | None = None
-    erp_webhook_secret: str | None = Field(default=None, description="ERP'den gelen webhook imzası için paylaşılan sır")
+    erp_webhook_secret: str | None = Field(
+        default=None, description="ERP'den gelen webhook imzası için paylaşılan sır"
+    )
 
     # Kimlik doğrulama
     auth_mode: Literal["auto", "on", "off"] = Field(
@@ -48,7 +69,8 @@ class Settings(BaseSettings):
     )
     session_hours: int = Field(default=12, ge=1, le=24 * 30, description="Tarayıcı oturumunun ömrü")
     server_token: str | None = Field(
-        default=None, description="İstemci rolünde sunucuya giderken kullanılan API anahtarı (aiplatform token create --delegate)"
+        default=None,
+        description="İstemci rolünde sunucuya giderken kullanılan API anahtarı (aiplatform token create --delegate)",
     )
     approval_four_eyes: bool = Field(
         default=True, description="Kimlik doğrulama açıkken kişi kendi isteğini onaylayamaz"
@@ -56,9 +78,24 @@ class Settings(BaseSettings):
 
     # KVKK
     audit_retention_days: int = 30
-    mask_before_server: bool = Field(default=True, description="İstemci: sunucuya giden her metin maskelensin")
+    mask_before_server: bool = Field(
+        default=True, description="İstemci: sunucuya giden her metin maskelensin"
+    )
+    mask_default_ttl_seconds: int | None = Field(
+        default=None,
+        ge=60,
+        description="Maskeleme eşlemesinin varsayılan ömrü (sn). Boşsa AIP_AUDIT_RETENTION_DAYS. Süre dolunca eşleme imha edilir",
+    )
+    mask_max_ttl_seconds: int = Field(
+        default=30 * 86400, ge=60, description="İstekte verilebilecek en uzun eşleme ömrü"
+    )
+    mask_sweep_seconds: int = Field(
+        default=30, ge=5, description="Süresi dolan eşlemeleri imha eden süpürücünün aralığı"
+    )
 
-    hf_token: str | None = Field(default=None, description="Gated depolar için (Prompt Guard gibi); genelde gerekmez")
+    hf_token: str | None = Field(
+        default=None, description="Gated depolar için (Prompt Guard gibi); genelde gerekmez"
+    )
     hf_endpoint: str | None = Field(default=None, description="Şirket içi Hugging Face aynası varsa")
     hf_disable_xet: bool = Field(
         default=False,

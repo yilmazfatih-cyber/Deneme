@@ -107,7 +107,9 @@ buna göre güncellenir. Motor süreci `installer/process.py` ile yönetilir (ba
 ### Modül çalıştırma ve geçit (moduller)
 | POST | `/api/modules/{id}/run/{action}` | JSON gövde veya `multipart/form-data` (dosya alanları `ctx.files`). Yanıt `{"result": {...}, "meta": {"module", "action", "model", "duration_ms", "masked_entities": n}}`. Kurulu değil → 409 `{"error": {"code": "not_installed", "hint": "POST /api/modules/{id}/install"}}`; hazır değil → 503. |
 | POST | `/v1/chat/completions`, GET `/v1/models` | OpenAI uyumlu geçit: maskeleme (istemcide) + güvenlik denetimi (varsa) + model seçimi (`llm_model_priority` içinden kurulu ilk) + denetim günlüğü; vekil olarak LLM motoruna iletir, `stream: true` desteklenir |
-| POST | `/api/kvkk/mask`, `/api/kvkk/unmask`, `/api/kvkk/scan` | KVKK Kalkanı kısa yolları (modül run ile aynı işlev) |
+| POST | `/api/kvkk/mask`, `/api/kvkk/unmask`, `/api/kvkk/scan` | KVKK Kalkanı kısa yolları (modül run ile aynı işlev). `mask` gövdesi `text` **veya** `data` (iç içe JSON), isteğe bağlı `ttl_seconds`, `mapping_id`; yanıt `meta.expires_at`. Süresi dolmuş eşleme → 410 `mapping_expired`; geçersiz süre → 400 `bad_ttl` |
+| GET/DELETE | `/api/kvkk/mappings/{id}` | eşleme durumu (`active`/`destroyed`, `expires_at`, `remaining_seconds`, `entity_counts`) / hemen imha (kripto-silme) |
+| GET | `/api/kvkk/mappings` | eşleme listesi, imha kayıtları dahil (yönetici) |
 
 `runtimes/llm.py` — `LLMClient`: `chat(messages, *, json_schema=None, tools=None, temperature=0.2, max_tokens=None, model=None, images=None, preferred=None, extra=None) -> LLMResult(content, tool_calls, usage, model, raw, parsed, masked_entities, endpoint)`,
 `stream_chat(...)`, `embed(texts, model_id)`, `available_models()`. İstemci rolünde sunucuya giden mesajlar maskelenir ve yanıt geri açılır
@@ -118,7 +120,7 @@ metin alanları maskelenir (base64 ve dosya alanları atlanır); yüklenen dosya
 uyarısı. Geçitte kurulu olmayan katalog modeli istenirse `auto`'ya düşülür ve `X-AIP-Model-Fallback: auto` başlığı döner. Kullanıcı
 kimliği `X-AIP-User` başlığından okunur; bu başlığı kimlik ara katmanı (aşağıda) doğrulanmış kullanıcıyla yeniden yazar. 202 gövdesi `{"approval_id","message","meta"}`.
 Ek hata kodları: `module_disabled` (409), `unknown_module` / `unknown_action` (404), `blocked_by_policy` (400, ek alan `risk`), `mapping_not_found` (404).
-Veri klasörü (`AIP_DATA_DIR`) dosyaları: `platform.db`, `kvkk.key` (Fernet anahtarı), `vectors.db`, `evrak_siniflar.json`, `llm_engine.json`,
+Veri klasörü (`AIP_DATA_DIR`) dosyaları: `platform.db`, `kvkk.key` (Fernet anahtarı), `kvkk_anahtarlar.db` (eşlemeye özel anahtarlar; yedeklenmez), `vectors.db`, `evrak_siniflar.json`, `llm_engine.json`,
 `webhook_routes.json`, klasörler `models/`, `logs/`, `classifiers/`, `tablo_ml/`, `glossaries/`, `sozlesme_kontrol/`, `sozlesme_standartlari/`.
 
 ### ERP, denetim, onaylar (erp-web)

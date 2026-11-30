@@ -35,6 +35,7 @@ RULES: list[tuple[set[str], re.Pattern[str], str]] = [
     ({"GET", "POST", "PATCH", "DELETE"}, re.compile(r"^/api/auth/(users|tokens)(/.*)?$"), "yonetici"),
     ({"GET"}, re.compile(r"^/api/audit(/.*)?$"), "yonetici"),
     ({"GET"}, re.compile(r"^/api/erp/webhooks$"), "yonetici"),
+    ({"GET"}, re.compile(r"^/api/kvkk/mappings$"), "yonetici"),
     # onay kararı
     ({"POST"}, re.compile(r"^/api/approvals/[^/]+/decide$"), "onaylayici"),
 ]
