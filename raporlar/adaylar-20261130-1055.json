@@ -1,0 +1,888 @@
+{
+ "tarama": {
+  "an": "2026-11-30T10:55:00+03:00",
+  "kategoriler": [
+   "sac-aksesuari",
+   "orme-atki-eldiven",
+   "saat"
+  ],
+  "not": "Günlük tarama. Akakçe Cloudflare engeli verdi; Türkiye fiyatları büyük ölçüde WebSearch özetlerinden (Trendyol, Çiçeksepeti, n11, Cimri), bağlantıların çoğu liste sayfası. Baş düzeltmeleri: erkek saatten Curren (marka) çıkarıldı; kadın saatte aynı sayfadaki üç fiyatın ortası alındı; tokada bağlantısı doğrulanmayan satır çıkarıldı; 'örgü sahte yaka' adayı Türkiye'de birebir karşılığı olmadığı için (boyunluklarla kıyaslanmıştı) yazılmadı. Takip: kalp küpe Akakçe dışı fiyatlarla 249 TL medyana indi (dün 538); yüzük küçük örnekle 200 TL; kolye ve örgü kemer ucuz ilanlarla genişletildi. Saat pilli ürün: hava kargo kısıtı olabilir."
+ },
+ "adaylar": [
+  {
+   "urun": "Erkek ince büyük kadranlı deri kordonlu quartz saat",
+   "kategori": "saat",
+   "gtip": "9102.11",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Large-dial-leather-strap-Quartz-Watch_1601071980898.html",
+    "baslik": "Large Dial Leather Strap Quartz Watch Simple Ultra-thin Quartz Watch",
+    "tedarikci": "kurulu 2008 (doğrulanma görünmedi)",
+    "fiyat_usd": 2.32,
+    "moq": 50,
+    "kademeler": [
+     {
+      "min_adet": 50,
+      "fiyat_usd": 2.32
+     },
+     {
+      "min_adet": 500,
+      "fiyat_usd": 2.11
+     },
+     {
+      "min_adet": 2000,
+      "fiyat_usd": 1.85
+     }
+    ],
+    "birim_agirlik_kg": 0.08,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 699,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/ince-saat-y-s15429?pi=7",
+      "baslik": "Tisaati ince deri kordonlu erkek saat"
+     }
+    ],
+    "not": "Arama sonuçlarından anlık görüntü (30.11.2026); deri kayışlı takvimli/ince erkek saatleri, Curren ve pazar yeri ilanları; markalı hariç. Baş: Curren markalı ilan çıkarıldı."
+   },
+   "taklit_riski": false,
+   "gerekce": "Sade, ince deri kordonlu erkek saati günlük ve hediyelik olarak sürekli satar.",
+   "riskler": [
+    "Pilli ürün: hava kargo kısıtı olabilir",
+    "Ağırlık ilandan görülemedi, tahmin",
+    "Türkiye bağlantıları kategori/liste sayfası; ürün sayfası doğrulanmalı",
+    "Kalite ve su geçirmezlik iddiası doğrulanmalı"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Large-dial-leather-strap-Quartz-Watch_1601071980898.html",
+    "https://www.trendyol.com/ince-saat-y-s15429?pi=7",
+    "https://www.n11.com/arama?m=Curren"
+   ]
+  },
+  {
+   "urun": "Erkek iş tarzı deri kordonlu quartz saat",
+   "kategori": "saat",
+   "gtip": "9102.11",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Wholesale-Cheap-New-Luxury-Business-Leather_1601668682847.html",
+    "baslik": "Wholesale Cheap New Luxury Business Leather Wrist Quartz Watch Men",
+    "tedarikci": "kurulu 2022 (doğrulanma görünmedi)",
+    "fiyat_usd": 1.38,
+    "moq": 2,
+    "kademeler": [
+     {
+      "min_adet": 2,
+      "fiyat_usd": 1.38
+     },
+     {
+      "min_adet": 200,
+      "fiyat_usd": 1.23
+     },
+     {
+      "min_adet": 1000,
+      "fiyat_usd": 1.08
+     }
+    ],
+    "birim_agirlik_kg": 0.08,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 699,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/ince-saat-y-s15429?pi=7",
+      "baslik": "Tisaati ince deri kordonlu erkek saat"
+     }
+    ],
+    "not": "Arama sonuçlarından anlık görüntü (30.11.2026); deri kayışlı takvimli/ince erkek saatleri, Curren ve pazar yeri ilanları; markalı hariç. Baş: Curren markalı ilan çıkarıldı."
+   },
+   "taklit_riski": false,
+   "gerekce": "Klasik deri kordonlu erkek saati hediye ve günlük kullanımda talep görür.",
+   "riskler": [
+    "Pilli ürün: hava kargo kısıtı olabilir",
+    "Ağırlık ilandan görülemedi, tahmin",
+    "Türkiye bağlantıları kategori/liste sayfası; ürün sayfası doğrulanmalı",
+    "Kalite ve su geçirmezlik iddiası doğrulanmalı"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Wholesale-Cheap-New-Luxury-Business-Leather_1601668682847.html",
+    "https://www.trendyol.com/ince-saat-y-s15429?pi=7",
+    "https://www.n11.com/arama?m=Curren"
+   ]
+  },
+  {
+   "urun": "Kadın kare kadranlı çelik kordonlu minimal saat",
+   "kategori": "saat",
+   "gtip": "9102.11",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Light-Luxury-Steel-Band-Square-Watch_1601475065331.html",
+    "baslik": "Light Luxury Steel-Band Square Watch for Women Simple and Fashionable Quartz Wristwatch",
+    "tedarikci": "kurulu 2015 (doğrulanma görünmedi)",
+    "fiyat_usd": 1.98,
+    "moq": 2,
+    "kademeler": [
+     {
+      "min_adet": 2,
+      "fiyat_usd": 1.98
+     },
+     {
+      "min_adet": 20,
+      "fiyat_usd": 1.85
+     },
+     {
+      "min_adet": 100,
+      "fiyat_usd": 1.8
+     }
+    ],
+    "birim_agirlik_kg": 0.08,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 447.55,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/kare-kadin-saati-y-s94541",
+      "baslik": "OQQO Minimal Kare Gümüş Kadın Kol Saati (kategori listesi anlık görüntüsü; ürün sayfası çıkmadı)"
+     },
+     {
+      "fiyat_tl": 447.55,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/kare-kadin-saati-y-s94541",
+      "baslik": "pullmarkt Casual Serisi kare kadın kol saati (aynı sayfada 330 ve 447,55 görüntüleri de var; 489 alındı) (baş: aynı sayfada 330/447,55/489 görüldü, ortadaki alındı)"
+     },
+     {
+      "fiyat_tl": 529,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/kare-kadin-saati-y-s94541",
+      "baslik": "DEEPORA Kare Kasa Kadın Kol Saati"
+     }
+    ],
+    "not": "Arama sonuçlarından anlık görüntü (30.11.2026); markasız/az bilinen markalı kare kasa kadın saatleri; markalılar hariç."
+   },
+   "taklit_riski": false,
+   "gerekce": "Kare minimal kadın saati Trendyol'da çok yorumlu ve sürekli satılıyor.",
+   "riskler": [
+    "Pilli ürün: hava kargo kısıtı olabilir",
+    "Ağırlık ilandan görülemedi, tahmin",
+    "Türkiye bağlantıları kategori/liste sayfası; ürün sayfası doğrulanmalı",
+    "Kalite ve su geçirmezlik iddiası doğrulanmalı"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Light-Luxury-Steel-Band-Square-Watch_1601475065331.html",
+    "https://www.trendyol.com/kare-kadin-saati-y-s94541"
+   ]
+  },
+  {
+   "urun": "Kadın kare deri kordonlu saat",
+   "kategori": "saat",
+   "gtip": "9102.11",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Women-s-Luxury-Sport-Antique-Square_1601944774546.html",
+    "baslik": "Women's Luxury Sport Antique Square Leather Strap Quartz Watch with Custom Logo Personalization",
+    "tedarikci": "kurulu 2022 (doğrulanma görünmedi)",
+    "fiyat_usd": 0.8,
+    "moq": 30,
+    "kademeler": [
+     {
+      "min_adet": 30,
+      "fiyat_usd": 0.8
+     }
+    ],
+    "birim_agirlik_kg": 0.08,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 447.55,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/kare-kadin-saati-y-s94541",
+      "baslik": "OQQO Minimal Kare Gümüş Kadın Kol Saati (kategori listesi anlık görüntüsü; ürün sayfası çıkmadı)"
+     },
+     {
+      "fiyat_tl": 447.55,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/kare-kadin-saati-y-s94541",
+      "baslik": "pullmarkt Casual Serisi kare kadın kol saati (aynı sayfada 330 ve 447,55 görüntüleri de var; 489 alındı) (baş: aynı sayfada 330/447,55/489 görüldü, ortadaki alındı)"
+     },
+     {
+      "fiyat_tl": 529,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/kare-kadin-saati-y-s94541",
+      "baslik": "DEEPORA Kare Kasa Kadın Kol Saati"
+     }
+    ],
+    "not": "Arama sonuçlarından anlık görüntü (30.11.2026); markasız/az bilinen markalı kare kasa kadın saatleri; markalılar hariç."
+   },
+   "taklit_riski": false,
+   "gerekce": "Vintage kare kadın saati hediyelik olarak yaygın satılıyor.",
+   "riskler": [
+    "Pilli ürün: hava kargo kısıtı olabilir",
+    "Ağırlık ilandan görülemedi, tahmin",
+    "Türkiye bağlantıları kategori/liste sayfası; ürün sayfası doğrulanmalı",
+    "Kalite ve su geçirmezlik iddiası doğrulanmalı",
+    "Çok düşük fiyat: kalite şüpheli, numune alınmalı"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Women-s-Luxury-Sport-Antique-Square_1601944774546.html",
+    "https://www.trendyol.com/kare-kadin-saati-y-s94541"
+   ]
+  },
+  {
+   "urun": "Erkek otomatik tokalı PU kemer",
+   "kategori": "kemer",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Belt-Male-Factory-Custom-Selling-Men_1600459863541.html",
+    "baslik": "Erkek otomatik tokalı PU kemer",
+    "tedarikci": "önceki tarama",
+    "fiyat_usd": 0.6,
+    "moq": 100,
+    "kademeler": [
+     {
+      "min_adet": 100,
+      "fiyat_usd": 0.6
+     },
+     {
+      "min_adet": 300,
+      "fiyat_usd": 0.57
+     },
+     {
+      "min_adet": 3000,
+      "fiyat_usd": 0.54
+     }
+    ],
+    "birim_agirlik_kg": 0.12,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 367.18,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/kemer/en-ucuz-deepsea-erkek-lacivert-duz-sade-suni-deri-gunluk-spor-2602658-fiyati,1426970844.html",
+      "baslik": "DeepSEA erkek suni deri klasik kemer (önceki ölçüm 29.11)"
+     },
+     {
+      "fiyat_tl": 449.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/kemer/en-ucuz-deribond-siyah-erkek-130-cm-fiyati,1738812000.html",
+      "baslik": "Deribond siyah erkek kemer 130 cm (önceki ölçüm 29.11)"
+     },
+     {
+      "fiyat_tl": 599.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=erkek+kemer+suni+deri+klasik",
+      "baslik": "Süzer Deri 3,5 cm klasik suni deri kemer (önceki ölçüm; arama bağlantısı)"
+     }
+    ],
+    "not": "Akakçe bugün Cloudflare engelli; fiyatlar 29.11 ölçümü. Bugünkü aramada ek satıcı (KASVA DERİ suni deri 4,5 cm 349,99-449,10 TL anlık görüntü; Süzer idefix 799,90) bağlantısız bulundu, listeye alınmadı. 5 satıcıya ulaşılamadı."
+   },
+   "taklit_riski": false,
+   "gerekce": "Suni deri erkek kemer günlük ihtiyaç, Türkiye'de sürekli satar.",
+   "riskler": [
+    "Ağırlık tahmin",
+    "Fiyat bugün değişmedi (ilan kademeleri aynı)"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Belt-Male-Factory-Custom-Selling-Men_1600459863541.html"
+   ]
+  },
+  {
+   "urun": "Erkek pimli tokalı PU kemer",
+   "kategori": "kemer",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/2024-Pu-Leather-Belts-Men-Professional_1600321987837.html",
+    "baslik": "Erkek pimli tokalı PU kemer",
+    "tedarikci": "önceki tarama",
+    "fiyat_usd": 0.67,
+    "moq": 50,
+    "kademeler": [
+     {
+      "min_adet": 50,
+      "fiyat_usd": 0.67
+     },
+     {
+      "min_adet": 600,
+      "fiyat_usd": 0.64
+     },
+     {
+      "min_adet": 3000,
+      "fiyat_usd": 0.61
+     }
+    ],
+    "birim_agirlik_kg": 0.12,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 367.18,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/kemer/en-ucuz-deepsea-erkek-lacivert-duz-sade-suni-deri-gunluk-spor-2602658-fiyati,1426970844.html",
+      "baslik": "DeepSEA erkek suni deri klasik kemer (önceki ölçüm 29.11)"
+     },
+     {
+      "fiyat_tl": 449.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/kemer/en-ucuz-deribond-siyah-erkek-130-cm-fiyati,1738812000.html",
+      "baslik": "Deribond siyah erkek kemer 130 cm (önceki ölçüm 29.11)"
+     },
+     {
+      "fiyat_tl": 599.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=erkek+kemer+suni+deri+klasik",
+      "baslik": "Süzer Deri 3,5 cm klasik suni deri kemer (önceki ölçüm; arama bağlantısı)"
+     }
+    ],
+    "not": "Akakçe bugün Cloudflare engelli; fiyatlar 29.11 ölçümü. Bugünkü aramada ek satıcı (KASVA DERİ suni deri 4,5 cm 349,99-449,10 TL anlık görüntü; Süzer idefix 799,90) bağlantısız bulundu, listeye alınmadı. 5 satıcıya ulaşılamadı."
+   },
+   "taklit_riski": false,
+   "gerekce": "Suni deri erkek kemer günlük ihtiyaç, Türkiye'de sürekli satar.",
+   "riskler": [
+    "Ağırlık tahmin",
+    "Fiyat bugün değişmedi (ilan kademeleri aynı)"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/2024-Pu-Leather-Belts-Men-Professional_1600321987837.html"
+   ]
+  },
+  {
+   "urun": "Çelik altın kaplama çiçek/yaprak desenli yüzük",
+   "kategori": "taki-bijuteri",
+   "gtip": "",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Retro-Style-Flowers-Love-Leaves-Design_1601293947481.html",
+    "baslik": "Retro Style Flowers Love Leaves Design (çelik altın kaplama yüzük)",
+    "tedarikci": "sayfadan okunamadı",
+    "fiyat_usd": 0.31,
+    "moq": 12,
+    "kademeler": [
+     {
+      "min_adet": 12,
+      "fiyat_usd": 0.31
+     },
+     {
+      "min_adet": 120,
+      "fiyat_usd": 0.28
+     },
+     {
+      "min_adet": 12000,
+      "fiyat_usd": 0.23
+     }
+    ],
+    "birim_agirlik_kg": 0.01,
+    "agirlik_kaynagi": "tahmin",
+    "indirim": {
+     "liste_fiyat_usd": 0.39,
+     "aciklama": "İlanda promosyon fiyatı; liste 0.39/0.35/0.29 $, bitiş tarihi görünmüyor"
+    }
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 199.9,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/altin-kaplama-yuzuk-y-s69238",
+      "baslik": "AURRARİ Gold Papatya Zirkon Yaprak Çelik Yüzük (kategori sayfası)"
+     },
+     {
+      "fiyat_tl": 309.9,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/zirkon-celik-yuzuk-x-c106325-a260-v2475",
+      "baslik": "LUMİCOTAKI Çelik Gold Çiçek Desenli Mineli Ayarlanabilir Yüzük (kategori sayfası)"
+     },
+     {
+      "fiyat_tl": 175.52,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/altin-kaplama-yuzuk-y-s69238",
+      "baslik": "Genel Markalar Çiçek Motifli Tek Taş 14K Altın Kaplama Ayarlanabilir Yüzük (kategori sayfası)"
+     },
+     {
+      "fiyat_tl": 199.95,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/altin-kaplama-yuzuk-y-s69238",
+      "baslik": "Sahira Jewelry Tek Taş Ayarlanabilir 14K Altın Kaplama Yüzük (kategori sayfası)"
+     },
+     {
+      "fiyat_tl": 306,
+      "kaynak": "ciceksepeti",
+      "url": "https://www.ciceksepeti.com/316l-celik-gold-renk-kalp-model-kadin-yuzuk-tj-byk4172-kcm80908224",
+      "baslik": "316L çelik gold renk kalp model kadın yüzük (dünkü ölçüm)"
+     }
+    ],
+    "not": "Bugünkü arama: Trendyol 175-310 TL; dünkü 9 satıcılı Akakçe ölçümü medyan 294 TL idi. Fiyatlar arama özetinden, ürün sayfası doğrulanmadı; Plus indirimleri olabilir."
+   },
+   "taklit_riski": false,
+   "gerekce": "Ayarlanabilir, çiçek/yaprak desenli çelik yüzük hediyelik ve günlük takı olarak sürekli satılır; tek beden.",
+   "riskler": [
+    "Kaplama kararma/renk atma şikayeti",
+    "Nikel/alerji beyanı ve çelik sınıfı doğrulanmalı",
+    "Ağırlık tahmin",
+    "Tedarikçi bilgisi okunamadı",
+    "Promosyon fiyatı geçici olabilir"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Retro-Style-Flowers-Love-Leaves-Design_1601293947481.html",
+    "https://www.trendyol.com/altin-kaplama-yuzuk-y-s69238"
+   ]
+  },
+  {
+   "urun": "Çelik kalp sallantılı halka küpe (PVD altın kaplama)",
+   "kategori": "taki-bijuteri",
+   "gtip": "",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/New-18K-PVD-Gold-Plated-Stainless_1601577237870.html",
+    "baslik": "New 18K PVD Gold Plated Stainless (steel heart dangle hoop earrings)",
+    "tedarikci": "sayfadan okunamadı",
+    "fiyat_usd": 0.68,
+    "moq": 6,
+    "kademeler": [
+     {
+      "min_adet": 6,
+      "fiyat_usd": 0.68
+     },
+     {
+      "min_adet": 500,
+      "fiyat_usd": 0.6
+     }
+    ],
+    "birim_agirlik_kg": 0.01,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 288.89,
+      "kaynak": "ciceksepeti",
+      "url": "https://www.ciceksepeti.com/316l-celik-sallantili-zirkon-tasli-kalp-model-gold-renk-nomination-charm-5886-eeeeee6374-491-kcm79337151",
+      "baslik": "316L çelik sallantılı zirkon taşlı kalp model gold küpe"
+     },
+     {
+      "fiyat_tl": 209.52,
+      "kaynak": "cimri",
+      "url": "https://www.cimri.com/sallanan-kupe",
+      "baslik": "AlyaStore 316L çelik gold zirkon damla küpe (kalp değil, en ucuz)"
+     },
+     {
+      "fiyat_tl": 142.5,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/sallantili-celik-kupe-x-c106323-a32-v939",
+      "baslik": "Gold çelik sallantılı kelebek küpe (Plus fiyatı; kategori sayfası)"
+     },
+     {
+      "fiyat_tl": 384.54,
+      "kaynak": "ciceksepeti",
+      "url": "https://www.ciceksepeti.com/316l-celik-gumus-renk-zirkon-tas-detay-kalp-model-kadin-kupe-5886-hep-3239-8610-kcm72077158",
+      "baslik": "316L çelik gümüş renk zirkon kalp küpe"
+     }
+    ],
+    "not": "Yalnız 4 fiyat görülebildi (hedef 6+). Dünkü ayrı arama: Trendyol çelik sallantılı küpe 97-390 TL; dünkü Akakçe medyanı 538 TL (pahalıya kaymış). Kalp-sallantılı birebir eşleşme az; n11 ilanı fiyatsız göründü."
+   },
+   "taklit_riski": false,
+   "gerekce": "Kalp motifli çelik küpe hediye ve günlük takı olarak sürekli satılır; kararmaz çelik algısı Türkiye'de güçlü.",
+   "riskler": [
+    "Türkiye fiyat örneklemi dar ve geniş aralıklı",
+    "PVD kaplama dayanıklılığı/alerji",
+    "Ağırlık tahmin",
+    "Tedarikçi bilgisi okunamadı",
+    "Çift başına fiyat; set mi çift mi netleştirilmeli"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/New-18K-PVD-Gold-Plated-Stainless_1601577237870.html",
+    "https://www.cimri.com/sallanan-kupe"
+   ]
+  },
+  {
+   "urun": "Büyük mat mandal toka (10 cm, buzlu plastik)",
+   "kategori": "sac-aksesuari",
+   "gtip": "9615.11",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/MIO-Korean-Flexible-Frosted-Solid-Color_1600232476867.html",
+    "baslik": "Mio Korean Frosted Solid Color Hair Wide Claw Clip Plastic Rectangle 10cm Big Hair Claw Clip For Thick Hair",
+    "tedarikci": "Yiwu Mio (firma yılı/doğrulama okunamadı)",
+    "fiyat_usd": 0.56,
+    "moq": 10,
+    "kademeler": [
+     {
+      "min_adet": 10,
+      "fiyat_usd": 0.56
+     },
+     {
+      "min_adet": 500,
+      "fiyat_usd": 0.36
+     },
+     {
+      "min_adet": 50000,
+      "fiyat_usd": 0.26
+     }
+    ],
+    "birim_agirlik_kg": 0.045,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 259.9,
+      "liste_fiyat_tl": 348.84,
+      "kaynak": "ciceksepeti",
+      "url": "https://www.ciceksepeti.com/mandal-toka-ithal-urun-buyuk-boy-10-cm-mat-vizon-sac-tokasi-kcm8213167",
+      "baslik": "Mandal Toka İthal Ürün Büyük Boy 10 cm Mat Vizon"
+     },
+     {
+      "fiyat_tl": 177,
+      "kaynak": "ciceksepeti",
+      "url": "https://www.ciceksepeti.com/mandal-toka-sac-aksesuari-9-cm-ithal-urun-sac-tokasi-kcm91851196",
+      "baslik": "Mandal Toka Saç Aksesuarı 9 cm İthal Ürün"
+     },
+     {
+      "fiyat_tl": 23.17,
+      "kaynak": "ciceksepeti",
+      "url": "https://www.ciceksepeti.com/kadin-sonsuzluk-model-6-adet-buyuk-boy-11-cm-mandal-toka-seti-kcm65155873",
+      "baslik": "6'lı 11 cm mandal toka seti 139 TL (adet başı)"
+     }
+    ],
+    "not": "Tek adet düz buzlu klips için 4 örnek (6'lı set adet başına çevrildi); Akakçe engelli. Ucuz setler medyanı aşağı çeker. Baş: bağlantısı fiyata ait olduğu doğrulanmayan Trendyol 98 TL satırı çıkarıldı."
+   },
+   "taklit_riski": false,
+   "gerekce": "Büyük mandal toka kalın saçta günlük kullanılır, kış-yaz her mevsim satar ve beden derdi yok.",
+   "riskler": [
+    "Türkiye'de 6'lı setler adet başı ~23 TL: rekabet fiyatı baskılar",
+    "1-9 adet kademesi 0.97 $; 500+ 0.36 $",
+    "Ağırlık tahmin",
+    "Renk/mat yüzey kalite farkı; numune gerekir"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/MIO-Korean-Flexible-Frosted-Solid-Color_1600232476867.html"
+   ]
+  },
+  {
+   "urun": "Örgü boyunluk (unisex, astarlı)",
+   "kategori": "orme-atki-eldiven",
+   "gtip": "6117.10",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Unisex-Autumn-and-Winter-Thickened-and_1601550812419.html",
+    "baslik": "Unisex Autumn and Winter Thickened and Lined Trendy and Simple Knit Neck Warmer for Warmth",
+    "tedarikci": "ilan sayfasinda gorunmedi",
+    "fiyat_usd": 0.68,
+    "moq": 50,
+    "kademeler": [
+     {
+      "min_adet": 50,
+      "fiyat_usd": 0.68
+     },
+     {
+      "min_adet": 500,
+      "fiyat_usd": 0.65
+     },
+     {
+      "min_adet": 1000,
+      "fiyat_usd": 0.63
+     }
+    ],
+    "birim_agirlik_kg": 0.07,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 99.9,
+      "liste_fiyat_tl": 149.9,
+      "kaynak": "hepsinerakip",
+      "url": "https://www.hepsinerakip.com/unisex-orgu-boyunluk-kadin-erkek-atki-boyunluk-akrilik-orgu-1384",
+      "baslik": "Unisex Akrilik Örgü Boyunluk Atkı (%80 akrilik)"
+     },
+     {
+      "fiyat_tl": 129,
+      "kaynak": "hepsiburada",
+      "url": "https://www.hepsiburada.com/boyunluk-atki-x-s65012",
+      "baslik": "Örme/triko boyunluk (liste sayfası, arama özeti)"
+     },
+     {
+      "fiyat_tl": 299,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/kadin-boyunluk-x-g1-c1026",
+      "baslik": "lamea Kadın Ekru Triko Boyunluk"
+     },
+     {
+      "fiyat_tl": 299.9,
+      "kaynak": "n11",
+      "url": "https://www.n11.com/kadin-giyim-aksesuar/kadin-aksesuar/kadin-boyunluk",
+      "baslik": "Çift dolama triko boyunluk (liste sayfası)"
+     },
+     {
+      "fiyat_tl": 419.3,
+      "liste_fiyat_tl": 599,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/boyunluk-x-c1026",
+      "baslik": "LAGRANZE Unisex İpli Ayarlanabilir Triko Boyunluk"
+     }
+    ],
+    "not": "Markasız/az bilinen örme boyunluklar, ucuzlar dahil. Dört kaynak kategori/liste sayfası, tek ürün sayfası yalnız hepsinerakip. Arama özetinden alındı."
+   },
+   "taklit_riski": false,
+   "gerekce": "Aralık soğuğunda ucuz, tek bedenli, hafif örme boyunluk hızlı satar.",
+   "riskler": [
+    "Ağırlık tahmin",
+    "Tedarikçi bilgisi görünmedi",
+    "Türkiye fiyatları kategori sayfası özetlerinden",
+    "Kalite/astar örneklenmeli"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Unisex-Autumn-and-Winter-Thickened-and_1601550812419.html",
+    "https://www.hepsinerakip.com/unisex-orgu-boyunluk-kadin-erkek-atki-boyunluk-akrilik-orgu-1384"
+   ]
+  },
+  {
+   "urun": "Kışlık örgü eldiven (akrilik, dokunmatik uyumlu)",
+   "kategori": "orme-atki-eldiven",
+   "gtip": "6116.10",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Cheap-Winter-Warm-Knitted-Thick-Gloves_1600673403512.html",
+    "baslik": "Custom Logo Men's Winter Warm Acrylic Gloves Thick Knitted Touchscreen Compatible Personalized Jacquard Design Cheap Winter",
+    "tedarikci": "ilan sayfasinda gorunmedi",
+    "fiyat_usd": 1.1,
+    "moq": 10,
+    "kademeler": [
+     {
+      "min_adet": 10,
+      "fiyat_usd": 1.1
+     },
+     {
+      "min_adet": 2000,
+      "fiyat_usd": 0.89
+     }
+    ],
+    "birim_agirlik_kg": 0.07,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 299,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/orme-kahverengi-eldiven-x-r6-c1046-a200-v2191",
+      "baslik": "SİSTEM PELUŞ Dokunmatik Ekran Uyumlu Örgü Desenli Kadın Eldiveni"
+     },
+     {
+      "fiyat_tl": 420.2,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/orme-kahverengi-eldiven-x-r6-c1046-a200-v2191",
+      "baslik": "Sumicorn kedi patili parmaksız örgü eldiven"
+     },
+     {
+      "fiyat_tl": 450,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/orme-kahverengi-eldiven-x-r6-c1046-a200-v2191",
+      "baslik": "Kışlık kürklü parmaksız örgü eldiven (kadın/erkek)"
+     },
+     {
+      "fiyat_tl": 489.3,
+      "kaynak": "ciceksepeti",
+      "url": "https://www.ciceksepeti.com/eldiven-kcm78558106",
+      "baslik": "Kadın Kışlık Eldiven"
+     }
+    ],
+    "not": "Markasız örgü eldivenler; üç fiyat Trendyol örme eldiven liste sayfası özetinden, tam ürün sayfası açılamadı. Çiçeksepeti ürününün malzemesi belirsiz."
+   },
+   "taklit_riski": false,
+   "gerekce": "Dokunmatik uyumlu kalın örgü eldiven kışın sürekli satan ucuz aksesuar.",
+   "riskler": [
+    "Ağırlık tahmin",
+    "İlan 'Custom Logo' diyor; logosuz satılmalı",
+    "Tek bedenli ama kalite örneklenmeli",
+    "Dokunmatik özelliği doğrulanmadı",
+    "Türkiye fiyatları liste sayfası özetlerinden"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Cheap-Winter-Warm-Knitted-Thick-Gloves_1600673403512.html"
+   ]
+  },
+  {
+   "urun": "Örgü elastik kemer (unisex)",
+   "kategori": "kemer",
+   "gtip": "6217.10",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Fairwin-Unisex-Gift-Elastic-Braided-Belt_1600984297184.html",
+    "baslik": "Fairwin Unisex Gift Elastic Braided Belt 1 3/8\" Width Casual Golf Shorts Jeans Belts",
+    "tedarikci": "ilan sayfasinda gorunmedi",
+    "fiyat_usd": 1.37,
+    "moq": 12,
+    "kademeler": [
+     {
+      "min_adet": 12,
+      "fiyat_usd": 1.37
+     },
+     {
+      "min_adet": 240,
+      "fiyat_usd": 1.27
+     },
+     {
+      "min_adet": 1000,
+      "fiyat_usd": 1.25
+     },
+     {
+      "min_adet": 3000,
+      "fiyat_usd": 1.18
+     }
+    ],
+    "birim_agirlik_kg": 0.08,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 249.99,
+      "kaynak": "cimri",
+      "url": "https://www.cimri.com/orgu-kemer",
+      "baslik": "Duflon Elastik Örgü Kemer Erkek Lastikli Kemer Çift Renk (Trendyol)"
+     },
+     {
+      "fiyat_tl": 379.9,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/bej-kemer-x-r2-c1093?pi=6",
+      "baslik": "DWOY Elastik Örgü Kemer Krem (seri; n11'de 379,90-439,90, tek sayıldı)"
+     },
+     {
+      "fiyat_tl": 849.9,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=orgu+elastik+kemer",
+      "baslik": "Siyah Elastik Esnek Unisex Örgü Kemer"
+     },
+     {
+      "fiyat_tl": 899,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/kemer/en-ucuz-hediye-kutulu-spor-likrali-elastik-orgu-fiyati,1322653147.html",
+      "baslik": "Hediye Kutulu Spor Likralı Elastik Örgü Kemer"
+     },
+     {
+      "fiyat_tl": 999.96,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/kemer/en-ucuz-renk-gecis-detayli-elastik-orgu-fiyati,1432775204.html",
+      "baslik": "Renk Geçiş Detaylı Elastik Örgü Kemer"
+     },
+     {
+      "fiyat_tl": 1599.99,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=orgu+elastik+kemer",
+      "baslik": "Gri Elastik Esnek Unisex Örgü Kemer"
+     }
+    ],
+    "not": "Dünkü beş ilana iki ucuz fiyat eklendi (Duflon 249,99; DWOY 379,90, dünkü DWOY 399,90 yerine güncel). Kutulu/hediyelik ilanlar da dahil."
+   },
+   "taklit_riski": false,
+   "gerekce": "Elastik örgü kemer bedensiz, hafif ve günlük kullanımda yaygın.",
+   "riskler": [
+    "Ağırlık tahmin",
+    "Raf fiyatları çok dağınık (250-1600 TL)",
+    "Alibaba ilanı 'Gift' ambalajlı olabilir"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Fairwin-Unisex-Gift-Elastic-Braided-Belt_1600984297184.html",
+    "https://www.cimri.com/orgu-kemer"
+   ]
+  },
+  {
+   "urun": "Minimalist çelik geometrik kolye",
+   "kategori": "taki-bijuteri",
+   "gtip": "",
+   "alibaba": {
+    "url": "https://www.alibaba.com/product-introduction/Minimalist-Chain-Pendant-Jewelry-New-Geometric_1601671596701.html",
+    "baslik": "Minimalist Chain Pendant Jewelry New Geometric Round Hoop Cuboid Pendant Necklace for Women Men Stainless Steel Sweater Chains",
+    "tedarikci": "ilan sayfasinda gorunmedi",
+    "fiyat_usd": 1.05,
+    "moq": 10,
+    "kademeler": [
+     {
+      "min_adet": 10,
+      "fiyat_usd": 1.05
+     },
+     {
+      "min_adet": 100,
+      "fiyat_usd": 0.99
+     },
+     {
+      "min_adet": 200,
+      "fiyat_usd": 0.92
+     }
+    ],
+    "birim_agirlik_kg": 0.03,
+    "agirlik_kaynagi": "tahmin"
+   },
+   "turkiye": {
+    "fiyatlar": [
+     {
+      "fiyat_tl": 197.01,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kolye+minimalist",
+      "baslik": "Gistoria Minimalist Çelik Gümüş Y Kolye"
+     },
+     {
+      "fiyat_tl": 199.9,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/paslanmaz-celik-altin-c-kolye-x-r1-c102-a14-v688",
+      "baslik": "Paslanmaz çelik kolye (liste sayfası özeti; ürün adı görünmedi)"
+     },
+     {
+      "fiyat_tl": 269,
+      "kaynak": "trendyol",
+      "url": "https://www.trendyol.com/paslanmaz-celik-altin-c-kolye-x-r1-c102-a14-v688",
+      "baslik": "Paslanmaz çelik kolye (liste sayfası özeti; ürün adı görünmedi)"
+     },
+     {
+      "fiyat_tl": 405.5,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kolye+minimalist",
+      "baslik": "Bella Kadın Minimalist Halkalı Sallantılı Çift Zincirli Çelik Kolye"
+     },
+     {
+      "fiyat_tl": 483.69,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kolye+minimalist",
+      "baslik": "Orvena Organik Damla Kadın Kolye 316L Çelik"
+     },
+     {
+      "fiyat_tl": 525,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kolye+minimalist",
+      "baslik": "Veganyou Minimalist Paslanmaz Çelik Geometrik Kolye serisi (satıcı medyanı)"
+     },
+     {
+      "fiyat_tl": 600,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kolye+minimalist",
+      "baslik": "Gold Renk 316L Çelik Minimalist Kolye (480-960 TL)"
+     },
+     {
+      "fiyat_tl": 637.49,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kolye+minimalist",
+      "baslik": "Marka Kolik Minimalist Çelik Kolye"
+     },
+     {
+      "fiyat_tl": 790,
+      "kaynak": "akakce",
+      "url": "https://www.akakce.com/arama/?q=%C3%A7elik+kolye+minimalist",
+      "baslik": "Begondio Minimalist Kalp El İşçili Paslanmaz Çelik Kolye"
+     }
+    ],
+    "not": "Dünkü yedi satıcıya Trendyol'dan iki ucuz fiyat eklendi (199,90 ve 269; sayfa adresi özetten kesin değil). Tam aynı model değil, satıcı başına tek fiyat."
+   },
+   "taklit_riski": false,
+   "gerekce": "Minimalist çelik kolye günlük ve hediyelik takıdır, yılbaşı döneminde satar.",
+   "riskler": [
+    "İlanda çelik sınıfı yazmıyor (201/304/316L)",
+    "Tedarikçi ve ağırlık görünmedi, ağırlık tahmin",
+    "Türkiye fiyatları tam aynı model değil",
+    "Trendyol iki fiyatın kaynağı liste sayfası özeti"
+   ],
+   "kaynaklar": [
+    "https://www.alibaba.com/product-introduction/Minimalist-Chain-Pendant-Jewelry-New-Geometric_1601671596701.html",
+    "https://www.akakce.com/arama/?q=%C3%A7elik+kolye+minimalist"
+   ]
+  }
+ ]
+}
