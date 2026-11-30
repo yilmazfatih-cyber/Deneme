@@ -330,6 +330,74 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "DAPGM",
+   "sektor": null,
+   "baslangic": "2024-08-06",
+   "bitis": "2024-08-06",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "DAPGM yüzde 540,72 bedelsiz sermaye artırımı (hak kullanım 6 Ağustos 2024)",
+   "anlam": "Ödenmiş sermaye 413,6 milyon TL'den 2,65 milyar TL'ye çıktı; SPK onayı 1 Ağustos 2024, hak kullanım 6 Ağustos 2024. 100 lot 640 lota dönüştü.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "evet",
+   "guven": 0.75,
+   "etiketler": [
+    "bedelsiz",
+    "540.72"
+   ],
+   "kaynaklar": [
+    "https://www.getmidas.com/midasin-kulaklari/dap-gayrimenkul-gelistirme-dapgm-54071-bedelsiz-sermaye-artirimi-nasil-gerceklesecek-p-44437",
+    "https://paraajansi.com.tr/gundem/6-agustosta-basliyor-gayrimenkul-sektorunden-540-bedelsiz-21174017h"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 540.72,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "DAPGM",
+   "sektor": null,
+   "baslangic": "2026-05-04",
+   "bitis": "2026-05-04",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "DAPGM 2025 kârı için temettü dağıtılmayacak (genel kurul bildirimi)",
+   "anlam": "2025'te 1,04 milyar TL net kâra karşın VUK kayıtlarında 738,5 milyon TL zarar bulunduğundan kâr dağıtılmayacak; TFRS kârı olağanüstü yedeğe alınacak. Bildirim 4 Mayıs 2026.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.55,
+   "etiketler": [
+    "temettu",
+    "dagitilmayacak"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/?p=439837",
+    "https://paratic.com/dapgm-738-milyon-tl-zarara-isaret-etti-temettu-verecek-mi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0,
+    "net_kar": 1040000000,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

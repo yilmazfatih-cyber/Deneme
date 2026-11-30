@@ -66,6 +66,110 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "YEOTK",
+   "sektor": null,
+   "baslangic": "2024-06-14",
+   "bitis": "2024-06-14",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "Yeo Teknoloji yaklaşık %270 bedelsiz artırım kararı aldı",
+   "anlam": "14 Haziran 2024 yönetim kurulu kararıyla bedelsiz artırım kararlaştırıldı; SPK başvurusu 10 Temmuz 2024'te yapıldı, nihai oran %269,791.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.55,
+   "etiketler": [
+    "bedelsiz",
+    "karar",
+    "oran_270"
+   ],
+   "kaynaklar": [
+    "https://www.getmidas.com/midasin-kulaklari/yeo-teknoloji-yeotk-26979-bedelsiz-sermaye-artirimi-nasil-gerceklesecek-p-71144"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 270,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "YEOTK",
+   "sektor": null,
+   "baslangic": "2024-11-22",
+   "bitis": "2024-11-22",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "Yeo Teknoloji %269,791 bedelsiz artırıma SPK onayı",
+   "anlam": "SPK'nın 21 Kasım 2024 bülteniyle onaylanan artırımla sermaye 96 milyon TL'den 355 milyon TL'ye çıktı; hak kullanım başlangıcı 28 Kasım 2024.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.65,
+   "etiketler": [
+    "bedelsiz",
+    "spk_onay",
+    "oran_269.791"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/?p=462530",
+    "https://www.finansopia.com/kap-bildirimleri/yeo-teknoloji-yeotk-bedelsiz-sermaye-artirimi-tarihini-acikladi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 259000000,
+    "para_birimi": "TRY",
+    "oran": 269.791,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "YEOTK",
+   "sektor": null,
+   "baslangic": "2026-07-24",
+   "bitis": "2026-07-24",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "Yeo Teknoloji %133,80281 bedelsiz artırıma SPK onayı",
+   "anlam": "SPK 23 Temmuz 2026 bülteniyle onayladı; sermaye 355 milyon TL'den 830 milyon TL'ye çıkıyor, tamamı iç kaynaklardan. Hak kullanım 31 Temmuz, kayıt 3 Ağustos 2026.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.7,
+   "etiketler": [
+    "bedelsiz",
+    "spk_onay",
+    "oran_133.8"
+   ],
+   "kaynaklar": [
+    "https://www.borsagundem.com.tr/1338-bedelsiz-sermaye-artiriminda-hak-kullanim-tarihi-acikladi",
+    "https://www.uscmarkets.com/haberler/yeotk-yuzde-133-bedelsiz-sermaye-artirimi-tescil-edildi"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 475000000,
+    "para_birimi": "TRY",
+    "oran": 133.80281,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

@@ -132,6 +132,143 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "RYSAS",
+   "sektor": null,
+   "baslangic": "2024-09-17",
+   "bitis": "2024-09-17",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "Reysaş %300 bedelsiz sermaye artırımına SPK onayı",
+   "anlam": "Sermaye 500 milyon TL'den 2 milyar TL'ye %300 oranında geçmiş yıl kârlarından bedelsiz artırıldı; haberlere göre onay Eylül 2024'te verildi, hak kullanım başlangıcı 18.09.2024, payların hesaplara girişi 20.09.2024. Kaynaklarda onay günü 12 Eylül olarak da geçiyor.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_onay",
+    "300"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/yuzde-300-bedelsiz-hamlesi-lojistik-sirketi-kapa-bildirdi/",
+    "https://www.getmidas.com/midasin-kulaklari/reysas-tasimacilik-rysas-300-bedelsiz-sermaye-artirimi-nasil-gerceklesecek-p-48916"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 300,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "RYSAS",
+   "sektor": null,
+   "baslangic": "2026-04-20",
+   "bitis": "2026-04-20",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "Reysaş %100 bedelli ve %100 bedelsiz sermaye artırımı kararı",
+   "anlam": "Nisan 2026'da şirket sermayesini 2 milyar TL'den 6 milyar TL'ye çıkaracak %100 bedelli ve %100 bedelsiz artırım kararı alındı. Bazı haberlerde bedelli kısmın geri çekildiği ve bedelsiz oranın değiştiği yazıyor; kaynaklar çelişkili.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.4,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_karar",
+    "100"
+   ],
+   "kaynaklar": [
+    "https://www.capital.com.tr/piyasalar/borsa/reysas-gyo-3-milyar-tllik-sermaye-artirimi-icin-spkya-basvurdu",
+    "https://kap.org.tr/en/api/BildirimPdf/1595406"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 100,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "RYSAS",
+   "sektor": null,
+   "baslangic": "2026-04-29",
+   "bitis": "2026-04-29",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Reysaş genel kurulu 2025 için kâr payı dağıtılmamasını onayladı",
+   "anlam": "29 Nisan 2026 genel kurulunda 2025 faaliyet yılı için kâr payı dağıtılmaması önerisi kabul edildi. 2025 konsolide net kâr 2,89 milyar TL olarak açıklanmıştı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.55,
+   "etiketler": [
+    "temettu",
+    "dagitim_yok"
+   ],
+   "kaynaklar": [
+    "https://www.getmidas.com/canli-borsa/rysas-hisse/haber/",
+    "https://fintables.com/sirketler/RYSAS/akis"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "RYSAS",
+   "sektor": null,
+   "baslangic": "2026-11-17",
+   "bitis": "2026-11-17",
+   "kamuya_acilma": null,
+   "tur": "yatirim",
+   "baslik": "Reysaş Lojistik Renault Trucks ile 51 araçlık filo yatırımı",
+   "anlam": "Foreks haberine göre Renault Trucks, Reysaş Lojistik ile iş birliğini 51 yeni araçlık yatırımla genişletti. Tutar kaynak özetinde görülmedi.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.5,
+   "etiketler": [
+    "filo",
+    "Renault_Trucks"
+   ],
+   "kaynaklar": [
+    "https://www.foreks.com/haber/detay/6afc33154b18523914463ca4/FRKS/tr/renault-trucks-reysas-lojistik-ile-is-birligini-51-yeni-araclik-yatirimla-genisletti-17-11-26/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

@@ -33,6 +33,75 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "VEYAS",
+   "sektor": null,
+   "baslangic": "2026-08-12",
+   "bitis": "2026-08-14",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Türker VEYAŞ halka arzı: 136 TL fiyatla 6,035 milyar TL",
+   "anlam": "12-14 Ağustos 2026'da sabit fiyatla talep toplandı; 44,375 milyon TL nominal pay 136,00 TL'den 6,035 milyar TL büyüklüğünde satıldı, yaklaşık 365 bin yatırımcı katıldı. Sermaye 529,35 milyon TL'den 566,85 milyon TL'ye çıkacak.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "halka_arz",
+    "VEYAS"
+   ],
+   "kaynaklar": [
+    "https://finans.cnnturk.com/finans-haberler/galeri/veyas-halka-arzinda-talep-toplama-basladi-veyas-halka-arz-kac-lot-verir-katilim-endeksine-uygun-mu-turker-vangolu-enerji-3453380",
+    "https://www.politikam.com/turker-vangolu-enerji-veyas-halka-arz-sonuclari-aciklandi-kac-lot-verdi-2026"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 6035000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "VEYAS",
+   "sektor": null,
+   "baslangic": "2026-08-20",
+   "bitis": "2026-08-20",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Türker VEYAŞ payları Yıldız Pazar'da işlem görmeye başladı",
+   "anlam": "Borsa İstanbul karar tarihi 18 Ağustos 2026; paylar 136 TL baz fiyatla 20 Ağustos 2026'da VEYAS koduyla işlem görmeye başladı, gong töreni aynı gün yapıldı. İlk gün beklenen tavan oluşmadı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "halka_arz",
+    "islem_baslangici",
+    "VEYAS"
+   ],
+   "kaynaklar": [
+    "https://borsaistanbul.com/duyuru/15568/borsa-istanbulda-gong-turker-veyas-icin-caldi",
+    "https://kap.org.tr/tr/Bildirim/1662890"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

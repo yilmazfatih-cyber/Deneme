@@ -66,6 +66,73 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "EMPAE",
+   "sektor": null,
+   "baslangic": "2026-02-26",
+   "bitis": "2026-02-26",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "EMPAE halka arz sonrası Borsa İstanbul'da işlem görmeye başladı",
+   "anlam": "Halka arz fiyatı 22 TL, talep toplama 19-20 Şubat 2026. 29 milyon TL nominal yeni pay satıldı (yaklaşık 638 milyon TL, fiyat x pay adedinden hesap); çıkarılmış sermaye 141 milyon TL'den 170 milyon TL'ye çıktı. İşlemler 26.02.2026'da başladı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "evet",
+   "guven": 0.7,
+   "etiketler": [
+    "halka_arz",
+    "ilk_islem"
+   ],
+   "kaynaklar": [
+    "https://gedik.com/halka-arzlar/empa-elektronik-halka-arzi",
+    "https://borsa.doviz.com/halka-arz/empa-elektronik-san-ve-tic-a-s/164"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 638000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "EMPAE",
+   "sektor": null,
+   "baslangic": "2026-04-23",
+   "bitis": "2026-04-23",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "EMPAE ilk kâr payı: brüt 0,10 TL, toplam 17 milyon TL",
+   "anlam": "Haber özetine göre şirket pay başına brüt 0,10 TL (net 0,085 TL), toplam brüt 17 milyon TL nakit kâr payı dağıtımına karar verdi; ödeme 18 Haziran 2026. KAP bildirim günü özette 23-24 Nisan olarak belirsiz.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "temettu",
+    "brut_0.10"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/yeni-halka-arz-empa-elektronikten-temettu-aciklamasi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 17000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": 0.1,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

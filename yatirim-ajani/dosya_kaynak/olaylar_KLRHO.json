@@ -66,6 +66,110 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KLRHO",
+   "sektor": null,
+   "baslangic": "2026-06-30",
+   "bitis": "2026-06-30",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "Kiler Holding %80 bedelsiz sermaye artırımı için SPK'ya başvurdu",
+   "anlam": "30.06.2026'da geçmiş yıl kârlarından sermayenin 1,625 milyar TL'den 2,925 milyar TL'ye (%80) bedelsiz artırılması için SPK'ya başvuruldu; kayıtlı sermaye tavanı 3,2 milyar TL.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "bedelsiz",
+    "basvuru",
+    "80"
+   ],
+   "kaynaklar": [
+    "https://www.getmidas.com/midasin-kulaklari/kiler-holding-yuzde-80-bedelsiz-sermaye-artirimi-icin-spkya-basvurdu-2-p-572663"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 80,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KLRHO",
+   "sektor": null,
+   "baslangic": "2026-09-28",
+   "bitis": "2026-09-28",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "Kiler Holding %80 bedelsiz sermaye artırımına SPK onayı",
+   "anlam": "SPK bülteninde (23 Eylül 2026) onaylanan %80'lik bedelsiz artırımla sermaye 1,625 milyar TL'den 2,925 milyar TL'ye çıkıyor; hak kullanım başlangıcı 30 Eylül 2026, düzeltilmiş fiyat 11,28 TL. Bir haberdeki %233,33 rakamı başka bir şirkete ait görünüyor.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.55,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_onay",
+    "80"
+   ],
+   "kaynaklar": [
+    "https://www.hisse.net/haber/spk-dan-233-ve-80-lik-bedelsiz-sermaye-artirimlarina-onay-98072",
+    "https://paratic.com/kiler-holding-yuzde-80-bedelsiz-icin-beklenen-tarihi-acikladi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 80,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KLRHO",
+   "sektor": null,
+   "baslangic": "2026-09-30",
+   "bitis": "2026-09-30",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "Kiler Holding 600 milyon TL'ye kadar pay geri alım programı",
+   "anlam": "Yönetim kurulu 30 Eylül 2026'da 1.10.2026-30.9.2027 arası, en çok 50 milyon nominal TL pay (yaklaşık %1,71) ve 600 milyon TL tavanlı geri alım programı kararı aldı. Alımlar Ekim başında başladı; bağlı ortaklık da program kapsamında alım yaptı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.65,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim",
+    "600_milyon"
+   ],
+   "kaynaklar": [
+    "https://www.bloomberght.com/borsa/hisse/kiler-holding-as/kap-haberi/348969",
+    "https://fintables.com/borsa-haber-akisi/779dfa27-b0ac-428d-8e95-23db4895be1e/klrho-paylarin-geri-alinmasina-iliskin-bildirim"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 600000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 12
+   }
   }
  ]
 }

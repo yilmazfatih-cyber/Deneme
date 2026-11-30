@@ -1,0 +1,168 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "TRCAS",
+   "sektor": null,
+   "baslangic": "2025-10-16",
+   "bitis": "2025-10-16",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Turcas 2024 kârından 171 milyon TL temettü",
+   "anlam": "16 Ekim 2025 olağanüstü genel kurulda 2024 kârından ayrılan 171.021.272,29 TL kâr payının 17 Ekim 2025'ten itibaren nakden ödenmesi onaylandı; brüt hisse başı yaklaşık 0,669 TL.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.55,
+   "etiketler": [
+    "temettu"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/tr/api/BildirimPdf/1529216",
+    "https://borsacoo.com/bildirim/72671"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 171021272,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": 0.669,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "TRCAS",
+   "sektor": null,
+   "baslangic": "2025-12-26",
+   "bitis": "2025-12-26",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Shell & Turcas Petrol iştirakinden 450 milyon TL temettü",
+   "anlam": "Yüzde 30 iştirak Shell & Turcas Petrol 1,5 milyar TL kâr dağıtımı yaptı; Turcas payı 450 milyon TL, ödeme 26 Aralık 2025. Yapay zeka özetli kaynak.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "istirak_temettu"
+   ],
+   "kaynaklar": [
+    "https://borsacoo.com/bildirim/67341",
+    "https://rotaborsa.com/?p=367995"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 450000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "TRCAS",
+   "sektor": null,
+   "baslangic": "2026-05-13",
+   "bitis": "2026-05-13",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Turcas 2025 kârından 600 milyon TL nakit temettü",
+   "anlam": "Genel kurul 600 milyon TL nakit kâr payını onayladı; hisse başına brüt 2,3474178 TL, net 1,9953051 TL; ödeme 13 Mayıs 2026 (hesaplara 15 Mayıs).",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.65,
+   "etiketler": [
+    "temettu"
+   ],
+   "kaynaklar": [
+    "https://www.aydinlik.com.tr/haber/turcas-holding-genel-kurulunu-tamamladi-pay-sahiplerine-600-milyon-tl-temettu-odenecek-576172",
+    "https://kap.org.tr/tr/api/BildirimPdf/1620030"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 600000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": 2.3474178,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "TRCAS",
+   "sektor": null,
+   "baslangic": "2026-06-29",
+   "bitis": "2026-06-29",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Shell & Turcas Petrol'den 8 milyon dolar imtiyazlı temettü",
+   "anlam": "23 Haziran 2026 olağanüstü genel kurulunda Turcas'a 8 milyon ABD doları imtiyazlı temettünün 29 Haziran 2026'da ödenmesine karar verildi.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.6,
+   "etiketler": [
+    "istirak_temettu"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/turcas-holdinge-8-milyon-dolarlik-temettu-geliri/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 8000000,
+    "para_birimi": "USD",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "TRCAS",
+   "sektor": null,
+   "baslangic": "2026-10-22",
+   "bitis": "2026-10-22",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Shell & Turcas Petrol 2,5 milyar TL kâr dağıtım kararı",
+   "anlam": "İştirak olağanüstü genel kurulunda 2025 kârından 2,5 milyar TL dağıtım kararı alındı; Turcas payı 750 milyon TL. Tarih kaynakta şüpheli olduğundan doğrulanmadı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.4,
+   "etiketler": [
+    "istirak_temettu"
+   ],
+   "kaynaklar": [
+    "https://borsacoo.com/bildirim/101305"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 750000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

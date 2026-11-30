@@ -165,6 +165,138 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KLYPV",
+   "sektor": null,
+   "baslangic": "2025-12-09",
+   "bitis": "2025-12-09",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "Kalyon PV pay geri alım programı: 432 milyon TL fon",
+   "anlam": "9 Aralık 2025 tarihli yönetim kurulu kararıyla azami 6.000.000 TL nominal pay için 432.000.000 TL fon ayrıldı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/tr/api/BildirimPdf/1609243",
+    "https://paratic.com/kalyon-gunes-paylarini-korumak-icin-geri-alim-programina-basliyor/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 432000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KLYPV",
+   "sektor": null,
+   "baslangic": "2026-05-20",
+   "bitis": "2026-05-20",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "Kalyon PV geri alım programı sonlandırıldı",
+   "anlam": "20 Mayıs 2026 kararıyla program sonlandırıldı; süresince 3.753.472 pay ortalama 59,93 TL ile geri alındı (yaklaşık 224,9 milyon TL).",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.65,
+   "etiketler": [
+    "geri_alim",
+    "program_sonu"
+   ],
+   "kaynaklar": [
+    "https://paraajansi.com.tr/piyasalar/pay-geri-alim-programi-sona-erdi-3753472-lot-hisse-alindi-22227023h"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 224928642,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KLYPV",
+   "sektor": null,
+   "baslangic": "2026-10-19",
+   "bitis": "2026-10-19",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "Kalyon PV yeni geri alım programı: 300 milyon TL",
+   "anlam": "19 Ekim 2026'da başlayan yeni programda 5 milyon paya kadar, 300.000.000 TL tavanla geri alım öngörülüyor. Bilgi yapay zeka özetli bildirim sayfalarından alındı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://borsacoo.com/bildirim/102640",
+    "https://kap.org.tr/tr/Bildirim/1693503"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 300000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KLYPV",
+   "sektor": null,
+   "baslangic": "2026-05-21",
+   "bitis": "2026-05-21",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Kalyon PV 2025 için kâr dağıtılmaması kararı",
+   "anlam": "Zarar nedeniyle 2025 hesap dönemi için kâr dağıtılmaması önerisi 21 Mayıs 2026 genel kurulunda gündemdeydi; hisse başına temettü 0 TL.",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "temettu_yok"
+   ],
+   "kaynaklar": [
+    "https://fintables.com/borsa-haber-akisi/30c18f54-8004-4f3e-9616-759eb02e00e2/klypv-genel-kurul-islemlerine-iliskin-bildirim",
+    "https://borsacoo.com/bildirim/101213"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

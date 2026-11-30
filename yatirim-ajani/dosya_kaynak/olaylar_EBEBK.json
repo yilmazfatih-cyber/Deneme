@@ -33,6 +33,41 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "EBEBK",
+   "sektor": null,
+   "baslangic": "2025-03-03",
+   "bitis": "2025-03-03",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "ebebek 2024 kârından brüt 1,00 TL temettü kararı",
+   "anlam": "Yönetim kurulu 3 Mart 2025 tarihli kararıyla 2024 kârından hisse başına toplam brüt 1,00 TL (net 0,85 TL) nakit temettüyü iki eşit taksitle (15 Ekim ve 15 Aralık 2025) önerdi; genel kurul onayladı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.7,
+   "etiketler": [
+    "temettu",
+    "brut_1.00",
+    "taksit"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/tr/Bildirim/1576372",
+    "https://paratic.com/ebebekten-temettu-duyurusu-2-esit-taksitle-verecek/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 1.0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

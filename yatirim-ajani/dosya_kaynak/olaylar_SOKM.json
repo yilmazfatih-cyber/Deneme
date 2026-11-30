@@ -66,6 +66,41 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "SOKM",
+   "sektor": null,
+   "baslangic": "2026-07-23",
+   "bitis": "2026-07-23",
+   "kamuya_acilma": null,
+   "tur": "birlesme_devralma",
+   "baslik": "SPK, Şok Marketler'in UCZ Mağazacılık ile birleşmesini onayladı",
+   "anlam": "SPK 23 Temmuz 2026'da %100 bağlı ortak UCZ Mağazacılık ile kolaylaştırılmış usulde birleşmeyi onayladı; sermaye artırımı/azaltımı olmayacak, sermaye 593.290.008 TL kalacak. Şirket 27 Temmuz'da KAP'a bildirdi.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.7,
+   "etiketler": [
+    "birlesme",
+    "UCZ",
+    "SPK_onay"
+   ],
+   "kaynaklar": [
+    "https://www.borsagundem.com.tr/sok-marketlerin-ucz-magazacilik-ile-birlesmesine-spk-onayi",
+    "https://www.cnbce.com/borsa/dev-market-zinciri-bagli-ortagi-ucz-magazacilik-ile-birlesme-karari-aldi-h29640"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

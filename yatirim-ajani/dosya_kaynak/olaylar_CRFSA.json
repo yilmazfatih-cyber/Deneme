@@ -1,0 +1,141 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "CRFSA",
+   "sektor": null,
+   "baslangic": "2025-12-15",
+   "bitis": "2025-12-15",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Sabancı Holding CarrefourSA satış/bölünme haberlerini yalanladı",
+   "anlam": "Daily Sabah'a göre 15 Aralık 2025'te holding CarrefourSA'nın satışı veya bölünmesine ilişkin haberleri yalanladı; satış sözleşmesi dört ay sonra imzalandı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.5,
+   "etiketler": [
+    "yalanlama"
+   ],
+   "kaynaklar": [
+    "https://www.dailysabah.com/business/economy/turkish-sabanci-holding-denies-sale-division-of-its-food-retailer",
+    "https://paratic.com/sabancidan-carrefoursa-satis-iddialarina-yalanlama/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "CRFSA",
+   "sektor": null,
+   "baslangic": "2026-04-17",
+   "bitis": "2026-04-17",
+   "kamuya_acilma": null,
+   "tur": "birlesme_devralma",
+   "baslik": "CarrefourSA paylarının A101 grubuna devri için sözleşme imzalandı",
+   "anlam": "17 Nisan 2026'da Sabancı Holding ve Carrefour Nederland, CarrefourSA'daki paylarını (toplam %89,28) Yeni Mağazacılık A.Ş.'ye devretmek üzere anlaşma imzaladı. Bedel kaynaklarda tutarsız, yazılmadı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "pay_devri",
+    "A101",
+    "Yeni_Magazacilik"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/carrefoursa-satiliyor-hisselerin-devri-icin-anlasmaya-varildi/",
+    "https://medyascope.tv/2026/04/18/a101-carrefoursayi-satin-aliyor/",
+    "https://www.qnbinvest.com.tr/investodak/qnbarastirma/crfsada-buyuk-devir-a101-yonetim-kontrolunu-aliyor"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 89.28,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "CRFSA",
+   "sektor": null,
+   "baslangic": "2026-07-30",
+   "bitis": "2026-07-30",
+   "kamuya_acilma": null,
+   "tur": "regulasyon",
+   "baslik": "Rekabet Kurulu CarrefourSA devrine şartlı onay verdi",
+   "anlam": "Özetlere göre Rekabet Kurulu 30 Temmuz 2026'da A101 grubunun CarrefourSA paylarını devralmasına şartlı izin verdi.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.55,
+   "etiketler": [
+    "rekabet_kurulu",
+    "pay_devri"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/carrefoursanin-pay-devri-tamamlandi-sabancinin-hissesi-sifirlandi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "CRFSA",
+   "sektor": null,
+   "baslangic": "2026-07-31",
+   "bitis": "2026-07-31",
+   "kamuya_acilma": null,
+   "tur": "birlesme_devralma",
+   "baslik": "CarrefourSA pay devri tamamlandı, Sabancı Holding'in payı sıfırlandı",
+   "anlam": "31 Temmuz 2026'da %89,28'lik payın Yeni Mağazacılık A.Ş.'ye devri tamamlandı; Sabancı Holding'in CarrefourSA'da payı kalmadı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "pay_devri",
+    "A101"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/carrefoursanin-pay-devri-tamamlandi-sabancinin-hissesi-sifirlandi/",
+    "https://www.borsaningundemi.com/haber/sabanci-holding-carrefoursadaki-paylarini-yeni-magazacilika-devretti-1903606"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 89.28,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

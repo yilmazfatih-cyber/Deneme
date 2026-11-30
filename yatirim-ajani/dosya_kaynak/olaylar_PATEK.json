@@ -66,6 +66,107 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "PATEK",
+   "sektor": null,
+   "baslangic": "2024-02-13",
+   "bitis": "2024-02-13",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Pasifik Teknoloji Borsa İstanbul'da işlem görmeye başladı",
+   "anlam": "Halka arz 35 TL fiyatla yapıldı, arz büyüklüğü 945 milyon TL oldu; hisse 13 Şubat 2024'te işlem görmeye başladı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "halka_arz",
+    "ilk_islem"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/pasifik-teknoloji-patek-borsada-islem-gormeye-basladi/",
+    "https://halkarz.com/pasifik-teknoloji-a-s/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 945000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "PATEK",
+   "sektor": null,
+   "baslangic": "2025-05-30",
+   "bitis": "2025-05-30",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "Pasifik Teknoloji yaklaşık %348 bedelsiz sermaye artırımına SPK onayı",
+   "anlam": "SPK'nın 30 Mayıs 2025 tarihli 2025/32 sayılı bülteninde yaklaşık %348 oranlı bedelsiz artırım onaylandı; ödenmiş sermaye 134 milyon TL'den 600 milyon TL'ye çıkıyor.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.65,
+   "etiketler": [
+    "bedelsiz",
+    "spk_onay",
+    "oran_348"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/?p=393413",
+    "https://paratic.com/100-lot-448-lota-yukselecek-patek-spkya-basvurdu/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 348,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "PATEK",
+   "sektor": null,
+   "baslangic": "2026-10-13",
+   "bitis": "2026-10-13",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "Pasifik Teknoloji 2,5 milyon pay geri aldı",
+   "anlam": "23 Eylül 2026 kararıyla başlayan programda 13 Ekim 2026'da 2.500.000 pay 13,30 TL'den alındı; toplam geri alınan pay 4.540.033 (yaklaşık %0,67) oldu.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.6,
+   "etiketler": [
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/?p=487798"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 33250000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

@@ -165,6 +165,108 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MARTI",
+   "sektor": null,
+   "baslangic": "2025-11-21",
+   "bitis": "2025-11-21",
+   "kamuya_acilma": null,
+   "tur": "bedelli",
+   "baslik": "MARTI yüzde 150 bedelli sermaye artırımı kararı",
+   "anlam": "Yönetim kurulu 21 Kasım 2025'te kayıtlı sermaye tavanı içinde çıkarılmış sermayenin 600 milyon TL'den 1,5 milyar TL'ye, yüzde 150 oranında 900 milyon TL artırılmasına karar verdi.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.8,
+   "etiketler": [
+    "bedelli",
+    "150"
+   ],
+   "kaynaklar": [
+    "https://www.getmidas.com/midasin-kulaklari/marti-otel-marti-150-bedelli-sermaye-artirimi-nasil-gerceklesecek-p-327434",
+    "https://paratic.com/marti-otel-marti-yuzde-150-bedelli-icin-spkya-basvurdu/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 900000000,
+    "para_birimi": "TRY",
+    "oran": 150,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MARTI",
+   "sektor": null,
+   "baslangic": "2026-02-18",
+   "bitis": "2026-02-18",
+   "kamuya_acilma": null,
+   "tur": "bedelli",
+   "baslik": "SPK MARTI yüzde 150 bedelli sermaye artırımını onayladı",
+   "anlam": "SPK 18 Şubat 2026 bülteniyle onayladı; yeni pay alma hakları 26 Şubat-12 Mart 2026 arasında 15 gün kullandırıldı, bölünme sonrası teorik fiyat 1,592 TL.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.7,
+   "etiketler": [
+    "bedelli",
+    "SPK_onay",
+    "150"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/marti-otel-marti-yuzde-150-bedelli-icin-tarihi-acikladi/",
+    "https://www.getmidas.com/midasin-kulaklari/marti-otel-marti-150-bedelli-sermaye-artirimi-nasil-gerceklesecek-p-327434"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 900000000,
+    "para_birimi": "TRY",
+    "oran": 150,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MARTI",
+   "sektor": null,
+   "baslangic": "2026-07-24",
+   "bitis": "2026-07-24",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "MARTI 2025/26 dönemi için kâr payı ödenmeyecek",
+   "anlam": "KAP bildirimine göre 01.04.2025-31.03.2026 dönemi için genel kurulda nakit kâr payı dağıtılmaması onaylandı (ödeme şekli: ödenmeyecek).",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.55,
+   "etiketler": [
+    "temettu",
+    "dagitilmayacak"
+   ],
+   "kaynaklar": [
+    "https://www.bloomberght.com/borsa/hisse/marti-otel-islet/kap-haberi/348090"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

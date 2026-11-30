@@ -330,6 +330,179 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "HRKET",
+   "sektor": null,
+   "baslangic": "2024-06-20",
+   "bitis": "2024-06-20",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Hareket Proje 2023 kârından nakit temettü dağıtmadı",
+   "anlam": "12 Temmuz 2024 genel kurulunda KAP kâr dağıtım tablosunda pay başı brüt ve net temettü 0 TL; dağıtılabilir kâr geçmiş yıl kârlarına aktarıldı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "temettu",
+    "dagitim_yok"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/hareket-projeden-temettu-karari-dagitim-yok/",
+    "https://ekofin.net/sirket/detay/HRKET/sermaye-ve-temettuler/temettuler"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "HRKET",
+   "sektor": null,
+   "baslangic": "2026-03-31",
+   "bitis": "2026-03-31",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Hareket Proje 2025 zararı nedeniyle kâr dağıtmayacak",
+   "anlam": "TFRS'ye göre 2025 zararı nedeniyle yönetim kurulu kâr dağıtılmaması önerisini açıkladı; öneri genel kurulda onaylandı.",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.45,
+   "etiketler": [
+    "temettu",
+    "dagitim_yok",
+    "zarar"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/hareket-proje-2025-zararina-isaret-etti-temettu-verecek-mi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "HRKET",
+   "sektor": null,
+   "baslangic": "2026-09-16",
+   "bitis": "2026-09-16",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Hareket Proje BAE'de 5,3 milyon dolarlık iki sözleşme imzaladı",
+   "anlam": "16 Eylül 2026'da KAP'a yeni iş ilişkisi bildirildi: Hail & Ghasha gaz projesi için mavna kiralama (3,1 milyon USD) ve Umm Shaif projesi için mühendislik ve vinç kiralama (2,2 milyon USD); iki proje 6 ay sürecek.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "sozlesme",
+    "BAE",
+    "5.3_milyon_USD"
+   ],
+   "kaynaklar": [
+    "https://www.uscmarkets.com/haberler/hrket-bae-5-3-milyon-dolar-iki-sozlesme-eylul-2026",
+    "https://www.foreks.com/haber/detay/6aaa32b824008d7d43732257/FRKS/tr/hareket-proje-birlesik-arap-emirlikleri-nde-iki-sozlesme-imzaladi-16-09-26/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 5300000,
+    "para_birimi": "USD",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 6
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "HRKET",
+   "sektor": null,
+   "baslangic": "2026-10-21",
+   "bitis": "2026-10-21",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Hareket Proje BAE'den 3,4 milyon dolarlık iş aldı",
+   "anlam": "Foreks haberine göre 21 Ekim 2026'da BAE'deki bir projeye ilişkin 3,4 milyon USD'lik yeni sözleşme duyuruldu; kapsam özetten doğrulanamadı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.5,
+   "etiketler": [
+    "sozlesme",
+    "BAE",
+    "3.4_milyon_USD"
+   ],
+   "kaynaklar": [
+    "https://www.foreks.com/haber/detay/6ad864f063822a5c6c4b6f37/FRKS/tr/hareket-proje-bae-den-3-4-milyon-dolarlik-is-aldi-21-10-26/",
+    "https://paratic.com/hareket-proje-hrket-3-4-milyon-dolarlik-sozlesme-imzaladi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 3400000,
+    "para_birimi": "USD",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "HRKET",
+   "sektor": null,
+   "baslangic": "2026-11-11",
+   "bitis": "2026-11-11",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Hareket Proje iki KAP bildirimiyle toplam 4,5 milyon dolarlık sözleşme",
+   "anlam": "11 Kasım 2026'da vagon ve proje yükü taşımacılığı (2 milyon USD, 3 ay) ile Kazakistan ve BAE için ağır nakliye ve vinç kiralama (2,5 milyon USD) sözleşmeleri açıklandı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "sozlesme",
+    "4.5_milyon_USD",
+    "vagon"
+   ],
+   "kaynaklar": [
+    "https://www.foreks.com/haber/detay/6af40a554b185239144606a0/FRKS/tr/hareket-proje-2-5-milyon-dolarlik-yeni-is-anlasmasi-imzaladi-11-11-26/",
+    "https://www.endeks24.com/hareket-proje-hrket-yeni-sozlesmelerle-4-milyon-500-bin-dolarlik-is-aldi"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 4500000,
+    "para_birimi": "USD",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 3
+   }
   }
  ]
 }

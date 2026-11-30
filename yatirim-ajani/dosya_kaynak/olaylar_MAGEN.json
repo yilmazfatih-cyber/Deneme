@@ -297,6 +297,107 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MAGEN",
+   "sektor": null,
+   "baslangic": "2025-06-27",
+   "bitis": "2025-06-27",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "Margün Enerji %150 bedelsiz sermaye artırımı kararı",
+   "anlam": "Yönetim kurulu 27 Haziran 2025'te sermayeyi 1,18 milyar TL'den 2,95 milyar TL'ye, tamamı sermaye düzeltmesi olumlu farklarından karşılanarak artırma kararı aldı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.7,
+   "etiketler": [
+    "bedelsiz",
+    "oran_150"
+   ],
+   "kaynaklar": [
+    "https://www.borsagundem.com.tr/margun-enerjinin-150-bedelsiz-sermaye-artiriminda-tarih-netlesti",
+    "https://rotaborsa.com/margun-enerjiden-magen-bedelsiz-sermaye-artirimi-karari/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 150,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MAGEN",
+   "sektor": null,
+   "baslangic": "2025-09-26",
+   "bitis": "2025-09-26",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "Margün Enerji %150 bedelsiz artırımına SPK onayı",
+   "anlam": "SPK onayının ardından %150 oranlı bedelsiz paylar 2 Ekim 2025'te hesaplara yatırıldı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "bedelsiz",
+    "spk_onay",
+    "oran_150"
+   ],
+   "kaynaklar": [
+    "https://www.borsagundem.com.tr/margun-enerjinin-150-bedelsiz-sermaye-artiriminda-tarih-netlesti"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 150,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MAGEN",
+   "sektor": null,
+   "baslangic": "2026-07-29",
+   "bitis": "2026-07-29",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Margün Enerji genel kurulu 2025 kârından temettü dağıtılmamasını onayladı",
+   "anlam": "29 Temmuz 2026'da KAP'a bildirilen genel kurul kararına göre VUK kayıtlarında net dönem zararı nedeniyle kâr payı dağıtılmayacak.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.55,
+   "etiketler": [
+    "temettu",
+    "dagitim_yok"
+   ],
+   "kaynaklar": [
+    "https://www.ekonomist.com.tr/kap-haberleri/genel-kurul-islemlerine-iliskin-bildirim/247158"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

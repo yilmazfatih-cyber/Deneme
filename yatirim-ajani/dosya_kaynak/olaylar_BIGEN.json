@@ -33,6 +33,40 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "BIGEN",
+   "sektor": null,
+   "baslangic": "2025-02-05",
+   "bitis": "2025-02-05",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Birleşim Grup Enerji halka arz sonrası Borsa İstanbul'da işlem görmeye başladı",
+   "anlam": "Halka arz fiyatı 12,14 TL olan hisse 5 Şubat 2025'te Ana Pazar'da işlem görmeye başladı. Toplam halka arz büyüklüğü yaklaşık 1,40 milyar TL oldu; arz sermaye artırımı ve ortak satışından oluştu.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "halka_arz",
+    "ilk_islem"
+   ],
+   "kaynaklar": [
+    "https://www.borsagundem.com.tr/birlesim-grup-enerji-bigen-bugun-borsa-istanbulda-islem-gormeye-basladi",
+    "https://paratic.com/birlesim-grup-enerji-bigen-halka-arz-sonuclari-geldi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 1402170000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

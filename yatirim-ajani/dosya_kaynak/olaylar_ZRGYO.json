@@ -33,6 +33,72 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ZRGYO",
+   "sektor": null,
+   "baslangic": "2025-04-04",
+   "bitis": "2025-04-04",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Ziraat GYO 2024 kârından brüt 0,0610621 TL temettü önerdi",
+   "anlam": "4 Nisan 2025'te KAP'a bildirilen öneriye göre hisse başına brüt 0,0610621 TL nakit kâr payı, en geç 30 Eylül 2025'e kadar ödenecek. Tutar haber sitelerinden doğrulandı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.6,
+   "etiketler": [
+    "temettu"
+   ],
+   "kaynaklar": [
+    "https://www.finansopia.com/kap-bildirimleri/ziraat-gyo-zrgyo-2024-yili-temettu-kararini-acikladi/",
+    "https://paratic.com/hissesi-yuzde-246-yukselen-gyo-sirketi-temettu-dagitacak/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0610621,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ZRGYO",
+   "sektor": null,
+   "baslangic": "2024-05-10",
+   "bitis": "2024-05-10",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Ziraat GYO 2023 kârından brüt 0,0418358 TL temettü kararı",
+   "anlam": "Yönetim kurulu kararı 2023 kârından hisse başına brüt 0,0418358 TL nakit kâr payı dağıtımını içeriyor; ödeme en geç 30 Eylül 2024. Karar gününün 10 Mayıs olduğu otomatik kayıttan alındı, tutar haber özetinden.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "temettu"
+   ],
+   "kaynaklar": [
+    "https://www.ekonomist.com.tr/borsa/ziraat-gyo-zrgyo-temettu-kararini-acikladi-50701",
+    "https://paratic.com/hissesi-yuzde-246-yukselen-gyo-sirketi-temettu-dagitacak/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0418358,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

@@ -363,6 +363,145 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "LIDER",
+   "sektor": null,
+   "baslangic": "2025-10-13",
+   "bitis": "2025-10-13",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "LDR Turizm %400 bedelsiz sermaye artırımına SPK onayı",
+   "anlam": "LDR Turizm'in %400'lük bedelsiz sermaye artırımında hak kullanım başlangıcı 15.10.2025 olarak duyuruldu (100 lot sahibi 500 lota ulaşıyor). Oran haber sitesinden alındı; onay günü kaynaklarda farklı geçiyor.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "kap_otomatik",
+    "sermaye:bedelsiz_onay",
+    "400"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/ldr-turizm-lider-yuzde-400-bedelsiz-icin-tarih-verdi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 400,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "LIDER",
+   "sektor": null,
+   "baslangic": "2025-11-27",
+   "bitis": "2025-11-27",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "LDR Turizm 400 milyon TL'ye kadar pay geri alım programı",
+   "anlam": "Yönetim kurulu 27.11.2025'te bir yıl süreli, en çok 10.000.000 nominal TL pay ve 400.000.000 TL fonlu geri alım programı kararı aldı. 2026 boyunca alımlar sürdü; Eylül 2026 sonunda 16,25 milyon pay (%1,97) geri alınmıştı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim",
+    "400_milyon"
+   ],
+   "kaynaklar": [
+    "https://www.bloomberght.com/borsa/hisse/ldr-turizm-as/kap-haberi/349016",
+    "https://kap.org.tr/tr/Bildirim/1669188"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 400000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 12
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "LIDER",
+   "sektor": null,
+   "baslangic": "2025-03-10",
+   "bitis": "2025-03-10",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "LDR Turizm 2024 kârından beş taksitte nakit temettü",
+   "anlam": "2025 genel kurulu (3 Nisan 2025) beş taksitli dağıtımı onayladı; onaylanan toplam brüt 0,7130120 TL, net 0,6060600 TL pay başına. Sonradan beşinci taksit brüt 0,1426024 TL'den 0,0285204 TL'ye indirildi, bu yüzden nihai toplam daha düşük olabilir.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.45,
+   "etiketler": [
+    "temettu",
+    "taksit",
+    "brut_0.71"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/cebinize-4-kez-para-girecek-lider-temettu-odemesi-onaylandi/",
+    "https://www.borsagundem.com.tr/ldr-turizmde-5-taksit-kar-payi-orani-guncellendi"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.713012,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "LIDER",
+   "sektor": null,
+   "baslangic": "2026-03-12",
+   "bitis": "2026-03-12",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "LDR Turizm 2025 kârından brüt 0,1426 TL pay başı temettü",
+   "anlam": "Genel kurul 8 Nisan 2026'da toplam 117,6 milyon TL brüt (100 milyon TL net) nakit dağıtımı onayladı; pay başına brüt 0,1426024 TL, dört eşit taksitle (Mayıs-Kasım 2026) ödenecek. Taksit tarihleri kaynaklarda farklı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.6,
+   "etiketler": [
+    "temettu",
+    "taksit",
+    "brut_0.14"
+   ],
+   "kaynaklar": [
+    "https://www.borsagundem.com.tr/ldr-turizmin-temettu-dagitimi-genel-kurulda-onaylandi",
+    "https://paratic.com/turizm-sirketi-pay-basina-ne-kadar-temettu-verecek-ldr/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 117600000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": 0.1426024,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

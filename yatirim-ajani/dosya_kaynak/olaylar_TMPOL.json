@@ -66,6 +66,73 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "TMPOL",
+   "sektor": null,
+   "baslangic": "2025-09-01",
+   "bitis": "2025-09-01",
+   "kamuya_acilma": null,
+   "tur": "bedelli",
+   "baslik": "Temapol 300 milyon TL tutarlı tahsisli sermaye artırımı kararı",
+   "anlam": "Yönetim kurulu 1 Eylül 2025'te halka arz edilmeksizin tahsisli olarak 300 milyon TL satış geliri öngören sermaye artırımına karar verdi; SPK'ya başvuru 5 Eylül 2025'te yapıldı. Gelirin yaklaşık %80'inin finansal borç ödemesine, %20'sinin işletme sermayesine ayrılması planlandı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.6,
+   "etiketler": [
+    "tahsisli",
+    "sermaye_artirimi"
+   ],
+   "kaynaklar": [
+    "https://www.borsagundem.com.tr/temapol-polimerden-300-milyon-tl-tutarinda-tahsisli-sermaye-artirimi-karari",
+    "https://www.yatirimx.com.tr/piyasa/tmpol-gucleniyor-300-milyon-tllik-tahsisli-artirim-plani/13059"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 300000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "TMPOL",
+   "sektor": null,
+   "baslangic": "2025-12-10",
+   "bitis": "2025-12-10",
+   "kamuya_acilma": null,
+   "tur": "bedelli",
+   "baslik": "Temapol tahsisli artırımda alıcı dağılımı bildirildi",
+   "anlam": "10 Aralık 2025 tarihli yönetim kurulu güncellemesine göre 300 milyon TL'lik tahsisli artırımın 150 milyon TL'lik kısmı bir portföy yönetim şirketine, 75 milyon TL'lik kısmı ikinci bir yatırımcı grubuna ayrıldı. Kalan kısmın dağılımı özetlerde görülmedi.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "tahsisli",
+    "sermaye_artirimi"
+   ],
+   "kaynaklar": [
+    "https://bigpara.hurriyet.com.tr/haberler/kap-haberleri/tmpol-temapol-polimer-plastik-ve-insaat-sanayi-ticaret-as-sermaye-artirimi-azaltimi-islemlerine-iliskin-bildirim_ID3415068/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 300000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

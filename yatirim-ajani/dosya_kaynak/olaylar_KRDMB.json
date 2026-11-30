@@ -1,0 +1,109 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "KRDMB",
+   "sektor": null,
+   "baslangic": "2026-03-10",
+   "bitis": "2026-03-10",
+   "kamuya_acilma": null,
+   "tur": "bilanco",
+   "baslik": "Kardemir 2025 yılını yaklaşık 1,68 milyar TL net zararla kapattı",
+   "anlam": "KAP'a göre 1.1.2025-31.12.2025 dönemi net dönem zararı 1.679.514.697 TL oldu; satışlar yaklaşık %10 azalıp 66,7 milyar TL'ye indi, brüt kâr ve FAVÖK arttı. Dördüncü çeyrekte yaklaşık 683 milyon TL zarar yazıldı (geçen yıl aynı çeyrekte 154 milyon TL kâr).",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.65,
+   "etiketler": [
+    "bilanco",
+    "net_zarar",
+    "KRDMD_ortak"
+   ],
+   "kaynaklar": [
+    "https://www.cnbce.com/piyasalar/kardemir-krdmd-2025-yili-4-ceyrek-bilancosunu-acikladi-h26501",
+    "https://paratic.com/kardemir-2025te-1-6-milyar-tl-zarar-etti/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": -1679514697,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KRDMB",
+   "sektor": null,
+   "baslangic": "2026-03-13",
+   "bitis": "2026-03-13",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Kardemir 2025 için nakit kâr payı dağıtılmayacak",
+   "anlam": "Yönetim kurulu 2025 kârı için hiçbir pay grubuna nakit temettü dağıtılmaması önerisini KAP'ta açıkladı; öneri 10 Nisan 2026 genel kurulunda görüşüldü. Karar KRDMA, KRDMB ve KRDMD'yi kapsıyor.",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.55,
+   "etiketler": [
+    "temettu",
+    "dagitim_yok"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/?p=430386",
+    "https://paratic.com/kardemir-krdmd-2025-yilina-iliskin-temettu-kararini-acikladi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "KRDMB",
+   "sektor": null,
+   "baslangic": "2026-08-14",
+   "bitis": "2026-08-14",
+   "kamuya_acilma": null,
+   "tur": "bilanco",
+   "baslik": "Kardemir ilk yarıda 5,98 milyar TL net kâr açıkladı",
+   "anlam": "2026 ilk yarı net kârı 5.975.638.665 TL oldu (geçen yıl aynı dönemde 335,8 milyon TL); ikinci çeyrek kârı yaklaşık 5,95 milyar TL ile Matriks beklentisi olan 5,48 milyar TL'nin üzerinde kaldı. Net borç 7,13 milyar TL'den 721 milyon TL'ye düştü.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "bilanco",
+    "net_kar",
+    "KRDMD_ortak"
+   ],
+   "kaynaklar": [
+    "https://www.cnbce.com/borsa/kardemir-bilancosunu-acikladi-598-milyar-tl-net-kar-h35073",
+    "https://www.yatirimx.com.tr/sirket-haberleri/krdmdden-ikinci-ceyrekte-guclu-performans-59-milyar-tl-kr/23549"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": 5975638665,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

@@ -231,6 +231,173 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "BJKAS",
+   "sektor": null,
+   "baslangic": "2024-07-01",
+   "bitis": "2024-07-01",
+   "kamuya_acilma": null,
+   "tur": "bedelli",
+   "baslik": "Beşiktaş Futbol Yatırımları %400 bedelli artırıma SPK onayı aldı",
+   "anlam": "Sermayenin 240 milyon TL'den 1,2 milyar TL'ye (%400) artırılmasına onay çıktı; nakit kısım 960 milyon TL. Bir kaynak onayı 28 Haziran 2024, şirket bildirimi 1 Temmuz 2024 olarak veriyor.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.6,
+   "etiketler": [
+    "bedelli",
+    "spk_onay",
+    "oran_400"
+   ],
+   "kaynaklar": [
+    "https://www.bloomberght.com/spk-iki-sirketin-bedelli-ve-bedelsiz-sermaye-artirimi-basvurusunu-onayladi-2355509"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 960000000,
+    "para_birimi": "TRY",
+    "oran": 400,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "BJKAS",
+   "sektor": null,
+   "baslangic": "2025-04-11",
+   "bitis": "2025-04-11",
+   "kamuya_acilma": null,
+   "tur": "bedelli",
+   "baslik": "Beşiktaş Futbol Yatırımları %400 bedelli artırıma SPK onayı aldı",
+   "anlam": "Sermayenin 1,2 milyar TL'den 6 milyar TL'ye (%400) çıkarılması onaylandı; nakit kısım 4,8 milyar TL. Rota Borsa onayı 10 Nisan 2025 olarak anıyor; rüçhan hakkı 16-30 Nisan 2025.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.55,
+   "etiketler": [
+    "bedelli",
+    "spk_onay",
+    "oran_400"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/?p=305590",
+    "https://www.cnbce.com/spor-ekonomisi/besiktasa-spk-mujdesi-bankalar-birligi-anlasmasindan-cikiliyor-besiktas-borcunu-kapatiyor-mu-besiktas-bankalar-birlisi-anlasmasi-h11502"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 4800000000,
+    "para_birimi": "TRY",
+    "oran": 400,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "BJKAS",
+   "sektor": null,
+   "baslangic": "2026-04-10",
+   "bitis": "2026-04-10",
+   "kamuya_acilma": null,
+   "tur": "is_iliskisi",
+   "baslik": "Beşiktaş Futbol Yatırımları sponsorluk sözleşmesi duyurdu",
+   "anlam": "10 Nisan 2026 tarihli bildirimde sponsorluk sözleşmesi açıklandı; haberlere göre karşı taraf bir beyaz eşya üreticisi.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.5,
+   "etiketler": [
+    "sponsorluk"
+   ],
+   "kaynaklar": [
+    "https://www.cnbce.com/borsa/besiktastan-bjkas-arcelik-ile-sponsorluk-sozlesmesi-h28246"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "BJKAS",
+   "sektor": null,
+   "baslangic": "2026-09-02",
+   "bitis": "2026-09-02",
+   "kamuya_acilma": null,
+   "tur": "pay_satisi",
+   "baslik": "Kulübün BJKAS'taki payı pay satışlarıyla %60,12'ye geriledi",
+   "anlam": "Ağustos-Eylül 2026'daki pay satışları sonrası ana ortak kulübün sermaye payı %60,12'ye indi; 2 Eylül 2026 satışı 1.828.065 adet, 2,18 TL fiyatlı.",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.6,
+   "etiketler": [
+    "pay_satisi",
+    "ortaklik_payi"
+   ],
+   "kaynaklar": [
+    "https://www.foreks.com/haber/detay/6a98474824008d7d4372bbb1/FRKS/tr/besiktas-jimnastik-kulubu-nun-bjkas-sermayesindeki-payi-yapilan-pay-satislari-sonrasinda-6012-ye-indi-02-09-26/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 60.12,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "BJKAS",
+   "sektor": null,
+   "baslangic": "2026-11-16",
+   "bitis": "2026-11-16",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "BJKAS 2025/26 döneminde kâr dağıtımı yapmadı",
+   "anlam": "16 Kasım 2026 tarihli KAP bildirimi 01.06.2025-31.05.2026 dönemi için kâr dağıtımı yapılmayacağını bildiriyor.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "temettu",
+    "dagitim_yok"
+   ],
+   "kaynaklar": [
+    "https://www.bloomberght.com/borsa/hisse/besiktas-futbol/kap-haberi/349675"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

@@ -66,6 +66,71 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ISVEA",
+   "sektor": null,
+   "baslangic": "2026-07-10",
+   "bitis": "2026-07-10",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "İsvea Seramik halka arz sonrası Ana Pazar'da işlem görmeye başladı",
+   "anlam": "ISVEA.E 10 Temmuz 2026'dan itibaren Ana Pazar'da 20,90 TL baz fiyatla işlem görmeye başladı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.55,
+   "etiketler": [
+    "halka_arz",
+    "ilk_islem"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/en/Bildirim/1652264"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ISVEA",
+   "sektor": null,
+   "baslangic": "2026-10-23",
+   "bitis": "2026-10-23",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "İsvea Seramik pay geri alım programı",
+   "anlam": "Özet kaynağa göre 21 milyon adede kadar, azami 215 milyon TL, bir yıl süreli program. Karar tarihi kaynakta tutarsız olduğundan güven düşüktür.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.35,
+   "etiketler": [
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://borsacoo.com/bildirim/101993"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 215000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 12
+   }
   }
  ]
 }

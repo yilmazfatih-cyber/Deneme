@@ -132,6 +132,107 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "EGPRO",
+   "sektor": null,
+   "baslangic": "2025-01-10",
+   "bitis": "2025-01-10",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "Ege Profil yüzde 572,99 bedelsiz sermaye artırımına SPK onayı",
+   "anlam": "SPK bülteni 9 Ocak 2025; sermaye 80.980.793,82 TL'den 545.000.000 TL'ye çıkarıldı, hak kullanımı 14 Ocak 2025'te başladı. Artırımın büyük kısmı enflasyon düzeltme farklarından karşılandı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.65,
+   "etiketler": [
+    "bedelsiz"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/en/api/BildirimPdf/1379352",
+    "https://www.getmidas.com/midasin-kulaklari/ege-profil-ticaret-sanayi-egpro-57299-bedelsiz-sermaye-artirimi-nasil-gerceklesecek-p-81943"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 572.99,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "EGPRO",
+   "sektor": null,
+   "baslangic": "2025-05-20",
+   "bitis": "2025-11-20",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Ege Profil 2024 kârından net 0,425 TL temettü (iki taksit)",
+   "anlam": "2024 kârından hisse başına net 0,425 TL (%15 stopajla brüt yaklaşık 0,50 TL) iki eşit taksitle 20 Mayıs ve 20 Kasım 2025'te ödendi. Brüt değer net tutardan hesaplandı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "temettu",
+    "taksit"
+   ],
+   "kaynaklar": [
+    "https://kap.org.tr/en/api/BildirimPdf/1602105",
+    "https://borsacoo.com/firma/EGPRO/bildirimler?page=2"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.5,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "EGPRO",
+   "sektor": null,
+   "baslangic": "2026-05-06",
+   "bitis": "2026-07-16",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Ege Profil 2025 kârından brüt 1,2844 TL temettü",
+   "anlam": "6 Mayıs 2026 genel kurulunda 2025 kârından hisse başına brüt 1,2844036 TL (net 1,0917430 TL) nakit temettü iki eşit taksitle (14 Mayıs ve 16 Temmuz 2026) ödenmesi kabul edildi.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.65,
+   "etiketler": [
+    "temettu",
+    "taksit"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/ege-profil-egpro-yatirimcilara-iki-taksitle-temettu-odeyecek/",
+    "https://kap.org.tr/tr/api/BildirimPdf/1634995"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 1.2844036,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

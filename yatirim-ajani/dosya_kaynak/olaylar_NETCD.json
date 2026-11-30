@@ -99,6 +99,109 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "NETCD",
+   "sektor": null,
+   "baslangic": "2026-02-05",
+   "bitis": "2026-02-05",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Netcad Yazılım halka arz sonrası Borsa İstanbul'da işlem görmeye başladı",
+   "anlam": "28-30 Ocak 2026 talep toplamasından sonra 46,00 TL fiyatla 40 milyon lot halka arz edilen paylar 5 Şubat 2026'da Ana Pazar'da işlem görmeye başladı (bazı haberlerde ilk tavan günü 6 Şubat). Tutar, lot sayısı ile fiyatın çarpımıdır.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.6,
+   "etiketler": [
+    "halka_arz",
+    "NETCD"
+   ],
+   "kaynaklar": [
+    "https://borsaistanbul.com/duyuru/15352/borsa-istanbulda-gong-netcad-yazilim-icin-caldi",
+    "https://paratic.com/netcad-yazilim-borsaya-girdi-ilk-gun-tavan-oldu/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 1840000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "NETCD",
+   "sektor": null,
+   "baslangic": "2026-04-16",
+   "bitis": "2026-04-16",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Netcad 2025 kârından brüt 4,38 TL pay başı temettü",
+   "anlam": "Yönetim kurulunun temettü önerisi 16 Nisan 2026 genel kurulunda onaylandı; pay başına brüt 4,3795620 TL (net 3,7226277 TL) nakit dağıtıldı, ödemeler 5 Mayıs 2026'da hesaplara geçti.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.7,
+   "etiketler": [
+    "temettu",
+    "brut_4.38"
+   ],
+   "kaynaklar": [
+    "https://www.gzt.com/ekonomi/netcd-temettu-tarihi-ve-miktari-belli-oldu-netcad-yazilim-netcd-temettu-ne-zaman-ne-kadar-odeyecek-16-mart-2026-netcad-yazilim-kap-haberi-4024206",
+    "https://paratic.com/netcad-yazilim-netcd-3-7-2-tl-temettu-verecek/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 4.379562,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "NETCD",
+   "sektor": null,
+   "baslangic": "2026-10-19",
+   "bitis": "2026-10-19",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "Netcad 500 milyon TL bütçeli pay geri alım programı",
+   "anlam": "19 Ekim 2026'da yönetim kurulu, öz kaynaklardan 500.000.000 TL bütçeli, 19 Ekim 2026-19 Ocak 2027 arası üç aylık geri alım programı kararı aldı. 19 Kasım itibarıyla geri alınan paylar sermayenin %0,58'ine ulaştı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim",
+    "500_milyon"
+   ],
+   "kaynaklar": [
+    "https://www.bloomberght.com/borsa/hisse/netcad-yazilim-a/kap-haberi/349726",
+    "https://www.hisse.net/haber/amp/netcad-yazilim-dan-hissedarlara-500-milyon-tl-lik-destek-102925"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 500000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 3
+   }
   }
  ]
 }

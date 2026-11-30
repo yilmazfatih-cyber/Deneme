@@ -1,0 +1,41 @@
+{
+ "not": "ajan araştırması (web arama özetleri)",
+ "olaylar": [
+  {
+   "kapsam": "sirket",
+   "hisse": "ENJSA",
+   "sektor": null,
+   "baslangic": "2026-03-25",
+   "bitis": "2026-03-25",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Enerjisa genel kurulu brüt 5,08 TL nakit temettü onayladı",
+   "anlam": "25 Mart 2026 genel kurulunda 2025 kârından pay başına brüt 5,08 TL (net 4,318 TL) nakit temettü onaylandı; toplam brüt dağıtım yaklaşık 6,0 milyar TL. Hak kullanım 13 Nisan, ödeme 15 Nisan 2026.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.8,
+   "etiketler": [
+    "temettu",
+    "brut_5.08",
+    "genel_kurul"
+   ],
+   "kaynaklar": [
+    "https://www.bloomberght.com/enerjisa-enerji-den-5-08-tl-temettu-karari-3772767",
+    "https://www.dha.com.tr/ekonomi/enerjisa-enerjiden-hisse-basina-5-08-tl-temettu-dagitma-karari-2842646",
+    "https://paratic.com/enjsadan-6-milyar-tlye-yakin-nakit-temettu-karari/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 5999830353,
+    "para_birimi": "TRY",
+    "oran": 508,
+    "pay_basi_tl": 5.08,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  }
+ ]
+}

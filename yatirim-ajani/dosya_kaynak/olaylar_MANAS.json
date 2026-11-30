@@ -66,6 +66,40 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MANAS",
+   "sektor": null,
+   "baslangic": "2026-01-26",
+   "bitis": "2026-01-26",
+   "kamuya_acilma": null,
+   "tur": "bedelli",
+   "baslik": "Manas Enerji %100 bedelli sermaye artırımına SPK onayı",
+   "anlam": "SPK 23 Ocak 2026 bülteninde, 165,528 milyon TL olan sermayenin tamamı nakit karşılığı %100 artırılarak 331,056 milyon TL'ye çıkarılmasını onayladı; şirket 26 Ocak'ta KAP'a bildirdi.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.6,
+   "etiketler": [
+    "bedelli",
+    "spk_onay"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/manas-enerji-manas-yuzde-100-bedelli-icin-spkdan-onay-aldi/",
+    "https://www.cnbce.com/borsa/manas-enerjinin-bedelli-sermaye-artirimina-onay-h6854"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 165528000,
+    "para_birimi": "TRY",
+    "oran": 100,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

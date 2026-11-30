@@ -99,6 +99,75 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MCARD",
+   "sektor": null,
+   "baslangic": "2026-05-13",
+   "bitis": "2026-05-13",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "MCARD brüt 5,3995680 TL nakit temettü (hak kullanım 13 Mayıs)",
+   "anlam": "Arama özetlerine göre şirket 1 TL nominal paya brüt 5,3995680 TL (net 4,5896328 TL) nakit kâr payı dağıttı; hak kullanım tarihi 13 Mayıs 2026. Karar tarihi özetten doğrulanmadı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.6,
+   "etiketler": [
+    "temettu",
+    "brut_5.40"
+   ],
+   "kaynaklar": [
+    "https://www.hisse.net/haber/borsa-sirketinde-temettu-odemesi-tamamlandi-104260",
+    "https://paraajansi.com.tr/halka-arz/2-aylik-halka-arzin-net-45896328-tl-temettu-odemesinde-yeni-aciklama-22226873h"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 5.399568,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MCARD",
+   "sektor": null,
+   "baslangic": "2026-10-23",
+   "bitis": "2026-10-23",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "MCARD ikinci temettü: brüt 2,5711011 TL (hak kullanım 23 Ekim)",
+   "anlam": "Genel kurulda 20 Ekim 2026'da onaylanan dağıtımda 1 TL nominal paya brüt 2,5711011 TL (net 2,1854359 TL) nakit kâr payı ödendi; hak kullanım 23 Ekim, ödeme 26-27 Ekim civarı. Aynı yıl ikinci dağıtımdır.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.6,
+   "etiketler": [
+    "temettu",
+    "brut_2.57",
+    "ara_temettu"
+   ],
+   "kaynaklar": [
+    "https://www.hisse.net/haber/mcard-hissesinde-temettu-mujdesi-hisse-basina-218-tl-odeme-103105",
+    "https://www.borsagundem.com.tr/mcard-temettu-karari-genel-kurulda-onaylandi"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 2.5711011,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

@@ -396,6 +396,143 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "DMRGD",
+   "sektor": null,
+   "baslangic": "2025-08-20",
+   "bitis": "2025-08-20",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "DMR Ünlü Mamüller %700 bedelsiz artırım kararı aldı",
+   "anlam": "20 Ağustos 2025 kararıyla sermaye 185,3 milyon TL'den 1.482,4 milyon TL'ye çıkarılması planlandı; SPK başvurusu 27 Ağustos 2025.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.75,
+   "etiketler": [
+    "bedelsiz",
+    "karar",
+    "oran_700"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/dmr-unlu-mamuller-yuzde-700-bedelsiz-icin-spkya-basvurdu/",
+    "https://www.capital.com.tr/piyasalar/borsa/bir-sirket-daha-bedelsiz-karari-aldi-yuzde-700"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 1297100000,
+    "para_birimi": "TRY",
+    "oran": 700,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "DMRGD",
+   "sektor": null,
+   "baslangic": "2025-12-05",
+   "bitis": "2025-12-05",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "DMR Ünlü Mamüller %700 bedelsiz artırıma SPK onayı",
+   "anlam": "SPK 2025/61 sayılı bültenle (KAP'a göre onay tarihi 4 Aralık 2025) onayladı; hak kullanım 11 Aralık 2025.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.7,
+   "etiketler": [
+    "bedelsiz",
+    "spk_onay",
+    "oran_700"
+   ],
+   "kaynaklar": [
+    "https://www.ekonomist.com.tr/borsa/spk-dan-bedelsiz-onayi-aldi-yuzde-700-68434",
+    "https://www.borsagundem.com.tr/dmr-unlu-mamuller-sermaye-artirimi-baslangic-tarihini-acikladi"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 1297100000,
+    "para_birimi": "TRY",
+    "oran": 700,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "DMRGD",
+   "sektor": null,
+   "baslangic": "2025-10-10",
+   "bitis": "2025-10-10",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "DMR Ünlü Mamüller genel kurulu 2024 kârını dağıtmadı",
+   "anlam": "10 Ekim 2025 genel kurulunda 139,7 milyon TL net dönem kârının dağıtılmayıp geçmiş yıllar kârına aktarılması onaylandı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "temettu",
+    "dagitim_yok"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/dmr-unlu-mamuller-dmrgd-temettu-kararini-paylasti/",
+    "https://www.borsagundem.com.tr/dmr-unlu-mamullerin-kar-payi-karari-genel-kurulda-netlesti"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "DMRGD",
+   "sektor": null,
+   "baslangic": "2026-06-17",
+   "bitis": "2026-06-17",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "DMR Ünlü Mamüller 2025 kârını dağıtmama kararı aldı",
+   "anlam": "17 Haziran 2026 kararıyla 106,6 milyon TL net dönem kârı geçmiş yıllar hesabına aktarıldı; pay başı nakit ve bedelsiz dağıtım 0.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.6,
+   "etiketler": [
+    "temettu",
+    "dagitim_yok"
+   ],
+   "kaynaklar": [
+    "https://www.borsatek.com/dmrgd-2025-kar-dagitimi-yok/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

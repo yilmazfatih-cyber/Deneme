@@ -66,6 +66,76 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "METEN",
+   "sektor": null,
+   "baslangic": "2026-07-28",
+   "bitis": "2026-07-28",
+   "kamuya_acilma": null,
+   "tur": "haber",
+   "baslik": "Metgün Enerji halka arzı sonrası Borsa İstanbul'da işlem görmeye başladı",
+   "anlam": "Yenilenebilir enerji şirketi 20-22 Temmuz 2026 talep toplamasında 20,00 TL fiyatla yaklaşık 2,71 milyar TL büyüklüğünde halka arz yaptı; paylar 28 Temmuz 2026'da Yıldız Pazar'da işlem görmeye başladı. Fon kullanımında depolamalı RES ve GES projeleri öne çıkıyor.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "halka_arz",
+    "METEN",
+    "yildiz_pazar"
+   ],
+   "kaynaklar": [
+    "https://infoyatirim.com/blog/halka-arz/metgun-enerji-meten-halka-arzda-ilk-gun-tavan-yapti",
+    "https://www.politikam.com/metgun-enerji-borsa-istanbulda-islem-gormeye-basladi-meten-hissesi-ilk-islem-gununde-ne-kadar-oldu"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 2710000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "METEN",
+   "sektor": null,
+   "baslangic": "2026-10-02",
+   "bitis": "2026-10-02",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "Metgün Enerji 950 milyon TL'lik pay geri alım programı başlattı",
+   "anlam": "Yönetim kurulu 28.09.2026 tarihli kararla azami 50.000.000 nominal TL paylar için en çok 950.000.000 TL harcanacak, süresi 1 yıl olan geri alım programını 2 Ekim 2026'da duyurdu. Gerekçe olarak pay fiyatının faaliyet performansını yansıtmaması belirtildi; 8-16 Ekim'de alımlar yapıldı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.7,
+   "etiketler": [
+    "kap_otomatik",
+    "geri_alim",
+    "950_milyon"
+   ],
+   "kaynaklar": [
+    "https://www.foreks.com/haber/detay/6ac1e2be95016b5817e64a86/PICNEWS/tr/metgun-enerji-950-milyon-tl-lik-pay-geri-alim-programi-baslatti-04-10-26/",
+    "https://paraajansi.com.tr/sirket-haberleri/bistin-enerji-sirketi-950-milyon-tllik-geri-alim-programi-baslatti-22230409h"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 950000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 12
+   }
   }
  ]
 }

@@ -33,6 +33,40 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "HATSN",
+   "sektor": null,
+   "baslangic": "2025-05-26",
+   "bitis": "2025-05-26",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Hat-San Gemi kâr dağıtımı yapmama kararı",
+   "anlam": "Yönetim kurulu dağıtılabilir kârı olağanüstü yedeklere alarak nakit temettü ödememeyi genel kurula önerdi; öneri genel kurulda kabul edildi. Hangi hesap dönemine ait olduğu kaynaklarda net değil.",
+   "yon": "olumsuz",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.4,
+   "etiketler": [
+    "temettu",
+    "dagitim_yok"
+   ],
+   "kaynaklar": [
+    "https://www.hisse.net/haber/hatsn-icin-temettu-karari-aciklandi-59332",
+    "https://www.yatirimx.com.tr/sirket-haberleri/hat-san-gemi-2025-yili-kar-payi-kararini-acikladi-temettu-odemesi-yapilacak-mi/17961"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

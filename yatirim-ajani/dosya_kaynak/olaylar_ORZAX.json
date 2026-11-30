@@ -66,6 +66,73 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ORZAX",
+   "sektor": null,
+   "baslangic": "2026-09-17",
+   "bitis": "2026-09-17",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "Orzax 1 yıl süreli pay geri alım programı başlattı",
+   "anlam": "Yönetim kurulu 17 Eylül 2026'da genel kurul kararı beklemeden azami 1 yıl süreli geri alım programına karar verdi; başlık özetine göre ilk fon 225 milyon TL. Alımlar 23 Eylül itibarıyla sermayenin yaklaşık %0,18'ine ulaştı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.55,
+   "etiketler": [
+    "geri_alim"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/orzaks-ilactan-225-milyon-tllik-geri-alim-hamlesi/",
+    "https://www.hisse.net/haber/amp/ilac-sirketi-1-yil-boyunca-hisselerini-geri-almak-icin-para-ayirdi-96668"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 225000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 12
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ORZAX",
+   "sektor": null,
+   "baslangic": "2026-10-19",
+   "bitis": "2026-10-19",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "Orzax geri alım limitini 450 milyon TL'ye çıkardı",
+   "anlam": "19 Ekim 2026 tarihli KAP bildirimine göre program revize edilerek azami pay sayısı 5.000.000'e, azami fon tutarı 450 milyon TL'ye yükseltildi. Alımlar yaklaşık 70-78 TL fiyat aralığında yapıldı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.55,
+   "etiketler": [
+    "geri_alim",
+    "limit_artisi"
+   ],
+   "kaynaklar": [
+    "https://www.hisse.net/haber/amp/ilac-sirketi-1-yil-boyunca-hisselerini-geri-almak-icin-para-ayirdi-96668",
+    "https://kap.org.tr/tr/api/BildirimPdf/1667389"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 450000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 12
+   }
   }
  ]
 }

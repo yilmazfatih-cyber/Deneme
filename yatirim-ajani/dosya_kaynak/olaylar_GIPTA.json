@@ -99,6 +99,72 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GIPTA",
+   "sektor": null,
+   "baslangic": "2024-07-03",
+   "bitis": "2024-07-03",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "GIPTA brüt 0,2346608 TL nakit temettü ödedi",
+   "anlam": "Pay başına brüt 0,2346608 TL (net 0,2111947 TL) nakit kâr payı 3 Temmuz 2024'te ödendi.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.6,
+   "etiketler": [
+    "temettu",
+    "brut_0.23"
+   ],
+   "kaynaklar": [
+    "https://www.borsagundem.com.tr/gipta-2024-karindan-temettu-dagitimi-kararini-acikladi"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.2346608,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "GIPTA",
+   "sektor": null,
+   "baslangic": "2025-05-30",
+   "bitis": "2025-05-30",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "GIPTA genel kurulda temettüyü 75 milyon TL'den 140 milyon TL'ye çıkardı",
+   "anlam": "30 Mayıs 2025 genel kurulunda 2024 kârından nakit temettü tutarı oybirliğiyle 75 milyon TL'den 140 milyon TL'ye yükseltildi.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.65,
+   "etiketler": [
+    "temettu",
+    "genel_kurul"
+   ],
+   "kaynaklar": [
+    "https://www.borsagundem.com.tr/gipta-ofis-temettu-tutarini-genel-kurulda-artirdi"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 140000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

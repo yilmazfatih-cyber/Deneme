@@ -33,6 +33,140 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MPARK",
+   "sektor": null,
+   "baslangic": "2025-03-28",
+   "bitis": "2025-03-28",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "MLP Sağlık 2025'te temettü dağıtmama kararı bildirdi",
+   "anlam": "Arama özetine göre 28 Mart 2025 tarihli KAP bildiriminde kâr payı dağıtım kararı açıklandı ve 2025 yılında temettü dağıtılmayacağı belirtildi.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "temettu",
+    "dagitim_yok"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/etiket/mpark-temettu-ne-zaman/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MPARK",
+   "sektor": null,
+   "baslangic": "2026-04-28",
+   "bitis": "2026-04-28",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "MLP Sağlık genel kurulu 2025 kârını nakit dağıtmadı",
+   "anlam": "Özetlere göre 28 Nisan 2026 genel kurulunda 4,34 milyar TL dağıtılabilir kârın nakit kâr payı yerine geçmiş yıl kârlarına aktarılması öngörüldü; 2025 net kârı yaklaşık 6,19 milyar TL olarak anıldı (kaynaklar arasında rakam farkı var).",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "temettu",
+    "dagitim_yok",
+    "genel_kurul"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/etiket/mpark-temettu-tarihi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MPARK",
+   "sektor": null,
+   "baslangic": "2026-05-07",
+   "bitis": "2026-05-07",
+   "kamuya_acilma": null,
+   "tur": "bilanco",
+   "baslik": "MLP Sağlık 2026 ilk çeyrek net kârı beklentinin üzerinde geldi",
+   "anlam": "Özetlere göre 1Ç26 net kâr 1.668 milyon TL ile 1.171 milyon TL'lik konsensüs beklentisinin yaklaşık %42 üzerinde gerçekleşti. Açıklama günü aracı kurum raporunun tarihinden çıkarıldı, doğrulanmadı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.4,
+   "etiketler": [
+    "bilanco",
+    "1Ç26"
+   ],
+   "kaynaklar": [
+    "https://arastirma.isyatirim.com.tr/wp-content/uploads/2026/05/MPARK_1C26_Kar-Analizi_070526.pdf"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": 1668000000,
+    "beklenti": 1171000000,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "MPARK",
+   "sektor": null,
+   "baslangic": "2026-08-06",
+   "bitis": "2026-08-06",
+   "kamuya_acilma": null,
+   "tur": "bilanco",
+   "baslik": "MLP Sağlık 2026 ikinci çeyrek net kârı beklentinin üzerinde geldi",
+   "anlam": "Özetlere göre 2Ç26 net kâr 1,37 milyar TL, medyan beklenti 1,12 milyar TL (yaklaşık %22 üzeri). Aynı açıklamada Macaristan'daki bir tıp merkezi operasyonunun sonlandırıldığı belirtildi. Gün aracı kurum raporunun tarihinden çıkarıldı, doğrulanmadı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.4,
+   "etiketler": [
+    "bilanco",
+    "2Ç26"
+   ],
+   "kaynaklar": [
+    "https://arastirma.isyatirim.com.tr/wp-content/uploads/2026/08/MPARK_2C26_Kar-Analizi_060826.pdf",
+    "https://infoyatirim.com/blog/bilanco-analizleri/mlp-saglik-mpark-2026-ikinci-ceyrek-bilanco-analizi"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": 1370000000,
+    "beklenti": 1120000000,
+    "sure_ay": null
+   }
   }
  ]
 }

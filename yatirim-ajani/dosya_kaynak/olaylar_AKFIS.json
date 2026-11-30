@@ -198,6 +198,106 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "AKFIS",
+   "sektor": null,
+   "baslangic": "2026-05-18",
+   "bitis": "2026-05-18",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "Akfen İnşaat yüzde 500 bedelsiz sermaye artırımı kararı",
+   "anlam": "Yönetim kurulu 18 Mayıs 2026'da 636.584.078 TL sermayenin geçmiş yıl kârlarından yüzde 500 artırılarak 3.819.504.468 TL'ye çıkarılmasına karar verdi ve SPK'ya başvurdu.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.75,
+   "etiketler": [
+    "bedelsiz"
+   ],
+   "kaynaklar": [
+    "https://www.forbes.com.tr/para-yatirim/akfen-insaat-sermayesini-yuzde-500-oraninda-bedelsiz-artirma-karari-aldi",
+    "https://paratic.com/akfen-insaattan-bedelsiz-sermaye-artirimi-karari/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 500,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "AKFIS",
+   "sektor": null,
+   "baslangic": "2026-08-14",
+   "bitis": "2026-08-14",
+   "kamuya_acilma": null,
+   "tur": "bedelsiz",
+   "baslik": "Akfen İnşaat yüzde 500 bedelsize SPK onayı",
+   "anlam": "SPK onayı 13 Ağustos 2026 tarihli bülten olarak aktarılıyor (otomatik kayıt 14 Ağustos); hak kullanımı 18 Ağustos, ödeme 20 Ağustos 2026. Önceki kapanış 91,05 TL, teorik fiyat 15,175 TL.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.65,
+   "etiketler": [
+    "bedelsiz",
+    "spk_onay"
+   ],
+   "kaynaklar": [
+    "https://www.cnbce.com/borsa/akfisin-yuzde-500-oranindaki-bedelsiz-sermaye-artirimi-tescil-edildi-h35477",
+    "https://www.getmidas.com/midasin-kulaklari/akfen-insaat-akfis-500-bedelsiz-sermaye-artirimi-nasil-gerceklesecek-p-696676"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": 500,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "AKFIS",
+   "sektor": null,
+   "baslangic": "2026-04-13",
+   "bitis": "2026-04-13",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Akfen İnşaat 2025 için kâr dağıtılmaması önerisi",
+   "anlam": "2025 olağan genel kurulunda (6 Mayıs 2026) kâr dağıtılmaması kabul edildi; nakit ve bedelsiz temettü yok. 13 Nisan tarihli kayıt otomatik kaynaktan; içeriği doğrulanamadı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.4,
+   "etiketler": [
+    "temettu_yok"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/?p=434474",
+    "https://kap.org.tr/tr/api/BildirimPdf/1655216"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": 0.0,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

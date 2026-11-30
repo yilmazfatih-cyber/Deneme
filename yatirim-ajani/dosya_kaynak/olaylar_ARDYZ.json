@@ -99,6 +99,107 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ARDYZ",
+   "sektor": null,
+   "baslangic": "2024-02-15",
+   "bitis": "2024-02-15",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "ARD Grup Bilişim 2023-24 pay geri alım programı sona erdi",
+   "anlam": "Program 15 Şubat 2023'te onaylanmış, bir yıl sonra bitmiştir. Dönem içinde 270.000 pay ortalama 7,314 TL'den alınmış, toplam maliyet 1.974.713 TL olmuştur.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.55,
+   "etiketler": [
+    "geri_alim",
+    "program_sonu"
+   ],
+   "kaynaklar": [
+    "https://rotaborsa.com/etiket/ardyz-hisse-geri-alim/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 1974713,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": 12
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ARDYZ",
+   "sektor": null,
+   "baslangic": "2025-09-16",
+   "bitis": "2025-09-16",
+   "kamuya_acilma": null,
+   "tur": "birlesme_devralma",
+   "baslik": "ARD Grup Bilişim İntron Bilişim'i devralma yoluyla birleşme: sermaye artışı tutarı",
+   "anlam": "Birleşme kapsamında İntron paylarının 1 TL nominaline karşılık 8,12969 ARD payı verilecek. Sermaye artışı 162.593.857 TL olup sermaye yaklaşık %95,64 artarak 332,6 milyon TL'ye çıkıyor.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.5,
+   "etiketler": [
+    "birlesme",
+    "intron",
+    "sermaye_artisi"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/ard-bilisim-ardyz-intron-ile-birlesmek-icin-spkya-basvurdu/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 162593857,
+    "para_birimi": "TRY",
+    "oran": 95.64,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "ARDYZ",
+   "sektor": null,
+   "baslangic": "2025-12-28",
+   "bitis": "2025-12-28",
+   "kamuya_acilma": null,
+   "tur": "birlesme_devralma",
+   "baslik": "ARD Grup Bilişim olağanüstü genel kurulu İntron birleşmesini onayladı",
+   "anlam": "28 Aralık 2025 olağanüstü genel kurulda birleşme ve tahsisli sermaye artırımı onaylandı; karar 30 Aralık'ta tescil edildi. Yeni paylar 9 Ocak 2026'da dağıtıldı.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.6,
+   "etiketler": [
+    "birlesme",
+    "intron",
+    "genel_kurul"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/ard-bilisim-ardyz-intron-ile-birlesmek-icin-spkya-basvurdu/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }

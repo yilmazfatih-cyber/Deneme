@@ -297,6 +297,138 @@
     "beklenti": null,
     "sure_ay": null
    }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "BALSU",
+   "sektor": null,
+   "baslangic": "2025-08-14",
+   "bitis": "2025-08-14",
+   "kamuya_acilma": null,
+   "tur": "birlesme_devralma",
+   "baslik": "SPK, Balsu Gıda'nın Balsu Nuts ile birleşmesini onayladı",
+   "anlam": "%100 bağlı ortaklık Balsu Nuts Kuruyemiş kolaylaştırılmış usulle devralındı; SPK onayı 14 Ağustos 2025 tarihli 45/1459 sayılı kararla verildi.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.6,
+   "etiketler": [
+    "birlesme",
+    "kolaylastirilmis_usul"
+   ],
+   "kaynaklar": [
+    "https://www.garantibbva.com.tr/content/dam/public-website/pdf/yatirim/halka-arz/balsu-gida.pdf",
+    "https://paratic.com/balsu-gidadan-balsu-yatirimcilara-temettu-mujdesi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "BALSU",
+   "sektor": null,
+   "baslangic": "2025-09-11",
+   "bitis": "2025-09-11",
+   "kamuya_acilma": null,
+   "tur": "temettu",
+   "baslik": "Balsu Gıda brüt 0,1763 TL pay başı temettü",
+   "anlam": "2024-2025 dönemi için brüt 0,1762589 TL (net 0,14982 TL) pay başı, toplam brüt 196 milyon TL kâr payı; ödeme Kasım 2025'te.",
+   "yon": "olumlu",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "temettu"
+   ],
+   "kaynaklar": [
+    "https://paratic.com/balsu-gidadan-balsu-yatirimcilara-temettu-mujdesi/"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 196000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": 0.1762589,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "BALSU",
+   "sektor": null,
+   "baslangic": "2026-06-25",
+   "bitis": "2026-06-25",
+   "kamuya_acilma": null,
+   "tur": "geri_alim",
+   "baslik": "Balsu Gıda geri alım programı sona erdi",
+   "anlam": "Program 25 Haziran 2026'da sonlandı; yaklaşık 3,23 milyon pay ortalama 15,92 TL'den alındı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "hayir",
+   "guven": 0.55,
+   "etiketler": [
+    "geri_alim",
+    "program_sonu"
+   ],
+   "kaynaklar": [
+    "https://borsacoo.com/firma/BALSU/bildirimler"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": null,
+    "para_birimi": null,
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
+  },
+  {
+   "kapsam": "sirket",
+   "hisse": "BALSU",
+   "sektor": null,
+   "baslangic": "2026-07-01",
+   "bitis": "2026-07-01",
+   "kamuya_acilma": null,
+   "tur": "bedelli",
+   "baslik": "Balsu Gıda tahsisli sermaye artırımı: 4,64 milyar TL hasılat",
+   "anlam": "BG Holding'e tahsisli pay satışıyla 4,64 milyar TL hasılat öngörülüyor; SPK başvurusu 7 Temmuz 2026'da yapıldı, onay bilgisi bulunamadı.",
+   "yon": "notr",
+   "yatirimci_tepkisi": "belirsiz",
+   "tepki_aciklama": "",
+   "onden_gorulebilir": "kismen",
+   "guven": 0.5,
+   "etiketler": [
+    "tahsisli",
+    "sermaye_artirimi"
+   ],
+   "kaynaklar": [
+    "https://www.borsagundem.com.tr/balsu-gidadan-464-milyar-tllik-tahsisli-sermaye-artirimi-karari"
+   ],
+   "kaynak_tipi": "metin",
+   "hane": {
+    "tutar": 4640000000,
+    "para_birimi": "TRY",
+    "oran": null,
+    "pay_basi_tl": null,
+    "net_kar": null,
+    "beklenti": null,
+    "sure_ay": null
+   }
   }
  ]
 }
