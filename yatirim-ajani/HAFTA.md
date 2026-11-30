@@ -43,6 +43,20 @@ Kullanıcı: "kendini KCHOL ve AHGAZ gibi büyük firmalarla kısıtlama; riski 
 - **Kanıt (Eyl 2024–Kas 2026, 30 bp maliyet):** "zirveye yakın küçükler" yıllık %28,6, en büyük düşüş −%37,9; BIST 100 eşit ağırlık
   yıllık %10,0, düşüş −%30,1. Hisse kısmının %20'si küçüklere: yıllık %13,6, düşüş −%31,5. Geçmiş sonuç geleceği garanti etmez.
 
+## 1c. Tam yatırım (kullanıcı talimatı, 30 Kasım 2026)
+
+Kullanıcı: "biraz daha risk al, tüm parayı hisselere dağıt, en az 20 farklı hissede paran olsun."
+
+- **Hedef:** nakit ≈ %0; en az 20 hisse. Yeni pozisyon başına ≈ %4 (≈41.000 TL). Bu bölüm, bölüm 1b'deki %20 kol sınırının ve
+  %2,5 pozisyon sınırının yerine geçer; büyük hisselerdeki %10 tavanı sürer.
+- **Seçim:** yarısı BIST 100 içinden (60 gün hacim ≥ 50 mn TL), yarısı BIST 100 dışından (≥ 20 mn TL); her grupta 52 hafta zirvesine
+  en yakın beşte bir, kaçınma süzgeci (1b), son bir ayda sermaye artırımı bildirimi olan ve son iki haftada zarar-kesle satılan alınmaz.
+- **Satıştan gelen nakit** ertesi alım penceresinde aynı kuralla yeni bir hisseye gider; hisse sayısı 20'nin altına inmez.
+- **Risk:** zarar-kes BIST 100 içi −%7, dışı −%12; kâr-al +%8'de yarısı; zirveden −%15. Günlük −%2 kuralı (yeni alım yok) sürer.
+  Hesap başlangıca göre −%10'a inerse (900.000 TL) yeni alım durur ve kullanıcıya sorulur.
+- **Uyarı:** piyasa Mayıs 2026'dan beri ayıda; tam yatırım, endeks düşerse hesabın da yaklaşık aynı oranda düşmesi demektir
+  (şimdiye kadarki endeks üstü farkın çoğu nakitten geliyordu).
+
 ## 2. Bot takvimi (Claude Code zamanlanmış görevleri, hafta içi, Europe/Istanbul)
 
 | Saat  | Çalışma     | Ne yapar                                                                                             |
