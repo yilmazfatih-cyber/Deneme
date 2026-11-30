@@ -100,11 +100,20 @@ def test_unmask_unknown_mapping():
 
 
 def test_purge_expired():
+    """Süresi dolan eşleme imha edilir; geriye kişisel veri içermeyen imha kaydı kalır."""
+    from aiplatform.kvkk.mask import MappingExpired
+
     r = mask(f"TCKN {TCKN}")
     with session_scope() as s:
-        s.get(MaskMapping, r.mapping_id).created_at = utcnow() - timedelta(days=400)
+        s.get(MaskMapping, r.mapping_id).expires_at = utcnow() - timedelta(seconds=1)
     assert purge_expired() == 1
-    assert load_mapping(r.mapping_id) is None
+    with pytest.raises(MappingExpired):
+        load_mapping(r.mapping_id)
+    with session_scope() as s:
+        row = s.get(MaskMapping, r.mapping_id)
+        assert (
+            row.destroyed_at is not None and row.mapping_json == "" and TCKN not in (row.entity_counts or "")
+        )
 
 
 def test_scan_api_and_entities_filter():

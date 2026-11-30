@@ -9,6 +9,7 @@ Statik yönetim arayüzü: aiplatform/web/ → "/"
 
 from __future__ import annotations
 
+import asyncio
 import importlib
 import logging
 import os
@@ -70,8 +71,26 @@ async def lifespan(app: FastAPI):
             threading.Thread(target=warm_up_ner, name="aip-ner-warmup", daemon=True).start()
         except Exception as e:  # noqa: BLE001
             log.warning("NER ısınması başlatılamadı: %s", e)
+    sweeper = asyncio.create_task(_mask_sweeper(settings.mask_sweep_seconds))
     log.info("aiplatform %s rolünde %s:%s", settings.role, settings.host, settings.port)
-    yield
+    try:
+        yield
+    finally:
+        sweeper.cancel()
+
+
+async def _mask_sweeper(interval: int) -> None:
+    """Süresi dolan maskeleme eşlemelerini düzenli imha eder (geri açmaya gelmeyenler de süresinde yok olur)."""
+    from ..kvkk.mask import destroy_expired
+
+    while True:
+        try:
+            n = await asyncio.to_thread(destroy_expired)
+            if n:
+                log.info("KVKK süpürücü: %d eşleme imha edildi", n)
+        except Exception as e:  # noqa: BLE001 — süpürücü platformu düşürmemeli
+            log.warning("KVKK süpürücü çalışmadı: %s", e)
+        await asyncio.sleep(interval)
 
 
 def create_app() -> FastAPI:
