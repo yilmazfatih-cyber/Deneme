@@ -840,6 +840,20 @@ def _kisa_ad(ders_basligi: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", kucuk(ders_basligi).translate(_ASCII)).strip("-")
 
 
+def _duzeyli_devam(satirlar: list[_Satir], k: int, s: _Satir, n: int) -> bool:
+    """``satirlar[k]`` başlığı (``s``) düzeyle bitiren devam satırı mı ("ALMANCA - 1", "- 1")? Öncül, seçenek, soru
+    başı ve başka başlık değildir; başlığa en çok iki satır eklenir (``n``: başlığın ``satirlar[k]``'den önceki satır
+    sayısı)."""
+    if n >= 3 or k >= len(satirlar):
+        return False
+    t = satirlar[k]
+    if (t.sayfa, t.sutun) != (s.sayfa, s.sutun) or not (_buyuk_harfli(t.metin) or _YALNIZ_SEVIYE.match(t.metin)):
+        return False
+    if any(r.match(t.metin) for r in (_SORU_BASI, _DERS_BASLIGI, _CEVAP_SATIRI, _SECENEK, _ONCUL, _ISARET)):
+        return False
+    return bool(_SEVIYE.search(t.metin))
+
+
 def _ders_basligi(satirlar: list[_Satir], i: int) -> tuple[str, str, int] | None:
     """``satirlar[i]`` bir ders başlığıysa ``(kod, başlık, kullanılan satır sayısı)``.
 
@@ -849,7 +863,8 @@ def _ders_basligi(satirlar: list[_Satir], i: int) -> tuple[str, str, int] | None
     SORULARI … CEVAPLAYINIZ.") eklenmez: düzeyi okunamamış başlık onu yutunca ders adı bozuluyor, sorular parçasız
     kalıyordu. Seçenek ("C) 10 - 12", "B) I VE II"), öncül ("II. AYDIN", "III. 10 - 12") ve tek başına madde işareti
     ("III.") da eklenmez: düzeyleri ders düzeyi sanılır, başlık içeriği yutardı. Roma rakamıyla başlayıp sözcükle süren
-    ve düzeyle biten satır ("(183) SEÇMELİ" + "II. YABANCI DİL ALMANCA - 1") adın devamıdır, eklenir.
+    ve düzeyle biten satır ("(183) SEÇMELİ" + "II. YABANCI DİL ALMANCA - 1") adın devamıdır, eklenir; düzey sonraki
+    satırdaysa da ("II. YABANCI DİL" + "ALMANCA - 1", "II. YABANCI DİL ALMANCA" + "- 1").
     """
     s = satirlar[i]
     m = _DERS_BASLIGI.match(s.metin)
@@ -868,7 +883,10 @@ def _ders_basligi(satirlar: list[_Satir], i: int) -> tuple[str, str, int] | None
         if _GRUP_YONERGESI.match(kucuk(t.metin)) or _SECENEK.match(t.metin):
             break
         oncul = _ONCUL.match(t.metin)
-        if oncul and not (_SEVIYE.search(t.metin) and re.match(r"\s*[^\W\d_]{2,}", t.metin[oncul.end() :])):
+        if oncul and not (
+            re.match(r"\s*[^\W\d_]{2,}", t.metin[oncul.end() :])
+            and (_SEVIYE.search(t.metin) or _duzeyli_devam(satirlar, i + n + 1, s, n + 1))
+        ):
             break
         if _ISARET.match(t.metin):
             break

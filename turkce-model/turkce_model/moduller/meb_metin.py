@@ -53,6 +53,8 @@ _SECENEK_IZI = re.compile(r"(?<!\S)[A-E]\)")  # soru metninde kalmış seçenek 
 _CIFT = re.compile(r"(\d{1,2})\s*[.)\-:]?\s*([A-Ea-e]|[İi]PTAL|[İi]ptal)(?=\s|$)")
 _YALNIZ_RAKAM = re.compile(r"^\d{1,3}$")
 _PARANTEZLI_SORU_BASI = re.compile(r"^(\d{1,2})\)(?:\s+(.*))?$")  # fotoğraftaki "7) …" (kitapçıkta "7. …")
+# Sayfa başlığının düzeyi ("MATEMATİK - 1", "FELSEFE - II"); "COVID-19", "F-16" düzey değildir.
+_DUZEYLI_BASLIK = re.compile(rf"-\s*(?:[1-9]|1[0-2]|{meb._ROMA_DUZEYI})$")
 
 
 def _anahtar_ac(satir: str) -> list[str]:
@@ -361,6 +363,10 @@ def metinden_ayrik(sayfalar: Iterable[str]) -> tuple[list, list, meb._Belge, dic
             {(meb._DERS_BASLIGI.match(satirlar[b].strip()).group(1), _ust_bilgi_anahtari(satirlar[j]))
              for j, b in devam.items()}
         )
+    # Aynı satır birden çok dersin başlığının altında okunuyorsa da üst bilgidir: taşan içerik derse özgüdür.
+    ust_bilgi_kodlari: dict[str, set[str]] = {}
+    for (kod, anahtar) in basliga_bitisik:
+        ust_bilgi_kodlari.setdefault(anahtar, set()).add(kod)
     bosluklu = any(
         b - a > 1 for satirlar in ham_sayfalar for a, b in pairwise([i for i, s in enumerate(satirlar) if s.strip()])
     )
@@ -444,8 +450,15 @@ def metinden_ayrik(sayfalar: Iterable[str]) -> tuple[list, list, meb._Belge, dic
                         t = satirlar[j].strip()
                         # Ders adına benzeyen içerik ("TARİH KONULARI") başlığın yinelenen devamıyla sayılıp atılmaz.
                         n = basliga_bitisik[(son_kod, _ust_bilgi_anahtari(t))]
-                        ust_bilgi = n >= 2 and 2 * n >= baslikli_sayfa[son_kod] - 1 and _devam_anahtari(t) not in son_ad
-                        if not (ust_bilgi and _kenar_adayi_mi(t)):
+                        ust_bilgi = (
+                            (n >= 2 and 2 * n >= baslikli_sayfa[son_kod] - 1)
+                            or len(ust_bilgi_kodlari.get(_ust_bilgi_anahtari(t), ())) >= 2
+                        ) and _devam_anahtari(t) not in son_ad
+                        # Öncül ("III. TBMM - 1") başlığa katılsa da taşan sorunun parçasıdır, atılmaz. Dersin en az
+                        # üç sayfasında ya da birden çok dersin başlığı altında yinelenirse üst bilgidir ("II. DÖNEM
+                        # 2025-26").
+                        tek_derste = len(ust_bilgi_kodlari.get(_ust_bilgi_anahtari(t), ())) < 2
+                        if not (ust_bilgi and _kenar_adayi_mi(t)) or (meb._ONCUL.match(t) and n < 3 and tek_derste):
                             break
                         atla.append(j)
                     atlanacak.update(atla)
@@ -522,6 +535,12 @@ def metinden_ayrik(sayfalar: Iterable[str]) -> tuple[list, list, meb._Belge, dic
     for no in parcalar:  # birleştirilen satırlar belgeden de düşer
         parcalar[no] = [p for s in soru_satirlari + anahtar_satirlari if s.sayfa == no for p in s.parcalar]
     bolumler = meb._sorulari_topla(soru_satirlari, meb._soru_x_konumlari(soru_satirlari))
+    # Sayfanın sonunda kalan (altında soru olmayan) başlık, sonraki sayfada aynı kodla yinelenince dersin adı ondan
+    # alınır: yinelenen başlığın düzeyi okunamamış olabilir ("ALMANCA - 1" yerine "ALMANCA").
+    for onceki, sonraki in pairwise(bolumler):
+        if (onceki.kod == sonraki.kod and not onceki.sorular and meb._SEVIYE.search(onceki.baslik)
+                and not meb._SEVIYE.search(sonraki.baslik)):
+            sonraki.baslik = onceki.baslik
     # Seçenekleri aşağıda silinse de gerçek ders: meb.pdf_ayristir bütün soruları belirsiz dersi "ders değil" diye
     # atmasın, sorularını elenmiş saysın ("0 ders" ve "soruları bulunamayan dersler" uyarısı yanlış olurdu).
     secenekli = [b for b in bolumler if any(len(s.secenekler) >= 2 for s in b.sorular)]
@@ -706,7 +725,9 @@ def _ilk_soru_basi(satirlar: list[str]) -> int:
                 # Büyük harfli satırdan sonra kök küçük harfle sürüyorsa o satır da köktür ("ATATÜRK İLKELERİ" + "ile
                 # ilgili …"), başlık değil.
                 onceki = [k for k in range(son_kalinti + 1, j) if satirlar[k].strip() not in ("", GORSEL_ISARETI)]
-                if onceki and satirlar[j].strip()[:1].islower() and meb._buyuk_harfli(satirlar[onceki[-1]].strip()):
+                ust = satirlar[onceki[-1]].strip() if onceki else ""
+                # Düzeyli satır ("MATEMATİK - 1") sayfa başlığıdır; küçük harfle başlayan kök ("f(x) = …") ona eklenmez.
+                if ust and satirlar[j].strip()[:1].islower() and meb._buyuk_harfli(ust) and not _DUZEYLI_BASLIK.search(ust):
                     j = onceki[-1]
                 return j
             return i if kalinti or baslik else 0

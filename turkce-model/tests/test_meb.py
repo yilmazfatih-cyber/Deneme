@@ -971,26 +971,73 @@ def test_D3_tur8_ders_basligi_roma_rakamiyla_suren_ad(metinler, beklenen):  # 8.
     assert meb._ders_basligi(_satirlar(*metinler), 0) == beklenen
 
 
-def _yabanci_dil_kitapcigi(yol: Path) -> Path:
-    """İki soru sayfası: Tarih dersi ve iki satıra sarılmış başlıklı yabancı dil dersi."""
+def _yabanci_dil_kitapcigi(
+    yol: Path, baslik: tuple[str, ...] = ("(183) SEÇMELİ", "II. YABANCI DİL ALMANCA – 1")
+) -> Path:
+    """İki soru sayfası: Tarih dersi ve satırlara sarılmış başlıklı (``baslik``) yabancı dil dersi."""
 
     def tarih(s) -> None:
         _s(s, S1, 60, "(111) TARİH – 1", 8.5)
         _soru_ciz(s, S1, 85, 1, ["Hangisi bir gezegendir?"], ["Mars", "Ay", "Güneş", "Sirius"])
 
     def yabanci(s) -> None:
-        _s(s, S1, 60, "(183) SEÇMELİ", 8.5)
-        _s(s, S1, 71, "II. YABANCI DİL ALMANCA – 1", 8.5)
-        y = _soru_ciz(s, S1, 96, 1, ["Welches Wort passt?"], ["Haus", "Baum", "Hund", "Katze"])
+        for k, satir in enumerate(baslik):
+            _s(s, S1, 60 + 11 * k, satir, 8.5)
+        y = _soru_ciz(s, S1, 74 + 11 * len(baslik), 1, ["Welches Wort passt?"], ["Haus", "Baum", "Hund", "Katze"])
         _soru_ciz(s, S1, y, 2, ["Was ist richtig?"], ["Ich bin", "Du bist", "Er ist", "Wir sind"])
 
-    anahtar = [("(111) TARİH – 1", "A"), ("(183) SEÇMELİ II. YABANCI DİL ALMANCA – 1", "BC")]
+    anahtar = [("(111) TARİH – 1", "A"), (" ".join(baslik), "BC")]
     return _kitapcik(yol, [tarih, yabanci], anahtar)
 
 
 @pdf_gerekli
 def test_D3_tur8_pdf_roma_rakamiyla_suren_yabanci_dil_basligi_elenir(tmp_path):  # 8. tur D3
     sorular, rapor, _ = _ayir(_yabanci_dil_kitapcigi(tmp_path / "yabanci.pdf"))
+    assert list(sorular) == ["111:tarih-1:1"] and rapor["elenen"] == {"yabanci_dil": 2}, rapor
+
+
+# ---- 9. tur D3b: üç satıra sarılmış yabancı dil başlığı --------------------------------------------------------------
+# 7. turdan beri öncüle benzeyen satır başlığa ancak kendisi düzeyle bitiyorsa katılıyordu: düzey üçüncü satıra
+# sarılınca ("(183) SEÇMELİ" + "II. YABANCI DİL" + "ALMANCA - 1") başlık "Seçmeli"de kesiliyor, Almanca sorular Türkçe
+# veride kalıyordu (OCR yolu: test_meb_metin.py). Sözcükle süren satır, sonraki satır başlığı düzeyle bitiriyorsa da
+# katılır; sonraki satır seçenek, öncül ya da tek başına işaretse katılmaz.
+
+T9_DURDURANLAR = {"secenek": "C) 10 - 12", "roma-secenek": "B) I VE II", "sayisal-oncul": "III. 10 - 12",
+                  "sayisal-oncul-II": "II. 1 - 2", "tek-basina-isaret": "III."}
+
+
+@pytest.mark.parametrize(
+    ("metinler", "beklenen"),
+    [
+        pytest.param(("(183) SEÇMELİ", "II. YABANCI DİL", "ALMANCA - 1"),
+                     ("183", "SEÇMELİ II. YABANCI DİL ALMANCA - 1", 3), id="D3b-tur9-dil-adi-ucuncu-satirda"),
+        pytest.param(("(183) SEÇMELİ", "II. YABANCI DİL ALMANCA", "- 1"),
+                     ("183", "SEÇMELİ II. YABANCI DİL ALMANCA - 1", 3), id="D3b-tur9-duzey-ucuncu-satirda"),
+        pytest.param(("(183) SEÇMELİ", "I. YABANCI DİL", "İNGİLİZCE - II"),
+                     ("183", "SEÇMELİ I. YABANCI DİL İNGİLİZCE - II", 3), id="D3b-tur9-roma-duzey"),
+        # Karşı durum: 8. turun durdurucu satırları başlığı yine keser; sözcüklü öncülden ("II. AYDIN") sonra gelince de
+        # (sonraki satır başlığı bitirmez) ve ardından düzeyle biten satır gelse de.
+        pytest.param(("(111) TARİH", "II. AYDIN"), ("111", "TARİH", 1), id="D3b-tur9-karsi-durum-duzeysiz-oncul"),
+        *(pytest.param(("(111) TARİH", "II. AYDIN", satir), ("111", "TARİH", 1), id=f"D3b-tur9-karsi-durum-oncul-{ad}")
+          for ad, satir in T9_DURDURANLAR.items()),
+        *(pytest.param(("(111) TARİH", satir, "ALMANCA - 1"), ("111", "TARİH", 1), id=f"D3b-tur9-karsi-durum-{ad}")
+          for ad, satir in T9_DURDURANLAR.items()),
+    ],
+)
+def test_D3b_tur9_ders_basligi_ucuncu_satirda_biten_ad(metinler, beklenen):  # 9. tur D3b
+    assert meb._ders_basligi(_satirlar(*metinler), 0) == beklenen
+
+
+@pdf_gerekli
+@pytest.mark.parametrize(
+    "baslik",
+    [
+        pytest.param(("(183) SEÇMELİ", "II. YABANCI DİL", "ALMANCA – 1"), id="D3b-tur9-dil-adi-ucuncu-satirda"),
+        pytest.param(("(183) SEÇMELİ", "II. YABANCI DİL ALMANCA", "– 1"), id="D3b-tur9-duzey-ucuncu-satirda"),
+    ],
+)
+def test_D3b_tur9_pdf_uc_satira_sarili_yabanci_dil_basligi_elenir(tmp_path, baslik):  # 9. tur D3b
+    sorular, rapor, _ = _ayir(_yabanci_dil_kitapcigi(tmp_path / "yabanci.pdf", baslik))
     assert list(sorular) == ["111:tarih-1:1"] and rapor["elenen"] == {"yabanci_dil": 2}, rapor
 
 

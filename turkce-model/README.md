@@ -562,10 +562,11 @@ python -m turkce_model ocr kitap.pdf           # herhangi bir PDF ya da görünt
     beşte birine, kısa adda ikiye kadar), başka satır bölmesi ya da tek satırda okunmuş sarılı başlık. I/İ gibi harf
     işareti, boşluk ve noktalama farkı hiç sayılmaz. İlk satırı farklı başlıktan sonra sorular 1'den başlıyorsa başlık
     yeni bir dersindir ("(111) TARİH - 1" ardından "(111) TARİH - 2"). Adı tamamlayan devam satırları da atılır.
-    Başlığın altında, dersin başlıklı sayfalarının yaklaşık yarısında (en az iki sayfada) yinelenen satır üst bilgidir,
-    o da atılır ("A KİTAPÇIĞI"; I/İ ve rakam farkı sayılmaz). Sayfaya taşan seçenek, öncül, yönerge ve parça atılmaz.
-    Taşan büyük harfli satır ("MS 1071") da kalır; dersin sayfalarının yaklaşık yarısında aynı okunursa (kısa derste
-    iki sayfada: "MS 1071", "MS 1453") üst bilgi sanılıp atılır.
+    Başlığın altında, dersin başlıklı sayfalarının yaklaşık yarısında (en az iki sayfada) ya da birden çok dersin
+    başlığı altında yinelenen satır üst bilgidir, o da atılır ("A KİTAPÇIĞI"; I/İ ve rakam farkı sayılmaz). Sayfaya
+    taşan seçenek, öncül, yönerge ve parça atılmaz. Taşan büyük harfli satır ("MS 1071") da kalır; dersin sayfalarının
+    yaklaşık yarısında aynı okunursa (kısa derste iki sayfada: "MS 1071", "MS 1453") ya da başka bir dersin başlığı
+    altında da okunursa üst bilgi sanılıp atılır.
   - Rakamla başlayan devam satırları ("2. Dünya Savaşı'ndan…") soru başı sanılmasın diye her derste en tutarlı soru
     dizisi seçilir. Hangi satırın soru başı olduğu ayırt edilemezse komşu sorular elenir.
   - Testin sonundaki kapanış satırı ("TEST BİTTİ.", "Lütfen cevaplarınızı kontrol ediniz.", "Sınav bitti, başarılar
@@ -585,10 +586,10 @@ python -m turkce_model ocr kitap.pdf           # herhangi bir PDF ya da görünt
   ya da önceki sorunun seçenekleri varsa bu satırlar okunmaz; seçeneklerden sonra başlayan soru ("8. …" ya da
   "8) …") son seçeneğe eklenmez. Önceki sorunun seçeneklerinden sonra numarasız kök ve "1) …", "2) …" öncülleri
   gelirse soru kökle başlar; aradaki büyük harfli sayfa başlığı ve sayfa numarası okunmaz. Kök küçük harfle
-  sürüyorsa önündeki büyük harfli satır da köktür ("ATATÜRK İLKELERİ" + "ile ilgili …"). Doğru cevap bilinmediği
-  için yalnız modelin seçimini gösterir. Fotoğraf model yüklenmeden önce okunur; `--adet` yok sayılır. Fotoğrafta
-  birden çok soru varsa (iki "A)" satırı) ya da OCR çıktısı `en_fazla_token`'da kesildiyse komut durur ve fotoğrafı
-  tek soruyu içerecek biçimde kırpmanı söyler.
+  sürüyorsa önündeki büyük harfli satır da köktür ("ATATÜRK İLKELERİ" + "ile ilgili …"); düzeyle biten satır
+  ("MATEMATİK - 1") ise sayfa başlığıdır, okunmaz. Doğru cevap bilinmediği için yalnız modelin seçimini gösterir.
+  Fotoğraf model yüklenmeden önce okunur; `--adet` yok sayılır. Fotoğrafta birden çok soru varsa (iki "A)" satırı) ya
+  da OCR çıktısı `en_fazla_token`'da kesildiyse komut durur ve fotoğrafı tek soruyu içerecek biçimde kırpmanı söyler.
 - **`ocr`** bir PDF'i ya da görüntüyü (`.png`, `.jpg`, `.jpeg`, `.webp`; `.bmp` ve `.gif` gönderilmeden önce PNG'ye
   çevrilir) metne çevirip `veri/ocr/<ad>.txt`'ye yazar (`--cikti` ile başka bir klasöre). Aynı adlı girdiler ayrı
   dosyalara yazılır (`IMG_0001.txt`, `IMG_0001-2.txt`). Çıktı `en_fazla_token`'da kesilirse komut bunu söyler;

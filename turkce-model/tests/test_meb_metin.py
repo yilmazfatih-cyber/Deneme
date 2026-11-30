@@ -3,7 +3,8 @@
 Her sınamanın adında, parametre kimliğinde ya da yorumunda bulgu numarası geçer (F1 …, B1, G1 …; R1/R2: ikinci
 incelemede bulunan kusurlar; M1 … M13: beşinci turun bulguları; "6. tur R1 … R7" yorumlu bölümler: altıncı turun
 bulguları, aynı numaralı eski R1/R2'den ayrıdır; adında "tur7" geçen M1 … M4, O1, O2: yedinci turun bulguları, beşinci
-turun M1 … M4'ünden ayrıdır; adında "tur8" geçen D1 … D5: sekizinci turun bulguları, yedinci turun yan etkileri). Bütün
+turun M1 … M4'ünden ayrıdır; adında "tur8" geçen D1 … D5: sekizinci turun bulguları, yedinci turun yan etkileri; adında
+"tur9" geçen N1, N3, N4, D3b: dokuzuncu turun bulguları, sekizinci turun yan etkileri ve D3'ün kalıntısı). Bütün
 metinler sentetiktir; gerçek kitapçık ya da TDK/MEB içeriği kullanılmaz.
 Asıl ölçüt: hiçbir soru yanlış cevapla ya da kirli kök/seçenekle tutulmaz; emin olunamayan soru elenir.
 """
@@ -1465,6 +1466,212 @@ def test_D5_tur8_sayfa_sonundaki_baslikta_sonraki_sayfaya_bakilir(son, sonraki_s
 def test_D5_tur8_sonraki_sayfalardaki_soru_numarasi(sonraki_sayfa, beklenen):  # 8. tur D5
     sayfalar = [["(111) TARİH - 1", "", "1. Hangisi?", "A) Bir", "B) İki", "(111) TARİH - 2"], sonraki_sayfa.split("\n")]
     assert meb_metin._sonraki_soru_no(sayfalar, 1, 5, "111", set()) == beklenen
+
+
+# ---- 9. tur N1: kısa derslerin yinelenen başlığının altındaki üst bilgi ---------------------------------------------
+# 8. tur D1'den beri üst bilgi ders kodu başına sayılıyordu. Dersler sayfa ortasında başlayınca her dersin başlığı bir
+# iki sayfada yinelenir; başlığın altındaki "A KİTAPÇIĞI" dersin sayfalarının yarısına ulaşmaz, önceki sayfanın son
+# seçeneğine eklenirdi ("Dört A KİTAPÇIĞI"). Birden çok dersin başlığı altında okunan satır da üst bilgidir; tek derse
+# taşan büyük harfli satır ("MS 1071", "MS 1453") kalır.
+
+T9_DERSLER = [("(111) TARİH", 5), ("(222) COĞRAFYA", 5), ("(333) FELSEFE", 4), ("(444) KİMYA", 5), ("(555) FİZİK", 4),
+              ("(666) BİYOLOJİ", 4)]  # sayfada üç ya da dört soruyla her ders sayfa ortasında başlar
+T9_ADLAR = {"111": "Tarih", "222": "Coğrafya", "333": "Felsefe", "444": "Kimya", "555": "Fizik", "666": "Biyoloji"}
+T9_TEK_CIFT = ["A KİTAPÇIĞI", "AÇIK ÖĞRETİM LİSESİ"]  # tek ve çift sayfada başka üst bilgi
+
+
+def _n1_kitapcik(dersler: list[tuple[str, int]], ust_bilgiler: list[str], sayfa_basina: int, dizin: bool = False,
+                 tasan: dict[str, str] | None = None) -> list[str]:
+    """Kapak (``dizin``: ders dizinli) + düzeysiz dersler ([(başlık, soru sayısı)]; sayfa başına ``sayfa_basina`` soru,
+    dersler sayfa ortasında başlar) + anahtar. Sonraki sayfaların başında o sırada süren dersin başlığı yinelenir,
+    altında üst bilgi (``ust_bilgiler``'den sayfaya göre sırayla: tek/çift sayfa). ``tasan``: {"kod:no": satır}:
+    sayfanın son sorusunun son seçeneği ("D) Dört") bu satırla sürer, satır sonraki sayfaya, üst bilginin altına
+    taşar."""
+    tasan = tasan or {}
+    dizin_satirlari = "\n\nDERS KODU VE ADI SAYFA\n" + "\n".join(f"{b} {i + 2}" for i, (b, _) in enumerate(dersler))
+    sayfalar, g = [R1_KAPAK + (dizin_satirlari if dizin else "")], ["1. OTURUM", ""]
+    sira = [(b, no) for b, n in dersler for no in range(1, n + 1)]
+    for k, (b, no) in enumerate(sira):
+        if k and k % sayfa_basina == 0:  # sayfa doldu: yeni sayfada süren dersin başlığı ve üst bilgi
+            sayfalar.append("\n".join([*g, str(len(sayfalar) + 1)]))
+            onceki = f"{sira[k - 1][0][1:4]}:{sira[k - 1][1]}"
+            ust = ust_bilgiler[len(sayfalar) % len(ust_bilgiler)]
+            g = ["1. OTURUM", "", b, ust, *([tasan[onceki]] if onceki in tasan else []), ""]
+        if no == 1:  # dersin ilk başlığı
+            g += [b, ""]
+        g += [_soru(no), ""]
+    sayfalar.append("\n".join([*g, str(len(sayfalar) + 1)]))
+    return sayfalar + [_anahtar(*((b, "A" * n) for b, n in dersler))]
+
+
+@pytest.mark.parametrize(
+    ("dersler", "ust_bilgiler", "sayfa_basina", "dizin", "tasan"),
+    [
+        pytest.param(T9_DERSLER[:4], ["A KİTAPÇIĞI"], 3, False, {}, id="N1-tur9-dort-ders"),
+        pytest.param(T9_DERSLER[:4], ["2025 - 2026 A KİTAPÇIĞI"], 3, False, {}, id="N1-tur9-yilli-ust-bilgi"),
+        pytest.param(T9_DERSLER[:4], ["A KİTAPÇIĞI"], 3, True, {}, id="N1-tur9-kapakta-ders-dizini"),
+        pytest.param(T9_DERSLER, ["A KİTAPÇIĞI"], 4, False, {}, id="N1-tur9-alti-ders-sayfada-dort-soru"),
+        pytest.param(T9_DERSLER, T9_TEK_CIFT, 3, False, {}, id="N1-tur9-tek-cift-ust-bilgi"),
+        pytest.param(T9_DERSLER, T9_TEK_CIFT, 4, True, {}, id="N1-tur9-tek-cift-dizinli"),
+        # Karşı durum: tek dersin iki sayfasına taşan büyük harfli seçenek devamı kalır (8. tur D1); üst bilgi atılır.
+        pytest.param([("(111) TARİH", 11), ("(222) COĞRAFYA", 2), ("(333) FELSEFE", 3)], ["A KİTAPÇIĞI"], 2, False,
+                     {"111:2": "MS 1071", "111:6": "MS 1453"}, id="N1-tur9-karsi-durum-tek-derse-tasan"),
+    ],
+)
+def test_N1_tur9_kisa_derslerin_basligi_altindaki_ust_bilgi_atilir(dersler, ust_bilgiler, sayfa_basina, dizin, tasan):
+    # 9. tur N1
+    sorular, rapor, _ = _ayikla(_n1_kitapcik(dersler, ust_bilgiler, sayfa_basina, dizin, tasan))
+    assert rapor["tutulan"] == sum(n for _, n in dersler) and rapor["elenen"] == {}
+    assert {s.ek["ders_kodu"]: s.ders for s in sorular.values()} == {b[1:4]: T9_ADLAR[b[1:4]] for b, _ in dersler}
+    assert {k: s.secenekler for k, s in sorular.items()} == {
+        k: ["Bir", "İki", "Üç", f"Dört {tasan[k]}" if k in tasan else "Dört"] for k in sorular
+    }
+
+
+# ---- 9. tur N3: yinelenen başlığın altına taşan, düzeyle biten sözcüklü öncül ---------------------------------------
+# 8. tur D3'ten beri sözcükle süren ve düzeyle biten satır ("III. TBMM - 1") düzeysiz başlığın devamı sayılıyordu.
+# Dersin sayfalarının yarısında başlığın altına taşınca üst bilgi diye atılıyor, öncül kökten düşüyordu. Öncül üst
+# bilgi sayılmaz; başlığın altındaki gerçek üst bilgi yine atılır.
+
+
+@pytest.mark.parametrize(
+    ("tasan", "kalan"),
+    [
+        pytest.param(["III. TBMM - 1"], ["III. TBMM - 1"], id="N3-tur9-tbmm"),
+        pytest.param(["III. ÜNİTE - 2"], ["III. ÜNİTE - 2"], id="N3-tur9-unite"),
+        pytest.param(["III. KONYA - II"], ["III. KONYA - II"], id="N3-tur9-roma-duzeyli"),
+        pytest.param(["A KİTAPÇIĞI", "III. TBMM - 1"], ["III. TBMM - 1"], id="N3-tur9-ust-bilginin-altinda"),
+        # Karşı durum: başlığın altındaki gerçek üst bilgi yine atılır (7. tur M1).
+        pytest.param(["A KİTAPÇIĞI"], [], id="N3-tur9-karsi-durum-ust-bilgi"),
+    ],
+)
+def test_N3_tur9_yinelenen_basliga_tasan_duzeyli_oncul_soruda_kalir(tasan, kalan):  # 9. tur N3
+    sorular, rapor, _ = _ayikla(_d3_kitapcik(tasan))
+    assert rapor["tutulan"] == 30 and rapor["elenen"] == {}
+    assert {s.ders for k, s in sorular.items() if k.startswith("532:")} == {"Seçmeli"}
+    oncullu = " ".join(["Hangi aralıklar çifttir? I. 2 - 4", *kalan, "Hangileri doğrudur?"])
+    assert [" ".join(sorular[f"532:{n}"].soru.split()) for n in (2, 4)] == [oncullu] * 2
+
+
+# Karşı durum: Roma rakamıyla başlayıp düzey gibi biten üst bilgi ("II. DÖNEM 2025-26") öncül sayılıp korunmaz. Dersin
+# en az üç sayfasında ya da birden çok dersin başlığı altında yinelenen satır üst bilgidir, atılır.
+@pytest.mark.parametrize("ust", ["II. DÖNEM 2025-26", "II. DÖNEM - 1", "I. OTURUM - 2"])
+@pytest.mark.parametrize(
+    ("dersler", "sayfa_basina"),
+    [
+        pytest.param([("(111) TARİH", 12)], 2, id="N3-tur9-tek-ders"),
+        pytest.param(T9_DERSLER[:4], 3, id="N3-tur9-kisa-dersler"),
+        pytest.param([("(111) TARİH", 10), ("(222) COĞRAFYA", 10)], 2, id="N3-tur9-iki-ders"),
+    ],
+)
+def test_N3_tur9_oncul_bicimli_ust_bilgi_yine_atilir(dersler, sayfa_basina, ust):  # 9. tur N3 daraltması
+    sorular, rapor, _ = _ayikla(_n1_kitapcik(dersler, [ust], sayfa_basina))
+    assert rapor["tutulan"] == sum(n for _, n in dersler) and rapor["elenen"] == {}
+    assert {k: s.secenekler for k, s in sorular.items()} == {k: ["Bir", "İki", "Üç", "Dört"] for k in sorular}
+
+
+# ---- 9. tur N4: fotoğrafta düzeyli sayfa başlığından sonra küçük harfle başlayan kök --------------------------------
+# 8. tur D4'ten beri kök küçük harfle başlayınca ("f(x) = …") önündeki büyük harfli satır köke ekleniyordu; düzeyle
+# biten sayfa başlığı ("MATEMATİK - 1") da köke giriyordu. Düzeyle biten satır sayfa başlığıdır.
+
+T9_FONKSIYON = "\n1) f(1) = 3\n2) f(0) = 1\n" + R7_SECENEKLER
+T9_FONKSIYON_KOKU = "olduğuna göre hangileri doğrudur? 1) f(1) = 3 2) f(0) = 1"
+T9_IKI_BASLIK = "D) 12\nAÇIK ÖĞRETİM LİSESİ\nMATEMATİK - 1\n"  # önceki seçenek, iki sayfa başlığı
+
+
+@pytest.mark.parametrize(
+    ("metin", "kok"),
+    [
+        pytest.param("D) 12\nMATEMATİK - 1\nf(x) = 2x + 1 olduğuna göre\nhangileri doğrudur?" + T9_FONKSIYON,
+                     f"f(x) = 2x + 1 {T9_FONKSIYON_KOKU}", id="N4-tur9-matematik-basligi"),
+        pytest.param(T9_IKI_BASLIK + "x = 3 olduğuna göre\nhangileri doğrudur?" + T9_FONKSIYON,
+                     f"x = 3 {T9_FONKSIYON_KOKU}", id="N4-tur9-iki-baslik"),
+        pytest.param("D) Uzay\nTARİH - 1\nile ilgili hangileri doğrudur?" + T7_ONCULLER,
+                     "ile ilgili hangileri doğrudur? 1) Ankara başkenttir. 2) İzmir bir ilçedir.",
+                     id="N4-tur9-tarih-basligi"),
+        # Karşı durum: düzeysiz büyük harfli satır kökün ilk satırıdır (8. tur D4).
+        pytest.param("D) Uzay\nATATÜRK İLKELERİ\nile ilgili hangileri doğrudur?" + T7_ONCULLER, T8_ATATURK,
+                     id="N4-tur9-karsi-durum-ataturk"),
+        pytest.param("D) Uzay\nTARİH - 1\n12\nATATÜRK İLKELERİ\nile ilgili hangileri doğrudur?" + T7_ONCULLER,
+                     T8_ATATURK, id="N4-tur9-karsi-durum-baslik-ve-ataturk"),
+        # Karşı durum: kısa çizgiyle süren ad ("COVID-19", "F-16") düzey değildir, kökün ilk satırıdır.
+        pytest.param("D) Uzay\nCOVID-19\nsalgınıyla ilgili hangileri doğrudur?" + T7_ONCULLER,
+                     "COVID-19 salgınıyla ilgili hangileri doğrudur? 1) Ankara başkenttir. 2) İzmir bir ilçedir.",
+                     id="N4-tur9-karsi-durum-covid"),
+        pytest.param("D) Uzay\nF-16\nuçaklarıyla ilgili hangileri doğrudur?" + T7_ONCULLER,
+                     "F-16 uçaklarıyla ilgili hangileri doğrudur? 1) Ankara başkenttir. 2) İzmir bir ilçedir.",
+                     id="N4-tur9-karsi-durum-f16"),
+    ],
+)
+def test_N4_tur9_duzeyli_sayfa_basligi_kucuk_harfli_koke_eklenmez(metin, kok):  # 9. tur N4
+    s = meb_metin.tek_soru(metin)
+    assert (s.soru, s.secenekler) == (kok, ["Yalnız 1", "Yalnız 2", "1 ve 2", "Hiçbiri"])
+
+
+# ---- 9. tur D3b: üç satıra sarılmış yabancı dil başlığı --------------------------------------------------------------
+# 7. turdan beri öncüle benzeyen satır başlığa ancak kendisi düzeyle bitiyorsa katılıyordu: düzey üçüncü satıra
+# sarılınca ("(183) SEÇMELİ" + "II. YABANCI DİL" + "ALMANCA - 1") başlık "Seçmeli"de kesiliyor, Almanca sorular Türkçe
+# veride kalıyordu (PDF yolu ve durdurucu satırlar: test_meb.py). Sözcükle süren satır, sonraki satır başlığı düzeyle
+# bitiriyorsa da katılır.
+
+
+@pytest.mark.parametrize("yinelenir", [False, True], ids=["tek-sayfa", "baslik-sonraki-sayfada-yinelenir"])
+@pytest.mark.parametrize(
+    "baslik",
+    [
+        pytest.param("(183) SEÇMELİ\nII. YABANCI DİL\nALMANCA - 1", id="D3b-tur9-dil-adi-ucuncu-satirda"),
+        pytest.param("(183) SEÇMELİ\nII. YABANCI DİL ALMANCA\n- 1", id="D3b-tur9-duzey-ucuncu-satirda"),
+    ],
+)
+def test_D3b_tur9_uc_satira_sarili_yabanci_dil_basligi_elenir(baslik, yinelenir):  # 9. tur D3b
+    yabanci = _soru(1, "Welches Wort passt?", ["Haus", "Baum", "Hund", "Katze"]) + "\n\n" + _soru(
+        2, "Was ist richtig?", ["Ich bin", "Du bist", "Er ist", "Wir sind"]
+    )
+    sonraki = f"1. OTURUM\n\n{baslik}\n\n" + _soru(3, "Wo ist das Haus?", ["Hier", "Dort", "Oben", "Unten"]) + "\n\n4"
+    sayfalar = [
+        "1. OTURUM\n\n(111) TARİH - 1\n\n" + R1_SORU1 + "\n\n2",
+        f"1. OTURUM\n\n{baslik}\n\n{yabanci}\n\n3",
+        *([sonraki] if yinelenir else []),
+        _anahtar(("(111) TARİH - 1", "A"), (baslik, "BCD" if yinelenir else "BC")),
+    ]
+    sorular, rapor, _ = _ayikla(sayfalar)
+    assert list(sorular) == ["111:1"] and rapor["elenen"] == {"yabanci_dil": 3 if yinelenir else 2}
+
+
+# Başlık sayfanın sonunda kalır (altında soru yok) ve sonraki sayfanın başında düzeyi okunmadan yinelenir; sorular
+# 1'den başlar, yinelenen başlık yeni bölüm açar. Bölümün adı sayfa sonundaki düzeyli başlıktan alınır: yabancı dil
+# dersi yine elenir, Türkçe dersin adı düzeyini korur.
+@pytest.mark.parametrize(
+    ("ilk", "yinelenen", "ders"),
+    [
+        pytest.param("(183) SEÇMELİ\nII. YABANCI DİL\nALMANCA - 1", "(183) SEÇMELİ\nII. YABANCI DİL\nALMANCA", None,
+                     id="D3b-tur9-yetim-uc-satir"),
+        pytest.param("(183) SEÇMELİ\nII. YABANCI DİL ALMANCA\n- 1", "(183) SEÇMELİ\nII. YABANCI DİL ALMANCA", None,
+                     id="D3b-tur9-yetim-duzey-ayri-satirda"),
+        pytest.param("(183) SEÇMELİ\nII. YABANCI DİL ALMANCA - 1", "(183) SEÇMELİ\nII. YABANCI DİL ALMANCA", None,
+                     id="D3b-tur9-yetim-iki-satir"),
+        pytest.param("(184) SEÇMELİ\nI. YABANCI DİL\nİNGİLİZCE - II", "(184) SEÇMELİ\nI. YABANCI DİL\nİNGİLİZCE", None,
+                     id="D3b-tur9-yetim-ingilizce-roma"),
+        pytest.param("(333) FELSEFE - II", "(333) FELSEFE", "Felsefe - II", id="D3b-tur9-yetim-turkce-ders"),
+    ],
+)
+def test_D3b_tur9_sayfa_sonunda_kalan_basligin_adi_yinelenen_bolume_gecer(ilk, yinelenen, ders):  # 9. tur D3b
+    ikinci = [_soru(1, "Welches Wort passt?", ["Haus", "Baum", "Hund", "Katze"]),
+              _soru(2, "Was ist richtig?", ["Ich bin", "Du bist", "Er ist", "Wir sind"])] if ders is None else [
+                  _soru(1), _soru(2)]
+    sayfalar = [
+        R1_KAPAK,
+        "\n\n".join(["1. OTURUM", "(111) TARİH - 1", _soru(1), _soru(2), ilk, "2"]),
+        "\n\n".join(["1. OTURUM", yinelenen, *ikinci, "(222) COĞRAFYA - 1", _soru(1), "3"]),
+        _anahtar(("(111) TARİH - 1", "AA"), (ilk, "AA"), ("(222) COĞRAFYA - 1", "A")),
+    ]
+    sorular, rapor, _ = _ayikla(sayfalar)
+    kod = ilk[1:4]
+    if ders is None:
+        assert sorted(sorular) == ["111:1", "111:2", "222:1"] and rapor["elenen"] == {"yabanci_dil": 2}
+    else:
+        assert sorted(sorular) == ["111:1", "111:2", "222:1", f"{kod}:1", f"{kod}:2"] and rapor["elenen"] == {}
+        assert {sorular[f"{kod}:{n}"].ders for n in (1, 2)} == {ders}
 
 
 # ---- sentetik kitapçık aileleri: çeşitli OCR kusurlarında yanlış tutulan soru yok ----------------------------

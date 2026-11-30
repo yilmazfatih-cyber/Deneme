@@ -1092,14 +1092,21 @@ def test_sor_resim_onceki_seceneklerden_sonraki_kok_belgelendigi_gibi(metin, kok
 def test_sor_resim_buyuk_harfli_kok_satiri_belgelendigi_gibi():
     # Önceki seçeneklerden sonraki kök küçük harfle sürüyorsa önündeki büyük harfli satır sayfa başlığı değil, köktür;
     # aradaki başlık ve sayfa numarası yine okunmaz. Kök büyük harfle başlıyorsa önceki büyük harfli satır başlıktır
-    # ("oncullu-kok-baslik").
+    # ("oncullu-kok-baslik"); düzeyle biten satır da (kök küçük harfle sürse de).
     bolum = _duz(_bolum(README, "OCR modülü"))
-    m = re.search(r'Kök küçük harfle sürüyorsa önündeki büyük harfli satır da köktür \("([^"]+)" \+ "([^"]+) …"\)\.', bolum)
+    m = re.search(
+        r'Kök küçük harfle sürüyorsa önündeki büyük harfli satır da köktür \("([^"]+)" \+ "([^"]+) …"\); düzeyle biten '
+        r'satır \("([^"]+)"\) ise sayfa başlığıdır, okunmaz\.',
+        bolum,
+    )
     assert m and meb._buyuk_harfli(m.group(1)) and m.group(2)[0].islower()
+    assert meb._buyuk_harfli(m.group(3)) and meb._SEVIYE.search(m.group(3))
     kok = f"{m.group(1)} {m.group(2)} hangileri bir başkenttir? 1) Ankara 2) Bursa"
     for araya in ("", "AÇIK ÖĞRETİM LİSESİ\n12\n"):
         soru = meb_metin.tek_soru(f"C) Murat\nD) Selim\n{araya}{m.group(1)}\n{m.group(2)} hangileri bir başkenttir?" + _FOTO_ONCULLER)
         assert (soru.soru, soru.secenekler) == (kok, ["Yalnız 1", "Yalnız 2", "1 ve 2", "Hiçbiri"]), araya
+    metin = f"C) Murat\nD) Selim\n{m.group(3)}\n{m.group(2)} hangileri bir başkenttir?" + _FOTO_ONCULLER
+    assert meb_metin.tek_soru(metin).soru == f"{m.group(2)} hangileri bir başkenttir? 1) Ankara 2) Bursa"
 
 
 def _sohbet_sunucusu(icerik: str, bitis: str, istekler: list | None = None) -> YerelSunucu:
@@ -1181,14 +1188,20 @@ def test_ocr_metni_pdf_yolunun_elemelerinden_gecer():
     assert "PDF ayrıştırıcısının aynı kurallarından geçer: ders başlığı → soru → seçenek, cevap anahtarı, elemeler." in bolum
     assert "yabancı dil derslerini" in _duz(_bolum(README, "3. MEB soruları"))
     # Kısa kitapçık: dil satırı sarılmış başlığın ikinci satırı ve anahtar başlıkları yineler; ders yine yabancı dildir.
-    # İkinci satır Roma rakamlı sıra sayısıyla da başlayabilir ("II. YABANCI DİL ALMANCA - 1").
+    # İkinci satır Roma rakamlı sıra sayısıyla da başlayabilir ("II. YABANCI DİL ALMANCA - 1"); dil adı ya da düzey
+    # üçüncü satıra da sarılabilir.
 
     def ders(baslik: str, sayfa_no: int) -> list[str]:
         ilk = "1. OTURUM\n\n" + baslik + "\n\n" + "\n\n".join(_ocr_sorusu(n) for n in range(1, 4))
         ikinci = "1. OTURUM\n\n" + "\n\n".join(_ocr_sorusu(n) for n in range(4, 7))
         return [f"{ilk}\n\n{sayfa_no}", f"{ikinci}\n\n{sayfa_no + 1}"]
 
-    for almanca in ("(183) SEÇMELİ İKİNCİ YABANCI DİL\nALMANCA - 1", "(183) SEÇMELİ\nII. YABANCI DİL ALMANCA - 1"):
+    for almanca in (
+        "(183) SEÇMELİ İKİNCİ YABANCI DİL\nALMANCA - 1",
+        "(183) SEÇMELİ\nII. YABANCI DİL ALMANCA - 1",
+        "(183) SEÇMELİ\nII. YABANCI DİL\nALMANCA - 1",
+        "(183) SEÇMELİ\nII. YABANCI DİL ALMANCA\n- 1",
+    ):
         anahtar = "CEVAP ANAHTARI\n\n" + "\n\n".join(
             f"{b}\n\n" + "\n".join(f"{n}. A" for n in range(1, 7)) for b in (almanca, "(111) TARİH - 1")
         )
@@ -1245,6 +1258,24 @@ def _tasan_kitapcik(n: int, ust: dict[int, str], tasan: dict[int, str]) -> dict[
     sorular, rapor = meb_metin.metinden_ayristir([*sayfalar, f"CEVAP ANAHTARI\n\n(111) TARİH\n\n{cevaplar}"], "k.pdf", yaz=lambda _: None)
     assert rapor["tutulan"] == 2 * n and {s.ders for s in sorular} == {"Tarih"}, (ust, tasan)
     return {s.ek["soru_no"]: s.secenekler[-1] for s in sorular}
+
+
+def _iki_dersli_kitapcik(alt: tuple[str | None, str | None]) -> dict[str, str]:
+    """Kapak; düzeysiz "(111) TARİH" ve "(222) COĞRAFYA" dersleri (üçer soru, sayfa başına iki soru) ve anahtar.
+    Coğrafya sayfa ortasında başlar: her dersin başlığı sonraki sayfanın başında bir kez yinelenir. ``alt``: (Tarih'in,
+    Coğrafya'nın) yinelenen başlığının altındaki satır ya da ``None``; atılmazsa önceki sayfanın son seçeneğine ("Dört")
+    eklenir. Tutulan soruların son seçenekleri ("kod:no" → seçenek)."""
+    tarih, cografya = (f"\n{s}" if s else "" for s in alt)
+    sayfalar = [
+        _OCR_KAPAK,
+        f"1. OTURUM\n\n(111) TARİH\n\n{_ocr_sorusu(1)}\n\n{_ocr_sorusu(2)}\n\n2",
+        f"1. OTURUM\n\n(111) TARİH{tarih}\n\n{_ocr_sorusu(3)}\n\n(222) COĞRAFYA\n\n{_ocr_sorusu(1)}\n\n3",
+        f"1. OTURUM\n\n(222) COĞRAFYA{cografya}\n\n{_ocr_sorusu(2)}\n\n{_ocr_sorusu(3)}\n\n4",
+        "CEVAP ANAHTARI\n\n(111) TARİH\n\n1. A\n2. A\n3. A\n\n(222) COĞRAFYA\n\n1. A\n2. A\n3. A",
+    ]
+    sorular, rapor = meb_metin.metinden_ayristir(sayfalar, "k.pdf", yaz=lambda _: None)
+    assert rapor["tutulan"] == 6 and {s.ders for s in sorular} == {"Tarih", "Coğrafya"}, alt
+    return {f"{s.ek['ders_kodu']}:{s.ek['soru_no']}": s.secenekler[-1] for s in sorular}
 
 
 def test_ocr_yinelenen_ders_basligi_belgelendigi_gibi():
@@ -1320,10 +1351,12 @@ def test_ocr_yinelenen_ders_basligi_belgelendigi_gibi():
             assert [s.ders for s in sorular] == dersler and rapor["elenen"] == {}, (no, sayfa_sonunda)
     # Başlığın altında dersin sayfalarının yaklaşık yarısında yinelenen satır üst bilgidir, atılır (düzeysiz başlıkta devam
     # sanılır, önceki sayfanın son seçeneğine eklenirdi): sonraki her sayfada, I/İ farkıyla, sayfa numarasıyla ya da
-    # sayfaların yarısında.
+    # sayfaların yarısında. Birden çok dersin başlığı altında yinelenen satır da öyle (her dersin başlığı bir kez
+    # yinelense de).
     m = re.search(
-        r"Başlığın altında, dersin başlıklı sayfalarının yaklaşık yarısında \(en az iki sayfada\) yinelenen satır üst "
-        r'bilgidir, o da atılır \("([^"]+)"; I/İ ve rakam farkı sayılmaz\)\.',
+        r"Başlığın altında, dersin başlıklı sayfalarının yaklaşık yarısında \(en az iki sayfada\) ya da birden çok "
+        r'dersin başlığı altında yinelenen satır üst bilgidir, o da atılır \("([^"]+)"; I/İ ve rakam farkı '
+        r"sayılmaz\)\.",
         bolum,
     )
     assert m and "İ" in m.group(1)
@@ -1335,11 +1368,14 @@ def test_ocr_yinelenen_ders_basligi_belgelendigi_gibi():
         dict.fromkeys((2, 4, 6), m.group(1)),
     ):
         assert set(_tasan_kitapcik(6, ust, {}).values()) == {"Dört"}, ust
+    assert set(_iki_dersli_kitapcik((m.group(1), m.group(1))).values()) == {"Dört"}
     # Taşan büyük harfli satır kalır (tek sayfada, uzun derste iki sayfada); dersin sayfalarının yaklaşık yarısında aynı
-    # okunursa (rakamlar sayılmaz; kısa derste iki sayfada) üst bilgi sanılıp atılır.
+    # okunursa (rakamlar sayılmaz; kısa derste iki sayfada) ya da başka bir dersin başlığı altında da okunursa üst bilgi
+    # sanılıp atılır.
     m = re.search(
         r'Taşan büyük harfli satır \("([^"]+)"\) da kalır; dersin sayfalarının yaklaşık yarısında aynı okunursa '
-        r'\(kısa derste iki sayfada: "([^"]+)", "([^"]+)"\) üst bilgi sanılıp atılır\.',
+        r'\(kısa derste iki sayfada: "([^"]+)", "([^"]+)"\) ya da başka bir dersin başlığı altında da okunursa '
+        r"üst bilgi sanılıp atılır\.",
         bolum,
     )
     assert m and m.group(1) == m.group(2) != m.group(3) and meb._buyuk_harfli(m.group(3))
@@ -1354,6 +1390,9 @@ def test_ocr_yinelenen_ders_basligi_belgelendigi_gibi():
         assert {no: sonlar[no] for no in range(2, 2 * n + 1, 2)} == {
             2 * p: f"Dört {tasan[p]}" if kalir and p in tasan else "Dört" for p in range(1, n + 1)
         }, (n, tasan)
+    # Tek dersin başlığı altına taşan satır kalır; başka bir dersin başlığı altında da okunursa atılır.
+    assert _iki_dersli_kitapcik((a, None)) == {**_iki_dersli_kitapcik((None, None)), "111:2": f"Dört {a}"}
+    assert set(_iki_dersli_kitapcik((a, b)).values()) == {"Dört"}
 
 
 # ---- durum'un değişen ayarla sürdürme komutu, modeli olan aşama, meb-pdf --klasor, ek metin klasörü ---------------
