@@ -985,6 +985,23 @@ def test_c2_meb_sorulari_okunmus_ama_hazirlanmamissa_ipucu_yalniz_veri_hazirla_d
     assert f"koyup meb-pdf --ocr --klasor {_tirnak('eski kitaplar')}, sonra veri-hazirla çalıştır" in str(hata.value)
 
 
+def test_E1_tur8_nesne_olmayan_soru_satirinda_meb_pdf_ipucu(calisma, tmp_path, monkeypatch, capsys):  # 8. tur E1
+    # 7. tur C2'den beri "egit --asama meb", meb_pdf.jsonl'de JSON nesnesi olmayan satırda ("[1, 2]") izleme dökümüyle
+    # çöküyordu (çıkış 1). Okunamayan dosya okunmamış sayılır: d67f410'daki gibi meb-pdf ipucu ve çıkış 2.
+    kok = _kopya(calisma, tmp_path / "ws")
+    monkeypatch.chdir(kok)
+    (kok / "ciktilar" / "veri" / "meb_egitim.npz").unlink()
+    with (kok / "veri" / "meb" / "meb_pdf.jsonl").open("a", encoding="utf-8") as f:
+        f.write("[1, 2]\n")
+    capsys.readouterr()
+    assert main(["egit", "--asama", "meb", "--uzerine-yaz", "--cihaz", "cpu"]) == 2
+    klasor = Path("veri", "meb", "pdf")
+    assert capsys.readouterr().err.strip() == (
+        f"MEB eğitim soruları hazırlanmamış. Önce MEB kitapçıklarını {klasor} klasörüne koyup meb-pdf, sonra "
+        "veri-hazirla çalıştır (TurkishMMLU yalnız değerlendirme içindir)."
+    )
+
+
 def test_egitim_tohumunun_en_buyugu_de_calisir(calisma):
     # C4: egitim.<aşama>.tohum 0 … 2**63 - 1 arasında bir tam sayıdır; en büyüğüyle de eğitim çalışır (torch ve
     # numpy üreteçleri). Aralık dışı değer eğitim başlamadan Türkçe iletiyle reddedilir (izleme dökümü yok).

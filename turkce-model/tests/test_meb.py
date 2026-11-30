@@ -946,6 +946,54 @@ def test_M4_tur7_pdf_roma_rakamli_duzey(tmp_path):  # 7. tur M4
     }
 
 
+# ---- 8. tur D3: Roma rakamıyla başlayan sarılı ders adı --------------------------------------------------------------
+# 7. tur M4'ten beri öncüle benzeyen satır başlığa hiç katılmıyordu: "(183) SEÇMELİ" + "II. YABANCI DİL ALMANCA - 1" dersi
+# "Seçmeli" adıyla kalıyor, soruları yabancı dil diye elenmiyordu (OCR yolu: test_meb_metin.py). Sözcükle süren ve düzeyle
+# biten satır adın devamıdır; sayısal öncül ("III. 10 - 12") yine katılmaz.
+
+
+@pytest.mark.parametrize(
+    ("metinler", "beklenen"),
+    [
+        pytest.param(("(183) SEÇMELİ", "II. YABANCI DİL ALMANCA - 1"), ("183", "SEÇMELİ II. YABANCI DİL ALMANCA - 1", 2),
+                     id="D3-tur8-II-yabanci-dil"),
+        pytest.param(("(183) SEÇMELİ", "I. YABANCI DİL İNGİLİZCE - 3"),
+                     ("183", "SEÇMELİ I. YABANCI DİL İNGİLİZCE - 3", 2), id="D3-tur8-I-yabanci-dil"),
+        # Karşı durum: sözcüksüz (sayısal) ya da düzeysiz öncül, seçenek ve tek başına işaret katılmaz (7. tur M4).
+        pytest.param(("(111) TARİH", "III. 10 - 12"), ("111", "TARİH", 1), id="D3-tur8-karsi-durum-sayisal-oncul"),
+        pytest.param(("(111) TARİH", "II. 1 - 2"), ("111", "TARİH", 1), id="D3-tur8-karsi-durum-sayisal-oncul-II"),
+        pytest.param(("(111) TARİH", "II. AYDIN"), ("111", "TARİH", 1), id="D3-tur8-karsi-durum-duzeysiz-oncul"),
+        pytest.param(("(111) TARİH", "C) 10 - 12"), ("111", "TARİH", 1), id="D3-tur8-karsi-durum-secenek"),
+        pytest.param(("(111) TARİH", "III."), ("111", "TARİH", 1), id="D3-tur8-karsi-durum-tek-basina-isaret"),
+    ],
+)
+def test_D3_tur8_ders_basligi_roma_rakamiyla_suren_ad(metinler, beklenen):  # 8. tur D3
+    assert meb._ders_basligi(_satirlar(*metinler), 0) == beklenen
+
+
+def _yabanci_dil_kitapcigi(yol: Path) -> Path:
+    """İki soru sayfası: Tarih dersi ve iki satıra sarılmış başlıklı yabancı dil dersi."""
+
+    def tarih(s) -> None:
+        _s(s, S1, 60, "(111) TARİH – 1", 8.5)
+        _soru_ciz(s, S1, 85, 1, ["Hangisi bir gezegendir?"], ["Mars", "Ay", "Güneş", "Sirius"])
+
+    def yabanci(s) -> None:
+        _s(s, S1, 60, "(183) SEÇMELİ", 8.5)
+        _s(s, S1, 71, "II. YABANCI DİL ALMANCA – 1", 8.5)
+        y = _soru_ciz(s, S1, 96, 1, ["Welches Wort passt?"], ["Haus", "Baum", "Hund", "Katze"])
+        _soru_ciz(s, S1, y, 2, ["Was ist richtig?"], ["Ich bin", "Du bist", "Er ist", "Wir sind"])
+
+    anahtar = [("(111) TARİH – 1", "A"), ("(183) SEÇMELİ II. YABANCI DİL ALMANCA – 1", "BC")]
+    return _kitapcik(yol, [tarih, yabanci], anahtar)
+
+
+@pdf_gerekli
+def test_D3_tur8_pdf_roma_rakamiyla_suren_yabanci_dil_basligi_elenir(tmp_path):  # 8. tur D3
+    sorular, rapor, _ = _ayir(_yabanci_dil_kitapcigi(tmp_path / "yabanci.pdf"))
+    assert list(sorular) == ["111:tarih-1:1"] and rapor["elenen"] == {"yabanci_dil": 2}, rapor
+
+
 # ---- beş seçenekli ders, Arap harfli seçenekler -------------------------------------------------
 
 
@@ -1419,6 +1467,29 @@ def test_soru_yaz_oku_gidis_donus(tmp_path):
     assert json.loads(ham.splitlines()[0])["ek"] == {"sayfa": 3, "ders_kodu": "111"}
     assert meb.soru_oku(yol) == sorular
     assert not list(yol.parent.glob("*.yaziliyor"))
+
+
+@pytest.mark.parametrize(
+    ("satir", "ileti"),
+    [
+        pytest.param("[1, 2]", "soru kaydı değil (JSON nesnesi bekleniyordu)", id="E1-tur8-liste"),
+        pytest.param("null", "soru kaydı değil (JSON nesnesi bekleniyordu)", id="E1-tur8-null"),
+        pytest.param('"x"', "soru kaydı değil (JSON nesnesi bekleniyordu)", id="E1-tur8-dizgi"),
+        pytest.param('{"kimlik": "a", "kaynak": "meb-pdf", "ders": "Tarih", "soru": "Hangisi?"}',
+                     "soru kaydında eksik alan: secenekler, cevap", id="E1-tur8-eksik-alan"),
+        pytest.param("{bozuk", "geçersiz JSON satırı (", id="E1-tur8-karsi-durum-gecersiz-json"),
+    ],
+)
+def test_E1_tur8_soru_oku_okunamayan_satiri_dosya_ve_satirla_bildirir(tmp_path, satir, ileti):  # 8. tur E1
+    # JSON nesnesi olmayan satır AttributeError, alanı eksik kayıt TypeError veriyordu: dosyayı okunamamış sayan
+    # çağıranlar (egit --asama meb ipucu, ocr_kipi) yakalamıyor, izleme dökümüyle çöküyordu.
+    yol = tmp_path / "sorular.jsonl"
+    meb.soru_yaz([_soru("a:1", "Hangisi bir gezegendir?")], yol)
+    with yol.open("a", encoding="utf-8") as f:
+        f.write("\n" + satir + "\n")  # boş satır atlanır; bozuk satır 3. satırdır
+    with pytest.raises(ValueError) as hata:
+        meb.soru_oku(yol)
+    assert str(hata.value).startswith(f"{yol}:3: {ileti}")
 
 
 # --------------------------------------------------------------------------------------------

@@ -3,7 +3,8 @@
 Her sınamanın adında, parametre kimliğinde ya da yorumunda bulgu numarası geçer (F1 …, B1, G1 …; R1/R2: ikinci
 incelemede bulunan kusurlar; M1 … M13: beşinci turun bulguları; "6. tur R1 … R7" yorumlu bölümler: altıncı turun
 bulguları, aynı numaralı eski R1/R2'den ayrıdır; adında "tur7" geçen M1 … M4, O1, O2: yedinci turun bulguları, beşinci
-turun M1 … M4'ünden ayrıdır). Bütün metinler sentetiktir; gerçek kitapçık ya da TDK/MEB içeriği kullanılmaz.
+turun M1 … M4'ünden ayrıdır; adında "tur8" geçen D1 … D5: sekizinci turun bulguları, yedinci turun yan etkileri). Bütün
+metinler sentetiktir; gerçek kitapçık ya da TDK/MEB içeriği kullanılmaz.
 Asıl ölçüt: hiçbir soru yanlış cevapla ya da kirli kök/seçenekle tutulmaz; emin olunamayan soru elenir.
 """
 
@@ -1239,6 +1240,231 @@ def test_M3_tur7_seceneklerle_soru_arasindaki_baslik_ve_sayfa_numarasi_koke_girm
     s = meb_metin.tek_soru(metin)
     beklenen = ["Bir", "İki", "Üç", "Dört"] if T7_DORT in metin else ["Yalnız 1", "Yalnız 2", "1 ve 2", "Hiçbiri"]
     assert (s.soru, s.secenekler) == (kok, beklenen)
+
+
+# ---- 8. tur D1: yinelenen başlığın altına taşan büyük harfli içerik üst bilgi sayılmaz -------------------------------
+# 7. tur M1'in kuralı, başlığın altında iki sayfada aynı anahtarla (rakamlar bir sayılarak) okunan satırı üst bilgi sayıp
+# atıyordu: düzeysiz başlığın altına taşan seçenek devamları ("MS 1071", "MS 1453") düşüyor, seçenekler yarım tutuluyordu
+# ("Dört"). Üst bilgi artık ders kodu başına sayılır: dersin başlıklı sayfalarının yaklaşık yarısında yinelenmelidir.
+
+
+def _d1_kitapcik(ust_bilgi: dict[int, str], tasan: dict[int, str]) -> list[str]:
+    """Kapak + düzeysiz "(111) TARİH" dersi, altı sayfa (başlık her sayfanın başında, sayfa başına iki soru) + anahtar.
+    ``ust_bilgi``: {sayfa: yinelenen başlığın altındaki üst bilgi}. ``tasan``: {sayfa: satır}: o sayfanın son seçeneği
+    ("D) Dört") bu satırla sürer, satır sonraki sayfaya, başlığın (ve üst bilginin) altına taşar."""
+    sayfalar, devam = [R1_KAPAK], None
+    for p in range(1, 7):
+        g = ["1. OTURUM", "", "(111) TARİH", *([ust_bilgi[p]] if p in ust_bilgi else []), ""]
+        g += [devam, ""] if devam else []
+        g += [_soru(2 * p - 1), "", _soru(2 * p), "", str(p + 1)]
+        devam = tasan.get(p)
+        sayfalar.append("\n".join(g))
+    return sayfalar + [_anahtar(("(111) TARİH", "AB" * 6))]
+
+
+@pytest.mark.parametrize(
+    "tasan",
+    [
+        pytest.param({1: "MS 1071", 3: "MS 1453"}, id="D1-tur8-rakamlari-farkli"),
+        pytest.param({1: "1071 YILI", 3: "1453 YILI"}, id="D1-tur8-yil"),
+        pytest.param({1: "CUMHURİYETİ", 3: "CUMHURİYETİ"}, id="D1-tur8-ayni-sozcuk"),
+    ],
+)
+def test_D1_tur8_iki_sayfada_tasan_buyuk_harfli_secenek_devami_atilmaz(tasan):  # 8. tur D1
+    sorular, rapor, _ = _ayikla(_d1_kitapcik({}, tasan))
+    assert rapor["tutulan"] == 12 and rapor["elenen"] == {} and {s.ders for s in sorular.values()} == {"Tarih"}
+    assert [sorular[f"111:{2 * p}"].secenekler[3] for p in (1, 3)] == [f"Dört {tasan[1]}", f"Dört {tasan[3]}"]
+    assert all(s.secenekler == ["Bir", "İki", "Üç", "Dört"] for k, s in sorular.items() if k not in ("111:2", "111:6"))
+
+
+@pytest.mark.parametrize(
+    ("ust_bilgi", "tasan"),
+    [
+        # Karşı durum: dersin sonraki bütün sayfalarında başlığın altına basılmış üst bilgi yine atılır (7. tur M1); I/İ
+        # farkı, sayfaya göre değişen rakam ya da yıl aynı üst bilgidir.
+        pytest.param(dict.fromkeys(range(2, 7), "A KİTAPÇIĞI"), {}, id="D1-tur8-karsi-durum-ust-bilgi"),
+        pytest.param({p: "A KİTAPÇIĞI" if p % 2 else "A KITAPÇIĞI" for p in range(2, 7)}, {},
+                     id="D1-tur8-karsi-durum-I-farki"),
+        pytest.param({p: f"A KİTAPÇIĞI {p}" for p in range(2, 7)}, {}, id="D1-tur8-karsi-durum-sayfa-numarali"),
+        pytest.param(dict.fromkeys(range(2, 7), "2025 - 2026 A KİTAPÇIĞI"), {}, id="D1-tur8-karsi-durum-yilli"),
+        # Üst bilgi atılır, altındaki taşan seçenek devamı kalır.
+        pytest.param(dict.fromkeys(range(2, 7), "A KİTAPÇIĞI"), {1: "MS 1071", 3: "MS 1453"},
+                     id="D1-tur8-karsi-durum-ust-bilgi-ve-tasan"),
+    ],
+)
+def test_D1_tur8_karsi_durum_baslik_altindaki_ust_bilgi_yine_atilir(ust_bilgi, tasan):  # 8. tur D1
+    sorular, rapor, _ = _ayikla(_d1_kitapcik(ust_bilgi, tasan))
+    assert rapor["tutulan"] == 12 and rapor["elenen"] == {} and {s.ders for s in sorular.values()} == {"Tarih"}
+    beklenen = {f"111:{n}": "Dört" for n in range(1, 13)} | {f"111:{2 * p}": f"Dört {satir}" for p, satir in tasan.items()}
+    assert {k: s.secenekler[3] for k, s in sorular.items()} == beklenen
+
+
+# ---- 8. tur D2: son seçeneğin kapanış sözüyle süren küçük harfli satırı ----------------------------------------------
+# 7. tur M2'den beri boş satırlı kitapçıkta dersin ya da kitapçığın son seçeneğinin hemen altındaki küçük harfli satır
+# ("… büyük" + "başarılar") kapanış sanılıyor, seçenek yarım tutuluyordu. Aynı sayfada kapanış büyük harfle başlar.
+
+
+@pytest.mark.parametrize("yer", ["ders-sonu", "kitapcik-sonu"])
+@pytest.mark.parametrize(
+    ("satir", "devam_mi"),
+    [
+        pytest.param("başarılar", True, id="D2-tur8-basarilar"),
+        pytest.param("iyi şanslar", True, id="D2-tur8-iyi-sanslar"),
+        pytest.param("başarılar dileriz", True, id="D2-tur8-basarilar-dileriz"),
+        # Karşı durum: büyük harfle başlayan kapanış seçeneğe yapışmaz (7. tur M2).
+        pytest.param("Başarılar dileriz.", False, id="D2-tur8-karsi-durum-buyuk-harfli-kapanis"),
+        pytest.param("İyi şanslar!", False, id="D2-tur8-karsi-durum-noktali-buyuk-i"),
+    ],
+)
+def test_D2_tur8_son_secenegin_kucuk_harfli_devami_kapanis_sayilmaz(satir, devam_mi, yer):  # 8. tur D2
+    tarih = T7_TARIH + _soru(1) + "\n\n" + T7_UZUN + "\n" + satir  # boş satır yok: son seçeneğin hemen altında
+    sayfalar = [tarih, T7_COGRAFYA] if yer == "ders-sonu" else [T7_COGRAFYA, tarih]
+    sayfalar = [f"{sayfa}\n\n{no}" for no, sayfa in enumerate(sayfalar, 2)]
+    sorular, rapor, _ = _ayikla(sayfalar + [_anahtar(("(111) TARİH - 1", "AD"), ("(222) COĞRAFYA - 1", "A"))])
+    son = "Ordunun ardından gelen büyük" + (f" {satir}" if devam_mi else "")
+    assert rapor["tutulan"] == 3 and rapor["elenen"] == {}
+    assert sorular["111:2"].secenekler == ["Moral bozuldu", "Savaş uzadı", "Halk küstü", son]
+    assert sorular["222:1"].secenekler == ["Fırat", "Uludağ", "Van", "Ege"]
+
+
+# ---- 8. tur D3: Roma rakamıyla başlayan sarılı ders adı --------------------------------------------------------------
+# 7. tur M4'ten beri öncüle benzeyen satır başlığa hiç katılmıyordu: "(183) SEÇMELİ" + "II. YABANCI DİL ALMANCA - 1" dersi
+# "Seçmeli" adıyla kalıyor, soruları yabancı dil diye elenmiyordu (PDF yolu: test_meb.py). Sözcükle süren ve düzeyle biten
+# satır adın devamıdır; sayısal öncül ("III. 10 - 12") yine katılmaz.
+
+
+@pytest.mark.parametrize(
+    "baslik",
+    [
+        pytest.param("(183) SEÇMELİ\nII. YABANCI DİL ALMANCA - 1", id="D3-tur8-II-almanca"),
+        pytest.param("(183) SEÇMELİ\nI. YABANCI DİL İNGİLİZCE - 3", id="D3-tur8-I-ingilizce"),
+    ],
+)
+def test_D3_tur8_roma_rakamiyla_suren_yabanci_dil_basligi_elenir(baslik):  # 8. tur D3
+    yabanci = _soru(1, "Welches Wort passt?", ["Haus", "Baum", "Hund", "Katze"]) + "\n\n" + _soru(
+        2, "Was ist richtig?", ["Ich bin", "Du bist", "Er ist", "Wir sind"]
+    )
+    sayfalar = [
+        "1. OTURUM\n\n(111) TARİH - 1\n\n" + R1_SORU1 + "\n\n2",
+        f"1. OTURUM\n\n{baslik}\n\n{yabanci}\n\n3",
+        _anahtar(("(111) TARİH - 1", "A"), (baslik, "BC")),
+    ]
+    sorular, rapor, _ = _ayikla(sayfalar)
+    assert list(sorular) == ["111:1"] and rapor["elenen"] == {"yabanci_dil": 2}
+
+
+def _d3_kitapcik(tasan: list[str]) -> list[str]:
+    """Kapak + düzeysiz "(532) SEÇMELİ" dersi ve dört düzeyli ders, her biri üç sayfa (başlık her sayfanın başında) +
+    anahtar: 17 sayfa, kenar eşiği 5. Seçmeli'nin 1. ve 2. sayfasının son sorusu öncüllüdür ("I. 2 - 4"); ``tasan``
+    öncüller sonraki sayfaya, yinelenen başlığın hemen altına taşar."""
+    dersler = ["(532) SEÇMELİ", "(111) TARİH - 1", "(222) COĞRAFYA - 1", "(333) FELSEFE - 1", "(444) KİMYA - 1"]
+    sayfalar, anahtar = [R1_KAPAK], ["CEVAP ANAHTARI", ""]
+    for baslik in dersler:
+        no = 1
+        for p in range(3):
+            g = ["1. OTURUM", "", baslik, ""]
+            if baslik == dersler[0] and p:
+                g += [*tasan, "", "Hangileri doğrudur?", "", *(f"{h}) {s}" for h, s in zip("ABCD", R1_ONCULLU)), ""]
+            g += [_soru(no, *KONULAR[no % 4]), ""]
+            no += 1
+            if baslik == dersler[0] and p < 2:
+                g += [f"{no}. Hangi aralıklar çifttir?", "I. 2 - 4"]
+            else:
+                g += [_soru(no, *KONULAR[no % 4]), ""]
+            no += 1
+            sayfalar.append("\n".join(g + [str(len(sayfalar) + 1)]))
+        anahtar += [baslik, "", *(f"{n}. A" for n in range(1, no)), ""]
+    return sayfalar + ["\n".join(anahtar)]
+
+
+@pytest.mark.parametrize(
+    "tasan",
+    [
+        pytest.param(["III. 10 - 12"], id="D3-tur8-karsi-durum-sayisal-oncul"),
+        pytest.param(["II. 1 - 2", "III. 10 - 12"], id="D3-tur8-karsi-durum-iki-sayisal-oncul"),
+    ],
+)
+def test_D3_tur8_karsi_durum_yinelenen_basliga_tasan_sayisal_oncul_soruda_kalir(tasan):  # 8. tur D3
+    # Düzeysiz başlığın altına iki sayfada taşan sayısal öncül, başlığın devamı sayılsaydı üst bilgi diye atılırdı.
+    sorular, rapor, _ = _ayikla(_d3_kitapcik(tasan))
+    assert rapor["tutulan"] == 30 and rapor["elenen"] == {}
+    assert {s.ders for k, s in sorular.items() if k.startswith("532:")} == {"Seçmeli"}
+    oncullu = "Hangi aralıklar çifttir? I. 2 - 4 " + " ".join(tasan) + " Hangileri doğrudur?"
+    assert [" ".join(sorular[f"532:{n}"].soru.split()) for n in (2, 4)] == [oncullu] * 2
+    assert all(s.secenekler == KONULAR[s.ek["soru_no"] % 4][1] for k, s in sorular.items() if k not in ("532:2", "532:4"))
+
+
+# ---- 8. tur D4: fotoğrafta önceki seçeneklerden sonra büyük harfle başlayan kök --------------------------------------
+# 7. tur M3'ten beri önceki sorunun seçenekleriyle numaralı öncüller arasındaki büyük harfli satır sayfa başlığı sayılıp
+# atlanıyordu; kökün ilk satırıysa ("ATATÜRK İLKELERİ" + "ile ilgili …") kök yarım kalıyordu. Kök küçük harfle sürüyorsa o
+# satır da köktür.
+
+T8_ATATURK = "ATATÜRK İLKELERİ ile ilgili hangileri doğrudur? 1) Ankara başkenttir. 2) İzmir bir ilçedir."
+
+
+@pytest.mark.parametrize(
+    ("metin", "kok"),
+    [
+        pytest.param("D) Uzay\nATATÜRK İLKELERİ\nile ilgili hangileri doğrudur?" + T7_ONCULLER, T8_ATATURK,
+                     id="D4-tur8-buyuk-harfli-kok-ilk-satiri"),
+        pytest.param("D) Uzay\nTARİH - 1\n12\nATATÜRK İLKELERİ\nile ilgili hangileri doğrudur?" + T7_ONCULLER, T8_ATATURK,
+                     id="D4-tur8-baslik-ve-sayfa-numarasindan-sonra"),
+        # Karşı durum: kök büyük harfle başlıyorsa önceki büyük harfli satır sayfa başlığıdır, atlanır (7. tur M3).
+        pytest.param("D) Uzay\nTARİH - 1\nAşağıdakilerden hangileri doğrudur?" + T7_ONCULLER, T7_ONCULLU_KOK,
+                     id="D4-tur8-karsi-durum-baslik"),
+    ],
+)
+def test_D4_tur8_buyuk_harfli_kok_ilk_satiri_atlanmaz(metin, kok):  # 8. tur D4
+    s = meb_metin.tek_soru(metin)
+    assert (s.soru, s.secenekler) == (kok, ["Yalnız 1", "Yalnız 2", "1 ve 2", "Hiçbiri"])
+
+
+# ---- 8. tur D5: sayfanın son satırındaki ders başlığı ----------------------------------------------------------------
+# 7. tur O2'den beri kodu aynı, adı yakın başlık ("(111) TARİH - 1" → "(111) TARİH - 2") sayfanın son satırındaysa, 1.
+# sorusu sonraki sayfada olduğu için yinelenen başlık sayılıyordu: iki ders birleşiyor, bütün soruları eleniyordu.
+# Sıradaki soru sonraki sayfalarda aranır ("1." ise yeni ders); numaralar sürüyorsa başlık yine yinelenen başlıktır.
+
+T8_TARIH_1 = "1. OTURUM\n\n(111) TARİH - 1\n\n" + _soru(1) + "\n\n" + _soru(2)
+T8_IRMAK = ("Hangisi bir ırmaktır?", ["Fırat", "Uludağ", "Van", "Ege"])
+
+
+@pytest.mark.parametrize(
+    ("son", "sonraki_sayfa", "anahtar", "beklenen"),
+    [
+        pytest.param("(111) TARİH - 2", "1. OTURUM\n\n" + _soru(1, *T8_IRMAK) + "\n\n" + _soru(2),
+                     (("(111) TARİH - 1", "AB"), ("(111) TARİH - 2", "AD")),
+                     [("Tarih - 1", 1), ("Tarih - 1", 2), ("Tarih - 2", 1), ("Tarih - 2", 2)], id="D5-tur8-yeni-ders"),
+        pytest.param("(111) TARİH - 2", "1. OTURUM\n\n(111) TARİH - 2\n\n" + _soru(1, *T8_IRMAK) + "\n\n" + _soru(2),
+                     (("(111) TARİH - 1", "AB"), ("(111) TARİH - 2", "AD")),
+                     [("Tarih - 1", 1), ("Tarih - 1", 2), ("Tarih - 2", 1), ("Tarih - 2", 2)],
+                     id="D5-tur8-yeni-ders-basligi-sonraki-sayfada-yinelenir"),
+        # Karşı durum: aynı dersin yinelenen (başka okunmuş) başlığı sayfanın sonunda, numaralar sonraki sayfada sürüyor.
+        pytest.param("(111) TARİH - 7", "1. OTURUM\n\n" + _soru(3, *T8_IRMAK) + "\n\n" + _soru(4),
+                     (("(111) TARİH - 1", "ABAD"),), [("Tarih - 1", n) for n in (1, 2, 3, 4)],
+                     id="D5-tur8-karsi-durum-yinelenen-baslik-numara-suruyor"),
+    ],
+)
+def test_D5_tur8_sayfa_sonundaki_baslikta_sonraki_sayfaya_bakilir(son, sonraki_sayfa, anahtar, beklenen):  # 8. tur D5
+    sayfalar = [f"{T8_TARIH_1}\n\n{son}\n\n2", f"{sonraki_sayfa}\n\n3", _anahtar(*anahtar)]
+    mesajlar: list[str] = []
+    sorular, rapor = meb_metin.metinden_ayristir(sayfalar, "k.pdf", yaz=mesajlar.append)  # iki dersin "111:1"i olabilir
+    assert [(s.ders, s.ek["soru_no"]) for s in sorular] == beklenen
+    assert rapor["elenen"] == {} and not any("Uyarı" in m for m in mesajlar)
+
+
+@pytest.mark.parametrize(
+    ("sonraki_sayfa", "beklenen"),
+    [
+        pytest.param("1. OTURUM\n\n(111) TARİH - 2\n\n1. Hangisi?", 1, id="D5-tur8-yinelenen-basliktan-sonra"),
+        pytest.param("1. OTURUM\n\n3. Hangisi?", 3, id="D5-tur8-numara-suruyor"),
+        # Anahtardaki küçük harfli cevap ("1. a") soru sayılmaz; başka dersin başlığında da durulur.
+        pytest.param("CEVAP ANAHTARI\n\n(111) TARİH - 1\n\n1. a\n2. b", None, id="D5-tur8-anahtar-soru-sayilmaz"),
+        pytest.param("1. OTURUM\n\n(222) COĞRAFYA - 1\n\n1. Hangisi?", None, id="D5-tur8-baska-dersin-basligi"),
+    ],
+)
+def test_D5_tur8_sonraki_sayfalardaki_soru_numarasi(sonraki_sayfa, beklenen):  # 8. tur D5
+    sayfalar = [["(111) TARİH - 1", "", "1. Hangisi?", "A) Bir", "B) İki", "(111) TARİH - 2"], sonraki_sayfa.split("\n")]
+    assert meb_metin._sonraki_soru_no(sayfalar, 1, 5, "111", set()) == beklenen
 
 
 # ---- sentetik kitapçık aileleri: çeşitli OCR kusurlarında yanlış tutulan soru yok ----------------------------

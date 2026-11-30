@@ -195,8 +195,8 @@ klasörüne göre saklanır; komutlar onu çalıştıkları klasöre göre (dı�
 klasörden `--ayarlar` ile çalışan komut da aynı kitapçıkları okur.
 
 MEB eğitim verisi hazırlanmamışsa `egit --asama meb` durur ve sıradaki komutu yazar: `meb_pdf.jsonl`'de eğitim
-sorusu varsa yalnız `veri-hazirla`'yı, yoksa `meb-pdf`'i (sorular OCR ile okunduysa aynı kiple), sonra
-`veri-hazirla`'yı.
+sorusu varsa yalnız `veri-hazirla`'yı, yoksa ya da dosya okunamıyorsa `meb-pdf`'i (sorular OCR ile okunduysa aynı
+kiple), sonra `veri-hazirla`'yı.
 
 `meb-pdf` şunları yapar:
 
@@ -212,7 +212,8 @@ sorusu varsa yalnız `veri-hazirla`'yı, yoksa `meb-pdf`'i (sorular OCR ile okun
   `meb-pdf --ocr` (aşağıda, "DeepSeek modülleri"). OCR'sız okuma böyle kitapçıklar yüzünden önceki çıktının
   sorularını kaybedecekse (hiç soru bulunamadıysa ya da OCR ile okunmuş sorular silinecekse) `meb_pdf.jsonl`'i
   yazmaz, 2 koduyla çıkar ve `meb-pdf --ocr` komutunu yazar. İki durumda da yazılan komut çağrının `--klasor`,
-  `--ayarlar`, `--ayar` ve `--deney` seçeneklerini taşır.
+  `--ayarlar`, `--ayar` ve `--deney` seçeneklerini taşır. Önceki çıktı okunamıyorsa (bozuk satır) bu koruma yoktur:
+  dosya yeniden yazılır.
 
 **TurkishMMLU** (Yüksel vd., EMNLP 2024 Findings) lise müfredatından, MEB'in EBA platformundaki sorulardan derlenmiş bir
 ölçüttür. Açık kısmı 945 soru, 9 ders ve 5 şıktan oluşur; bir tekrar atılınca 944 soru kalır. Sabit bir sürümü indirilir,
@@ -560,9 +561,11 @@ python -m turkce_model ocr kitap.pdf           # herhangi bir PDF ya da görünt
     ve devam satırlarıyla birlikte okunan adı ona yakınsa yinelenmiş sayılır: OCR'ın harf ya da rakam farkı (adın
     beşte birine, kısa adda ikiye kadar), başka satır bölmesi ya da tek satırda okunmuş sarılı başlık. I/İ gibi harf
     işareti, boşluk ve noktalama farkı hiç sayılmaz. İlk satırı farklı başlıktan sonra sorular 1'den başlıyorsa başlık
-    yeni bir dersindir ("(111) TARİH - 1" ardından "(111) TARİH - 2"). Adı tamamlayan devam satırları ve başlığın
-    altında birden çok sayfada yinelenen üst bilgi ("A KİTAPÇIĞI") de atılır; sayfaya taşan seçenek, öncül, yönerge ve
-    parça atılmaz.
+    yeni bir dersindir ("(111) TARİH - 1" ardından "(111) TARİH - 2"). Adı tamamlayan devam satırları da atılır.
+    Başlığın altında, dersin başlıklı sayfalarının yaklaşık yarısında (en az iki sayfada) yinelenen satır üst bilgidir,
+    o da atılır ("A KİTAPÇIĞI"; I/İ ve rakam farkı sayılmaz). Sayfaya taşan seçenek, öncül, yönerge ve parça atılmaz.
+    Taşan büyük harfli satır ("MS 1071") da kalır; dersin sayfalarının yaklaşık yarısında aynı okunursa (kısa derste
+    iki sayfada: "MS 1071", "MS 1453") üst bilgi sanılıp atılır.
   - Rakamla başlayan devam satırları ("2. Dünya Savaşı'ndan…") soru başı sanılmasın diye her derste en tutarlı soru
     dizisi seçilir. Hangi satırın soru başı olduğu ayırt edilemezse komşu sorular elenir.
   - Testin sonundaki kapanış satırı ("TEST BİTTİ.", "Lütfen cevaplarınızı kontrol ediniz.", "Sınav bitti, başarılar
@@ -571,7 +574,8 @@ python -m turkce_model ocr kitap.pdf           # herhangi bir PDF ya da görünt
     ("2 - 3. soruları … cevaplayınız.") de metin olarak kalır. Seçeneğin hemen altında, sayfa başında ya da boş
     satırsız metinde yazılmışsa ardından aynı dersin başka sorusunun gelip gelmediğine bakılır: gelmiyorsa (dersin ya
     da kitapçığın sonu) kapanıştır, geliyorsa seçeneğin devamıdır (sayfa sonunda "… büyük", sonraki sayfanın başında
-    "başarılar").
+    "başarılar"). Yalnız boş satırlı metinde seçeneğin hemen altında küçük harfle başlayan satır ("başarılar"), ders ya
+    da kitapçık bitse de seçeneğin devamıdır.
   - Yine de OCR ile okunan soruları eğitimden önce gözle örnekle (`veri/meb/meb_pdf.jsonl`).
 - **Hız.** DeepSeek-OCR 3,3 milyar parametrelidir. Ekran kartında sayfa başına saniyeler, yalnız CPU'da dakikalar
   sürebilir; `[moduller] zaman_asimi` buna göre geniştir (900 sn). En çok 604800 sn (bir hafta) verilebilir; daha
@@ -580,7 +584,8 @@ python -m turkce_model ocr kitap.pdf           # herhangi bir PDF ya da görünt
   puanlar. Soru numarası "7." ya da "7)" olabilir. Numaradan önce yalnız büyük harfli sayfa başlığı ve sayfa numarası
   ya da önceki sorunun seçenekleri varsa bu satırlar okunmaz; seçeneklerden sonra başlayan soru ("8. …" ya da
   "8) …") son seçeneğe eklenmez. Önceki sorunun seçeneklerinden sonra numarasız kök ve "1) …", "2) …" öncülleri
-  gelirse soru kökle başlar; aradaki büyük harfli sayfa başlığı ve sayfa numarası okunmaz. Doğru cevap bilinmediği
+  gelirse soru kökle başlar; aradaki büyük harfli sayfa başlığı ve sayfa numarası okunmaz. Kök küçük harfle
+  sürüyorsa önündeki büyük harfli satır da köktür ("ATATÜRK İLKELERİ" + "ile ilgili …"). Doğru cevap bilinmediği
   için yalnız modelin seçimini gösterir. Fotoğraf model yüklenmeden önce okunur; `--adet` yok sayılır. Fotoğrafta
   birden çok soru varsa (iki "A)" satırı) ya da OCR çıktısı `en_fazla_token`'da kesildiyse komut durur ve fotoğrafı
   tek soruyu içerecek biçimde kırpmanı söyler.
