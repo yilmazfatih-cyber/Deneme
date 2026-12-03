@@ -12,10 +12,17 @@ preview_urls = false
 # Uygulamanın paket kimliği ve abonelik ürünü; imzalı işlemde bunlar aranır.
 PAKET_KIMLIGI = "com.yilmazfatih.canliceviri"
 URUN_KIMLIGI = "canliceviri.haftalik"
-# Abonelik DÖNEMİ başına kullanım bütçesi (saniye). Dönem, işlemin expiresDate değerine dek sürer; her yenilemede
-# bütçe sıfırlanır. 9600 sn = 160 dakika: haftalık fiyat / 10 / saatlik Soniox maliyeti (4,99 $ / 10 / 0,18 $ ≈ 2,8
-# saat, aşağı yuvarlandı). Fiyat ya da maliyet değişirse yeniden hesaplanır (bkz. README, "Sınırlar").
-DONEM_SANIYE = "9600"
+# S04: kullanıcı başına API maliyeti sınırı (dolar). Dönem, işlemin expiresDate değerine dek sürer; her yenilemede
+# (haftalık üyelikte her hafta) bütçe sıfırlanır. Ücretsiz deneme dönemindeki işlem DENEME bütçesini alır.
+# İçeride saniye eşdeğeri tutulur: 1 sn konuşma tanıma + çeviri = STT_DOLAR_SAAT / 3600 dolar; seslendirme karakter
+# başına TTS_MIKRODOLAR_KARAKTER mikrodolar (Soniox TTS 0,70 $/saat ≈ 50 000 karakter). 0,80 $ ≈ 4,4 saat yalnız
+# çeviri, sürekli seslendirmeyle ≈ 55 dakika. DONEM_SANIYE verilirse dolar bütçesinin yerine o kullanılır.
+HAFTALIK_BUTCE_DOLAR = "0.80"
+DENEME_BUTCE_DOLAR = "0.10"
+STT_DOLAR_SAAT = "0.18"
+TTS_MIKRODOLAR_KARAKTER = "14"
+# Soniox TTS sesi (tts-rt-v2; her ses bütün dilleri konuşur).
+SONIOX_SES = "Adrian"
 # Sandbox (TestFlight, App Review) işlemleri için ayrı, düşük bütçe. Sandbox'ta abonelik birkaç dakikada bir
 # yenilendiği için dönem değil UTC GÜNÜ başınadır.
 SANDBOX_GUNLUK_SANIYE = "1800"

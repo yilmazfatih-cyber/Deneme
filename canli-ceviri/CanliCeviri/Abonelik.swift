@@ -23,6 +23,10 @@ final class Abonelik {
     /// Satın alma ya da geri yükleme sonrası ekranda gösterilecek kısa not.
     var ileti: String?
 
+    /// Bu Apple Kimliği ücretsiz denemeye uygunsa deneme süresi ("3 gün"); değilse ya da teklif yoksa nil (S04).
+    /// App Store'dan okunur; kodda sabit süre yoktur.
+    private(set) var denemeSuresi: String?
+
     /// Yalnız DEBUG örnek ekranları (`Onizleme.swift`) doldurur; gerçek akışta hep nil.
     @ObservationIgnored var ornekFiyat: String?
 
@@ -57,6 +61,7 @@ final class Abonelik {
             if let bulunan = urunler.first(where: { $0.id == abonelikUrunu }) {
                 urun = bulunan
                 urunYuklenemedi = false
+                await denemeyiOku(bulunan)
                 Tanilama.ortak.kaydet("abonelik", "ürün yüklendi")
             } else {
                 urunYuklenemedi = urun == nil
@@ -66,6 +71,31 @@ final class Abonelik {
             urunYuklenemedi = urun == nil
             Tanilama.ortak.kaydet("abonelik", "ürün yüklenemedi \(hataKodu(error))", uyari: true)
         }
+    }
+
+    /// Ücretsiz deneme teklifi var ve bu Apple Kimliği daha önce kullanmadıysa süresini yazar (S04).
+    private func denemeyiOku(_ urun: Product) async {
+        guard let abonelikBilgisi = urun.subscription,
+              let teklif = abonelikBilgisi.introductoryOffer,
+              teklif.paymentMode == .freeTrial,
+              await abonelikBilgisi.isEligibleForIntroOffer else {
+            denemeSuresi = nil
+            return
+        }
+        denemeSuresi = Abonelik.sureMetni(teklif.period)
+    }
+
+    /// "3 gün", "1 hafta", "1 ay", "1 yıl".
+    nonisolated static func sureMetni(_ donem: Product.SubscriptionPeriod) -> String {
+        let birim: String
+        switch donem.unit {
+        case .day:   birim = "gün"
+        case .week:  birim = "hafta"
+        case .month: birim = "ay"
+        case .year:  birim = "yıl"
+        @unknown default: birim = "gün"
+        }
+        return "\(donem.value) \(birim)"
     }
 
     /// Satın alma. `satinAlma` SwiftUI ortamındaki `purchase` eylemidir (onay sayfası doğru pencerede açılır).
@@ -89,6 +119,7 @@ final class Abonelik {
             }
             await islem.finish()
             Tanilama.ortak.kaydet("abonelik", "satın alındı")
+            denemeSuresi = nil   // deneme bir kez kullanılır
             await durumuGuncelle()
         } else if case .userCancelled = sonuc {
             Tanilama.ortak.kaydet("abonelik", "iptal edildi")

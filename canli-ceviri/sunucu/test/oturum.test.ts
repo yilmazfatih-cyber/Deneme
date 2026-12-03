@@ -29,8 +29,11 @@ const SONIOX_ANAHTARI = env.SONIOX_API_KEY ?? ''
 const PAKET = 'com.yilmazfatih.canliceviri'
 const URUN = 'canliceviri.haftalik'
 const GUN_MS = 86_400_000
-/** wrangler.toml'daki değerler: dönem bütçesi, Sandbox günlük bütçesi ve tek anahtarın (dilimin) süresi (sn). */
-const DONEM_SN = 9600
+/**
+ * wrangler.toml'daki değerler: dönem bütçesi, Sandbox günlük bütçesi ve tek anahtarın (dilimin) süresi (sn).
+ * Dönem bütçesi S04'ten beri dolar olarak verilir: HAFTALIK_BUTCE_DOLAR 0,80 / STT 0,18 $/saat × 3600 = 16 000 sn.
+ */
+const DONEM_SN = 16_000
 const SANDBOX_GUNLUK_SN = 1800
 const DILIM_SN = 120
 /** Testlerin başlangıç anı: 2026-11-27 12:00:00 UTC. */
@@ -981,6 +984,10 @@ describe('yapılandırma', () => {
       { DONEM_SANIYE: '604801' },
       { OTURUM_SANIYE: '5' },
       { SANDBOX_GUNLUK_SANIYE: '-1' },
+      { HAFTALIK_BUTCE_DOLAR: 'bedava' },
+      { DENEME_BUTCE_DOLAR: '-0.1' },
+      { STT_DOLAR_SAAT: '0' },
+      { TTS_MIKRODOLAR_KARAKTER: 'x' },
     ] satisfies Partial<Env>[]) {
       hataBekle(await gonder(await gecerliIslem(), { env: ayarli(bozuk) }), 500, 'sunucu_hatasi')
     }
@@ -988,7 +995,13 @@ describe('yapılandırma', () => {
   })
 
   it('sayısal değerler verilmezse varsayılanlar kullanılır', async () => {
-    const varsayilan = ayarli({ DONEM_SANIYE: undefined, SANDBOX_GUNLUK_SANIYE: undefined, OTURUM_SANIYE: undefined })
+    const varsayilan = ayarli({
+      DONEM_SANIYE: undefined,
+      SANDBOX_GUNLUK_SANIYE: undefined,
+      OTURUM_SANIYE: undefined,
+      HAFTALIK_BUTCE_DOLAR: undefined,
+      DENEME_BUTCE_DOLAR: undefined,
+    })
     // Varsayılanlar: dönem 9600 sn (160 dakika), Sandbox günlük 1800 sn, dilim 120 sn.
     expect((await gonder(await gecerliIslem(), { env: varsayilan })).govde).toMatchObject({
       sure_sn: 120,

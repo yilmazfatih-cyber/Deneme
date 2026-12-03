@@ -44,3 +44,49 @@ export async function geciciAnahtarAl(
     return { tamam: false, durum: 0 }
   }
 }
+
+// Soniox metinden sese (S04; https://docs.soniox.com/api-reference/tts/generate_tts).
+
+export const SONIOX_TTS_ADRESI = 'https://tts-rt.soniox.com/tts'
+export const SONIOX_TTS_MODELI = 'tts-rt-v2'
+const TTS_ZAMAN_ASIMI_MS = 15_000
+
+export type SesSonucu = { tamam: true; ses: ArrayBuffer } | { tamam: false; durum: number }
+
+/**
+ * Metni Soniox TTS ile MP3'e çevirir. Başarısızlıkta Soniox'un HTTP durumunu (ağ hatası ya da zaman aşımında 0)
+ * döndürür; metin ve yanıt gövdesi hiçbir kayda yazılmaz.
+ */
+export async function sesUret(
+  getir: GetirIslevi,
+  sonioxAnahtari: string,
+  metin: string,
+  dil: string,
+  ses: string,
+  referans: string,
+): Promise<SesSonucu> {
+  try {
+    const yanit = await getir(SONIOX_TTS_ADRESI, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${sonioxAnahtari}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        model: SONIOX_TTS_MODELI,
+        language: dil,
+        voice: ses,
+        audio_format: 'mp3',
+        text: metin,
+        client_reference_id: referans,
+      }),
+      signal: AbortSignal.timeout(TTS_ZAMAN_ASIMI_MS),
+    })
+    if (!yanit.ok) {
+      await yanit.body?.cancel()
+      return { tamam: false, durum: yanit.status }
+    }
+    const govde = await yanit.arrayBuffer()
+    if (govde.byteLength === 0) return { tamam: false, durum: yanit.status }
+    return { tamam: true, ses: govde }
+  } catch {
+    return { tamam: false, durum: 0 }
+  }
+}

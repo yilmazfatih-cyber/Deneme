@@ -145,6 +145,11 @@ let bulutDevirBitisSuresi: TimeInterval = 3    // dilim devrinde eski akışın 
 let sunucuSuresi: TimeInterval         = 10    // anahtar isteğinin toplam süresi, sn
 let kotaUyariEsigi                     = 600   // kalan kota bunun altına inince Çeviri ekranında sarı not, sn
 
+// Soniox seslendirmesi (S04; `Bulut/SesSunucusu.swift`). Maliyeti haftalık kotadan düşer; varsayılan kapalıdır
+// (Ayarlar → "Çeviriyi sesli oku").
+let sesSunucuSuresi: TimeInterval      = 12    // seslendirme isteğinin toplam süresi, sn
+let sonioxSesKesiciEsigi               = 3     // art arda bu kadar Soniox ses hatası = oturum boyunca cihaz sesi
+
 // Abonelik (S03; S02 tur 3: yalnız ücretli, ücretsiz süre yok). Tek paket: haftalık üyelik, kullanım kotalı.
 // `DENEME` bayrağıyla derlenen iç test yapısında abonelik denetimi atlanır; bayraksız yapıda atlama yolu yoktur
 // (bkz. `Durum.abonelikGerekli`).

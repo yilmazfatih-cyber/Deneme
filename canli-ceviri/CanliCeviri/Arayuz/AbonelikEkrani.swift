@@ -39,7 +39,9 @@ struct AbonelikEkrani: View {
                                 .fixedSize(horizontal: false, vertical: true)
                         }
                         aboneOlDugmesi
-                        Text("Haftalık yenilenir. İstediğiniz zaman iptal edebilirsiniz.")
+                        Text(abonelik.denemeSuresi == nil
+                             ? "Haftalık yenilenir. İstediğiniz zaman iptal edebilirsiniz."
+                             : "Deneme bitmeden iptal etmezseniz haftalık ücret alınır ve abonelik her hafta yenilenir. İstediğiniz zaman iptal edebilirsiniz.")
                             .font(.footnote)
                             .foregroundStyle(.secondary)
                             .fixedSize(horizontal: false, vertical: true)
@@ -163,10 +165,24 @@ struct AbonelikEkrani: View {
     @ViewBuilder
     private var fiyatSatiri: some View {
         if let fiyat = abonelik.fiyat {
-            Text("\(fiyat) / hafta")
-                .font(.title2.weight(.semibold))
+            if let deneme = abonelik.denemeSuresi {
+                // S04, Apple 3.1.2: deneme süresi ve sonraki ücret aynı yerde, açıkça.
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("\(deneme) ücretsiz")
+                        .font(.title2.weight(.semibold))
+                    Text("Sonra \(fiyat) / hafta")
+                        .font(.headline)
+                        .foregroundStyle(.secondary)
+                }
                 .fixedSize(horizontal: false, vertical: true)
-                .accessibilityLabel("Fiyat: haftada \(fiyat)")
+                .accessibilityElement(children: .combine)
+                .accessibilityLabel("\(deneme) ücretsiz, sonra haftada \(fiyat)")
+            } else {
+                Text("\(fiyat) / hafta")
+                    .font(.title2.weight(.semibold))
+                    .fixedSize(horizontal: false, vertical: true)
+                    .accessibilityLabel("Fiyat: haftada \(fiyat)")
+            }
         } else if abonelik.yukleniyor || !abonelik.urunYuklenemedi {
             HStack(spacing: 10) {
                 ProgressView()
@@ -193,7 +209,7 @@ struct AbonelikEkrani: View {
         } label: {
             HStack(spacing: 10) {
                 if abonelik.yukleniyor { ProgressView().tint(.white) }
-                Text("Abone ol")
+                Text(abonelik.denemeSuresi == nil ? "Abone ol" : "Ücretsiz dene")
             }
             .font(.title3.weight(.semibold))
             .dynamicTypeSize(...DynamicTypeSize.accessibility1)
@@ -207,12 +223,15 @@ struct AbonelikEkrani: View {
         }
         .disabled(abonelik.fiyat == nil || abonelik.yukleniyor)
         .opacity(abonelik.fiyat == nil ? 0.5 : 1)
-        .accessibilityLabel("Abone ol")
+        .accessibilityLabel(abonelik.denemeSuresi == nil ? "Abone ol" : "Ücretsiz dene")
         .accessibilityHint(aboneOlIpucu)
     }
 
     private var aboneOlIpucu: String {
         guard let fiyat = abonelik.fiyat else { return "Fiyat yüklenemedi" }
+        if let deneme = abonelik.denemeSuresi {
+            return "\(deneme) ücretsiz deneme, sonra haftada \(fiyat) yenilenen abonelik"
+        }
         return "Haftalık yenilenen abonelik, haftada \(fiyat)"
     }
 

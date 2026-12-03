@@ -10,6 +10,11 @@ export interface Abonelik {
   /** `expiresDate` (ms): bu işlemin kapsadığı abonelik döneminin bittiği an. Production'da bütçe dönemini belirler. */
   bitisMs: number
   ortam: Ortam
+  /**
+   * Bu işlem ücretsiz deneme dönemine ait (`offerType = 1` tanıtım teklifi ve `offerDiscountType = FREE_TRIAL`,
+   * eski yüklerde `price = 0`). Deneme dönemi ayrı ve daha küçük bir bütçe alır (S04).
+   */
+  deneme: boolean
 }
 
 const ABONELIK_TURU = 'Auto-Renewable Subscription'
@@ -38,5 +43,8 @@ export function yukuDenetle(yuk: Record<string, unknown>, ayarlar: Ayarlar, simd
   const kimlik = yuk.originalTransactionId
   if (typeof kimlik !== 'string' || kimlik.length === 0 || kimlik.length > KIMLIK_EN_UZUN) return null
 
-  return { asilIslemKimligi: kimlik, bitisMs: bitis, ortam }
+  const deneme =
+    yuk.offerType === 1 && (yuk.offerDiscountType === 'FREE_TRIAL' || (yuk.offerDiscountType === undefined && yuk.price === 0))
+
+  return { asilIslemKimligi: kimlik, bitisMs: bitis, ortam, deneme }
 }

@@ -79,7 +79,9 @@ struct AyarlarEkrani: View {
 
                 // 6. Gizlilik bildirimi (ilke 3): bulut motorunda ses telefondan çıkar; bu satır kalkamaz.
                 if bulutEtkin {
-                    Text("Konuşma, tanıma ve çeviri için Soniox'a gönderilir. Soniox sesi saklamadığını bildirir.")
+                    Text(sesliOku
+                         ? "Konuşma, tanıma ve çeviri için; çeviri metni de seslendirme için Soniox'a gönderilir. Sesli okuma haftalık kotadan daha hızlı düşer."
+                         : "Konuşma, tanıma ve çeviri için Soniox'a gönderilir. Soniox sesi saklamadığını bildirir.")
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                         .fixedSize(horizontal: false, vertical: true)
@@ -255,7 +257,7 @@ struct AyarlarEkrani: View {
             Toggle("Çeviriyi sesli oku", isOn: $sesliOku)
                 .font(.subheadline)
                 .tint(Renk.maviDolgu)
-                .accessibilityHint("Kapalıyken çeviri yalnız ekrana yazılır")
+                .accessibilityHint("Açıkken çeviri kulaklıktan okunur ve haftalık kotadan daha hızlı düşer; kapalıyken yalnız ekrana yazılır")
         }
         .frame(maxWidth: .infinity, minHeight: 56, alignment: .leading)
     }
