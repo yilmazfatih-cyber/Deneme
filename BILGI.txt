@@ -1,0 +1,6 @@
+Commit: 0a0af45ff7195f4fca5f0e8e3d482e8c8d6b6164
+Dal: claude/merhaba-f982gj
+Xcode: Xcode 26.6 Build version 17F113 
+Simülatör: iPhone 17 (iOS 26.5)
+Derleme: Debug ve Release, hata 0, uyarı 0
+Tarih (UTC): 2026-12-03T08:31:22Z
