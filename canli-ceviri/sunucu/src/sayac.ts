@@ -13,6 +13,8 @@ import { EN_KISA_OTURUM_SN } from './ayarlar'
 export const DAKIKADA_ISTEK = 6
 /** Geçersiz istek sınırı: IP başına dakikada en çok bu kadar. */
 export const IP_GECERSIZ_SINIRI = 20
+/** Seslendirme istek hızı: abonelik başına dakikada en çok bu kadar cümle (S04). */
+export const DAKIKADA_SES_ISTEGI = 40
 const DAKIKA_MS = 60_000
 
 export interface AyirmaIstegi {
@@ -34,6 +36,21 @@ export type AyirmaSonucu =
   | { tur: 'sinir_doldu'; donemBitisMs: number }
   | { tur: 'cok_sik'; beklemeSn: number }
 
+export interface HarcamaIstegi {
+  simdi: number
+  /** `AyirmaIstegi.donemBitisMs` ile aynı anlamda. */
+  donemBitisMs: number
+  /** Bir dönemin bütçesi (sn). */
+  butceSaniye: number
+  /** Bu isteğin bütçeden düşülecek maliyeti (sn eşdeğeri; tam sayıya yukarı yuvarlanmış). */
+  maliyetSn: number
+}
+
+export type HarcamaSonucu =
+  | { tur: 'harcandi'; kalanSn: number; donemBitisMs: number; ayirmaNo: string }
+  | { tur: 'sinir_doldu'; donemBitisMs: number }
+  | { tur: 'cok_sik'; beklemeSn: number }
+
 interface Ayirma {
   no: string
   sureSn: number
@@ -48,6 +65,8 @@ interface Durum {
   kullanilanSn: number
   /** Son bir dakikadaki isteklerin anları (ms). */
   istekler: number[]
+  /** Son bir dakikadaki seslendirme isteklerinin anları (ms); tanıma isteklerinden ayrı sayılır. */
+  sesIstekleri: number[]
   /** Geçerli dönemin, geri alınabilecek son ayırmaları (Soniox anahtar vermezse). En çok bir dakikalık tutulur. */
   ayirmalar: Ayirma[]
 }
@@ -104,6 +123,42 @@ export class AbonelikSayaci extends DurableObject {
   }
 
   /**
+   * Seslendirme (S04): maliyeti dönem bütçesinden düşer. Dönem kuralı `ayir` ile aynıdır. Kalan bütçe maliyetten
+   * azsa hiçbir şey düşülmez ve `sinir_doldu` döner. Soniox ses üretemezse çağıran `geriAl` ile iade eder.
+   */
+  harca(istek: HarcamaIstegi): HarcamaSonucu {
+    const { simdi, donemBitisMs, butceSaniye, maliyetSn } = istek
+    const durum = this.durumuOku()
+
+    if (donemBitisMs > durum.donemBitisMs) {
+      durum.donemBitisMs = donemBitisMs
+      durum.kullanilanSn = 0
+      durum.ayirmalar = []
+    }
+
+    durum.sesIstekleri = durum.sesIstekleri.filter((an) => an > simdi - DAKIKA_MS && an <= simdi)
+    if (durum.sesIstekleri.length >= DAKIKADA_SES_ISTEGI) {
+      const enEski = durum.sesIstekleri[0] ?? simdi
+      return { tur: 'cok_sik', beklemeSn: saniyeyeYuvarla(enEski + DAKIKA_MS - simdi) }
+    }
+    durum.sesIstekleri.push(simdi)
+
+    // Kayan nokta artığı (28.000000000000004) bir saniye fazla düşürmesin.
+    const maliyet = Math.max(1, Math.ceil(maliyetSn - 1e-9))
+    if (butceSaniye - durum.kullanilanSn < maliyet) {
+      this.durumuYaz(durum)
+      return { tur: 'sinir_doldu', donemBitisMs: durum.donemBitisMs }
+    }
+
+    const ayirmaNo = crypto.randomUUID()
+    durum.ayirmalar = durum.ayirmalar.filter((ayirma) => ayirma.an > simdi - DAKIKA_MS)
+    durum.ayirmalar.push({ no: ayirmaNo, sureSn: maliyet, an: simdi })
+    durum.kullanilanSn += maliyet
+    this.durumuYaz(durum)
+    return { tur: 'harcandi', kalanSn: butceSaniye - durum.kullanilanSn, donemBitisMs: durum.donemBitisMs, ayirmaNo }
+  }
+
+  /**
    * Bir ayırmayı geri alır (Soniox anahtar vermediyse). Yalnız geçerli dönemin, son bir dakikadaki ayırmaları geri
    * alınabilir ve her biri bir kez; numara bulunamazsa hiçbir şey değişmez (bütçe düşülmüş kalır: hata proje
    * sahibinin lehine).
@@ -126,6 +181,7 @@ export class AbonelikSayaci extends DurableObject {
       donemBitisMs: typeof kayit?.donemBitisMs === 'number' ? kayit.donemBitisMs : 0,
       kullanilanSn: typeof kayit?.kullanilanSn === 'number' ? kayit.kullanilanSn : 0,
       istekler: Array.isArray(kayit?.istekler) ? kayit.istekler : [],
+      sesIstekleri: Array.isArray(kayit?.sesIstekleri) ? kayit.sesIstekleri : [],
       ayirmalar: Array.isArray(kayit?.ayirmalar) ? kayit.ayirmalar : [],
     }
   }

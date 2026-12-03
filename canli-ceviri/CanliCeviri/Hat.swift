@@ -283,6 +283,9 @@ final class Hat {
     @ObservationIgnored private var bosBitis = 0
     @ObservationIgnored private var alaniaHataSayisi = 0
     @ObservationIgnored private var alaniaKapali = false
+    /// Soniox seslendirmesi (S04): art arda hata sayısı ve oturum boyunca kapalı mı (kota doldu ya da eşik aşıldı).
+    @ObservationIgnored private var sonioxSesHataSayisi = 0
+    @ObservationIgnored private var sonioxSesKapali = false
     @ObservationIgnored private var turkceSesYok = false
     /// Bulut motorunun akışı; cihaz motorunda nil (S02). Motor ayrımı bu değere bakar.
     @ObservationIgnored private var bulut: BulutAkisi?
@@ -354,6 +357,8 @@ final class Hat {
         bosBitis = 0
         alaniaHataSayisi = 0
         alaniaKapali = false
+        sonioxSesHataSayisi = 0
+        sonioxSesKapali = false
         turkceSesYok = false
         okumaDili = turkceDil   // cihaz motorunda hedef Türkçe
 
@@ -395,6 +400,8 @@ final class Hat {
         bosBitis = 0
         alaniaHataSayisi = 0
         alaniaKapali = false
+        sonioxSesHataSayisi = 0
+        sonioxSesKapali = false
         turkceSesYok = false
         okumaDili = hedef
 
@@ -1073,9 +1080,14 @@ final class Hat {
 
     private func oku(_ no: Int, _ metin: String) async {
         let anahtar = Anahtarlik.alaniaAnahtari
-        // Alania Türkçe okur; hedef dil Türkçe değilse Apple sesi kullanılır (KR13).
+        // Alania Türkçe okur; hedef dil Türkçe değilse Apple sesi kullanılır (KR13). Alania anahtarı (geliştirici
+        // seçimi) yoksa ve mağaza yapısında anahtar sunucusu varsa çeviri Soniox sesiyle okunur (S04).
         guard okumaDili.kod == "tr", !anahtar.isEmpty, !alaniaKapali else {
-            await appleIleOku(no, metin)
+            if Anahtarlik.sunucudanAnahtar, !sonioxSesKapali, metin.count <= SesSunucusu.metinSiniri {
+                await sonioxIleOku(no, metin)
+            } else {
+                await appleIleOku(no, metin)
+            }
             return
         }
         let ses = UserDefaults.standard.string(forKey: Kayit.alaniaSesi) ?? "alania2-f1"
@@ -1115,6 +1127,62 @@ final class Hat {
         guard !calindi, no == sesNo, !Task.isCancelled else { return }
         alaniaBasarisiz("çalınamadı", gecersiz: false)
         await appleIleOku(no, metin)
+    }
+
+    /// S04: çeviri metni sunucu üzerinden Soniox TTS ile okunur. Hata olursa aynı cümle Apple sesiyle okunur ve ekranda
+    /// not çıkar (ilke 5); kota dolduysa ya da art arda `sonioxSesKesiciEsigi` hata olduysa oturum boyunca Apple sesi.
+    private func sonioxIleOku(_ no: Int, _ metin: String) async {
+        let bas = Date()
+        let veri: Data
+        do {
+            veri = try await SesSunucusu.sesAl(metin, dil: okumaDili.kod)
+        } catch {
+            guard no == sesNo, !Task.isCancelled else { return }
+            sonioxSesBasarisiz(error as? AnahtarHatasi, ayrinti: (error as? AnahtarHatasi)?.tanilamaKodu ?? hataKodu(error))
+            await appleIleOku(no, metin)
+            return
+        }
+        guard no == sesNo, !Task.isCancelled else { return }
+        let o: AVAudioPlayer
+        do {
+            o = try AVAudioPlayer(data: veri)
+        } catch {
+            sonioxSesBasarisiz(nil, ayrinti: "ses çözülemedi")
+            await appleIleOku(no, metin)
+            return
+        }
+        Tanilama.ortak.kaydet("ses", "soniox \(gecenMs(bas)) ms")
+        sonioxSesHataSayisi = 0
+        bildir?(.not(.alania, nil))
+        o.delegate = bekleyici
+        oynatici = o
+        guard no == sesNo else { return }   // S3: çalmadan hemen önce
+        var calindi = false
+        await bekle(ObjectIdentifier(o), sigorta: o.duration + 2) {
+            calindi = o.play()
+            return calindi
+        }
+        oynatici = nil
+        guard !calindi, no == sesNo, !Task.isCancelled else { return }
+        sonioxSesBasarisiz(nil, ayrinti: "çalınamadı")
+        await appleIleOku(no, metin)
+    }
+
+    private func sonioxSesBasarisiz(_ hata: AnahtarHatasi?, ayrinti: String) {
+        sonioxSesHataSayisi += 1
+        Tanilama.ortak.kaydet("ses", "soniox hatası \(ayrinti)", uyari: true)
+        if case .sinirDoldu = hata {
+            sonioxSesKapali = true
+            bildir?(.not(.alania, "Bu haftaki kotanız doldu; çeviri cihaz sesiyle okunuyor."))
+        } else if sonioxSesHataSayisi >= sonioxSesKesiciEsigi {
+            if !sonioxSesKapali {
+                sonioxSesKapali = true
+                Tanilama.ortak.kaydet("ses", "soniox sesi bu oturumda kapatıldı, apple sesi kullanılacak", uyari: true)
+            }
+            bildir?(.not(.alania, "Soniox sesine ulaşılamadı; çeviri cihaz sesiyle okunuyor."))
+        } else {
+            bildir?(.not(.alania, "Soniox sesine ulaşılamadı; bu cümle cihaz sesiyle okundu."))
+        }
     }
 
     /// Okuma dilinin Apple sesi. Türkçede eskisi gibi "tr-TR"; öteki dillerde bölge kodu uydurulmaz: ses önce dil

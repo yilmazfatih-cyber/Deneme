@@ -85,6 +85,24 @@ birden çok durumla gelir. `ileti` kullanıcıya gösterilmek için değildir ve
 - **Kota göstergesi:** `kalan_sn` ve `donem_bitis_ms` her başarı yanıtında günceldir; `sure_sn` < `OTURUM_SANIYE`
   ise bu son dilimdir.
 
+## Seslendirme — `POST /v1/ses` (S04)
+
+Gövde `{"islem": "<JWS>", "metin": "<en çok 600 karakter>", "dil": "tr"}`. Doğrulama `/v1/oturum` ile aynıdır (IP
+sınırı, imza, abonelik). Metin Soniox TTS (`tts-rt-v2`, ses `SONIOX_SES`, MP3) ile seslendirilir; maliyet
+`karakter × TTS_MIKRODOLAR_KARAKTER` (saniye eşdeğerine çevrilerek) aynı dönem bütçesinden düşülür. Soniox ses
+üretemezse bütçe iade edilir ve `502 sunucu_hatasi` döner. Başarıda gövde `audio/mpeg`; `X-Kalan-Sn` ve
+`X-Donem-Bitis-Ms` başlıkları güncel kotayı taşır. Hata yanıtları `/v1/oturum` tablosuyla aynıdır. Abonelik başına
+dakikada en çok 40 seslendirme isteği (tanıma isteklerinden ayrı sayılır). Metin hiçbir kayda yazılmaz.
+
+## Dolar bütçesi ve ücretsiz deneme (S04)
+
+`HAFTALIK_BUTCE_DOLAR` (0,80) ve `DENEME_BUTCE_DOLAR` (0,10) kullanıcı başına API maliyeti sınırıdır. İçeride saniye
+eşdeğeri tutulur: `saniye = dolar / STT_DOLAR_SAAT × 3600` (0,80 $ → 16 000 sn; 0,10 $ → 2000 sn). Seslendirme
+karakter başına `TTS_MIKRODOLAR_KARAKTER / 1e6 / (STT_DOLAR_SAAT / 3600)` saniye düşer (14 µ$ → 0,28 sn). İşlemde
+`offerType = 1` ve `offerDiscountType = FREE_TRIAL` varsa (deneme dönemi) deneme bütçesi uygulanır; ücretli döneme
+geçen işlemin `expiresDate` değeri daha büyük olduğu için bütçe 0,80 $ ile yenilenir. `DONEM_SANIYE` verilirse dolar
+bütçesinin yerine geçer (testler ve eski yapılandırma için).
+
 ## Sınırlar (abonelik = `originalTransactionId`)
 
 Bütçe **günlük değildir**: abonelik dönemi başınadır ve her yenilemede sıfırlanır.
