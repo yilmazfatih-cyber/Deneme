@@ -1,13 +1,13 @@
 Kayma kıyası (sıralama yalnız train korelasyonuna göre; test sütunu seçimde kullanılmaz):
  kayma_dk  train_kor  train_islem train_ort_net test_ort_net(bilgi)
-       45   0.144192            0          None                None
-        0   0.123059            0          None                None
-       30   0.103103            0          None                None
-       15   0.085662            0          None                None
+       45   0.140761            0          None                None
+        0   0.121459            0          None                None
+       30   0.105146            0          None                None
+       15   0.086467            0          None                None
 
 Kayma 0 dk, 39 hisse, eşik %0.50 (masraf sonrası)
-[train] karar 104579, AL 0 (0.0%) | isabet - | AL başına net - | toplam net +0.00% | Sharpe - | al-tut -36.81% | tahmin-gerçek kor. 0.049
-[test] karar 28062, AL 0 (0.0%) | isabet - | AL başına net - | toplam net +0.00% | Sharpe - | al-tut -22.33% | tahmin-gerçek kor. 0.001
+[train] karar 104847, AL 0 (0.0%) | isabet - | AL başına net - | toplam net +0.00% | Sharpe - | al-tut -36.52% | tahmin-gerçek kor. 0.048
+[test] karar 28062, AL 0 (0.0%) | isabet - | AL başına net - | toplam net +0.00% | Sharpe - | al-tut -22.33% | tahmin-gerçek kor. 0.006
 Eşik taraması (yalnız train):
   esik  islem  ort_net  toplam_net
 0.0000      0      NaN      0.0000
