@@ -1,6 +1,6 @@
 # Moda Radar veritabanı özeti
 
-Oluşturma: 2026-12-15 · şema sürümü 1
+Oluşturma: 2026-12-21 · şema sürümü 1
 
 | Tablo | Satır |
 | --- | ---: |
@@ -8,10 +8,10 @@ Oluşturma: 2026-12-15 · şema sürümü 1
 | gorsel | 9338 |
 | parca_nitelik | 786 |
 | parca_renk | 37351 |
-| perakende_urun | 433 |
-| perakende_gorulme | 1400 |
+| perakende_urun | 444 |
+| perakende_gorulme | 1631 |
 | perakende_nitelik | 0 |
-| perakende_renk | 1725 |
+| perakende_renk | 1769 |
 | talep | 0 |
 | sinyal | 171 |
 | gozlem | 0 |
@@ -27,7 +27,7 @@ Oluşturma: 2026-12-15 · şema sürümü 1
 
 ## Segment dağılımı
 
-- **perakende_urun**: luks: 150, orta: 217, premium: 66
+- **perakende_urun**: luks: 154, orta: 221, premium: 69
 - **perakende_aktif**: luks: 96, orta: 95, premium: 40
 - **gozlem**: —
 - **gecikme_olcum**: luks: 5, orta: 5, premium: 1
