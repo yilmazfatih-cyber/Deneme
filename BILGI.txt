@@ -1,0 +1,6 @@
+Commit: e04fa042a2bc5336fb76fc14141adc688ad9d945
+Dal: claude/canli-ceviri-surum-1.1
+Xcode: Xcode 26.6 Build version 17F113 
+Simülatör: iPhone 17 (iOS 26.5)
+Derleme: Debug ve Release, hata 0, uyarı 0
+Tarih (UTC): 2027-01-02T14:01:47Z
